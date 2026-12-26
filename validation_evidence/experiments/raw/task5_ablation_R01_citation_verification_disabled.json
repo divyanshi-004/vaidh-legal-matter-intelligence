@@ -1,0 +1,23 @@
+{
+  "experiment": "task5_component_ablation",
+  "case_id": "R01",
+  "strategy": "citation_verification_disabled",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "complete_verified_evidence_count": 6,
+  "ablated_retrieved_evidence_count": 6,
+  "ablated_verified_evidence_count": 0,
+  "missing_verification_count": 6,
+  "citation_verification_removed": true,
+  "retrieval_profile_fixed": [
+    "plain",
+    "metadata"
+  ],
+  "tool_calls_complete": 3,
+  "tool_calls_disabled": 2,
+  "latency_ms_complete": 0,
+  "latency_ms_disabled": 0
+}

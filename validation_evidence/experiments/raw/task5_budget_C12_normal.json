@@ -1,0 +1,14 @@
+{
+  "experiment": "task5_budget",
+  "case_id": "C12",
+  "strategy": "normal",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "model_calls": 1,
+  "tool_calls": 1,
+  "context_size_proxy": 100,
+  "task_success": true
+}

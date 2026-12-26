@@ -1,0 +1,32 @@
+{
+  "experiment": "task1_orchestration",
+  "case_id": "C01-equivalent",
+  "strategy": "sequential",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "task_success": true,
+  "planning_errors": 0,
+  "repeated_work": 0,
+  "tool_calls": 1,
+  "latency_ms": 0.0604000233579427,
+  "trace": [
+    {
+      "task_id": "classify",
+      "capability": "classification",
+      "input": {
+        "request": "Prepare a hearing summary and identify required documents."
+      },
+      "dependencies": [],
+      "status": "completed",
+      "result": {
+        "classification": "investigation"
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 0.0034999975468963385
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿{
+  "passed": true,
+  "judgment_records": 230,
+  "annotation_files": 8,
+  "annotation_records": 1840,
+  "independent_units": 8,
+  "story_characters": 6,
+  "checked_source_spans": 63885,
+  "checked_support_references": 15587,
+  "retrieval": {
+    "plain": {
+      "documents": 230,
+      "chunks": 3262,
+      "dimension": 1024
+    },
+    "metadata": {
+      "documents": 230,
+      "chunks": 3262,
+      "dimension": 1024
+    }
+  },
+  "story_documents": 10,
+  "common_cases": 12,
+  "story_requests": 11,
+  "story_events": 16,
+  "research_questions": 3,
+  "checked_research_passages": 13,
+  "story_observation_windows": 3,
+  "files": 58
+}

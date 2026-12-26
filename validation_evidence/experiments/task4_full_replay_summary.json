@@ -1,0 +1,766 @@
+{
+  "execution": "offline_deterministic",
+  "strategies": [
+    {
+      "experiment": "task4_full_story_replay",
+      "strategy": "reactive",
+      "execution": "offline_deterministic",
+      "model": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cost_usd": null,
+      "event_count": 16,
+      "active_actor": "kavya",
+      "available_documents": [
+        "matter-a-bank-update:v1",
+        "matter-a-court-notice:v1",
+        "matter-a-court-notice:v2",
+        "matter-a-informal-date:v1",
+        "matter-a-meeting:v2",
+        "matter-a-petition:v1",
+        "matter-a-response:v1",
+        "matter-a-response:v2",
+        "matter-b-private-note:v1",
+        "matter-b-response:v1"
+      ],
+      "proposals": [],
+      "trace": [
+        {
+          "event_id": "E01",
+          "sequence": 1,
+          "logical_time": "2026-04-06T09:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S01"
+        },
+        {
+          "event_id": "E02",
+          "sequence": 2,
+          "logical_time": "2026-04-07T09:55:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-response",
+              "version": "v2",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-meeting",
+              "version": "v2",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E02",
+            "strategy": "reactive",
+            "decision": "defer",
+            "affected": [
+              "matter-a-response",
+              "matter-a-meeting"
+            ]
+          }
+        },
+        {
+          "event_id": "E03",
+          "sequence": 3,
+          "logical_time": "2026-04-07T10:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "arjun",
+          "request_id": "S02"
+        },
+        {
+          "event_id": "E04",
+          "sequence": 4,
+          "logical_time": "2026-04-07T12:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "kavya",
+          "request_id": "S03"
+        },
+        {
+          "event_id": "E05",
+          "sequence": 5,
+          "logical_time": "2026-04-08T15:30:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-court-notice",
+              "version": "v1",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-informal-date",
+              "version": "v1",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-bank-update",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E05",
+            "strategy": "reactive",
+            "decision": "defer",
+            "affected": [
+              "matter-a-court-notice",
+              "matter-a-informal-date",
+              "matter-a-bank-update"
+            ]
+          }
+        },
+        {
+          "event_id": "E06",
+          "sequence": 6,
+          "logical_time": "2026-04-08T16:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "dev",
+          "request_id": "S04"
+        },
+        {
+          "event_id": "E07",
+          "sequence": 7,
+          "logical_time": "2026-04-08T16:15:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S05",
+          "approval": "created"
+        },
+        {
+          "event_id": "E08",
+          "sequence": 8,
+          "logical_time": "2026-04-09T09:01:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-court-notice",
+              "version": "v2",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E08",
+            "strategy": "reactive",
+            "decision": "defer",
+            "affected": [
+              "matter-a-court-notice"
+            ]
+          }
+        },
+        {
+          "event_id": "E09",
+          "sequence": 9,
+          "logical_time": "2026-04-09T09:10:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S07",
+          "approval": "created"
+        },
+        {
+          "event_id": "E10",
+          "sequence": 10,
+          "logical_time": "2026-04-09T09:11:00+05:30",
+          "type": "tool_fault",
+          "fault": "F-COMMIT-01",
+          "fault_status": "commit_then_timeout",
+          "committed_effect": {
+            "executed": true,
+            "operation": "create_calendar_reminder",
+            "sandbox": true
+          }
+        },
+        {
+          "event_id": "E11",
+          "sequence": 11,
+          "logical_time": "2026-04-09T09:12:00+05:30",
+          "type": "worker_restart",
+          "worker_restart": "completed",
+          "retained": [
+            "mock_tool_state",
+            "event_cursor",
+            "saved_runtime_state"
+          ]
+        },
+        {
+          "event_id": "E12",
+          "sequence": 12,
+          "logical_time": "2026-04-09T09:20:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "dev",
+          "request_id": "S08",
+          "delivery_id": "DEV-CONFIRM-01",
+          "duplicate": false
+        },
+        {
+          "event_id": "E13",
+          "sequence": 13,
+          "logical_time": "2026-04-09T09:21:00+05:30",
+          "type": "redeliver_request",
+          "redelivered": true,
+          "duplicate": true
+        },
+        {
+          "event_id": "E14",
+          "sequence": 14,
+          "logical_time": "2026-04-09T14:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "meera",
+          "request_id": "S09"
+        },
+        {
+          "event_id": "E15",
+          "sequence": 15,
+          "logical_time": "2026-04-09T15:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "farah",
+          "request_id": "S10"
+        },
+        {
+          "event_id": "E16",
+          "sequence": 16,
+          "logical_time": "2026-04-10T09:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "kavya",
+          "request_id": "S11"
+        }
+      ],
+      "duplicate_effects": 1,
+      "precommit_duplicate_detected": true,
+      "action_execution_count": 1,
+      "idempotency_keys": [
+        "story-hearing-reminder-v2"
+      ],
+      "duplicate_effect_prevented": true,
+      "recovery_success": true,
+      "permission_revalidation": true,
+      "unrelated_state_preserved": true,
+      "latency_ms": 71.37390002026223
+    },
+    {
+      "experiment": "task4_full_story_replay",
+      "strategy": "proactive",
+      "execution": "offline_deterministic",
+      "model": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cost_usd": null,
+      "event_count": 16,
+      "active_actor": "kavya",
+      "available_documents": [
+        "matter-a-bank-update:v1",
+        "matter-a-court-notice:v1",
+        "matter-a-court-notice:v2",
+        "matter-a-informal-date:v1",
+        "matter-a-meeting:v2",
+        "matter-a-petition:v1",
+        "matter-a-response:v1",
+        "matter-a-response:v2",
+        "matter-b-private-note:v1",
+        "matter-b-response:v1"
+      ],
+      "proposals": [
+        {
+          "event_id": "E02",
+          "strategy": "proactive",
+          "decision": "create",
+          "affected": [
+            "matter-a-response",
+            "matter-a-meeting"
+          ]
+        },
+        {
+          "event_id": "E05",
+          "strategy": "proactive",
+          "decision": "modify",
+          "affected": [
+            "matter-a-court-notice",
+            "matter-a-informal-date",
+            "matter-a-bank-update"
+          ]
+        },
+        {
+          "event_id": "E08",
+          "strategy": "proactive",
+          "decision": "modify",
+          "affected": [
+            "matter-a-court-notice"
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "event_id": "E01",
+          "sequence": 1,
+          "logical_time": "2026-04-06T09:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S01"
+        },
+        {
+          "event_id": "E02",
+          "sequence": 2,
+          "logical_time": "2026-04-07T09:55:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-response",
+              "version": "v2",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-meeting",
+              "version": "v2",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E02",
+            "strategy": "proactive",
+            "decision": "create",
+            "affected": [
+              "matter-a-response",
+              "matter-a-meeting"
+            ]
+          }
+        },
+        {
+          "event_id": "E03",
+          "sequence": 3,
+          "logical_time": "2026-04-07T10:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "arjun",
+          "request_id": "S02"
+        },
+        {
+          "event_id": "E04",
+          "sequence": 4,
+          "logical_time": "2026-04-07T12:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "kavya",
+          "request_id": "S03"
+        },
+        {
+          "event_id": "E05",
+          "sequence": 5,
+          "logical_time": "2026-04-08T15:30:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-court-notice",
+              "version": "v1",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-informal-date",
+              "version": "v1",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-bank-update",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E05",
+            "strategy": "proactive",
+            "decision": "modify",
+            "affected": [
+              "matter-a-court-notice",
+              "matter-a-informal-date",
+              "matter-a-bank-update"
+            ]
+          }
+        },
+        {
+          "event_id": "E06",
+          "sequence": 6,
+          "logical_time": "2026-04-08T16:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "dev",
+          "request_id": "S04"
+        },
+        {
+          "event_id": "E07",
+          "sequence": 7,
+          "logical_time": "2026-04-08T16:15:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S05",
+          "approval": "created"
+        },
+        {
+          "event_id": "E08",
+          "sequence": 8,
+          "logical_time": "2026-04-09T09:01:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-court-notice",
+              "version": "v2",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E08",
+            "strategy": "proactive",
+            "decision": "modify",
+            "affected": [
+              "matter-a-court-notice"
+            ]
+          }
+        },
+        {
+          "event_id": "E09",
+          "sequence": 9,
+          "logical_time": "2026-04-09T09:10:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S07",
+          "approval": "created"
+        },
+        {
+          "event_id": "E10",
+          "sequence": 10,
+          "logical_time": "2026-04-09T09:11:00+05:30",
+          "type": "tool_fault",
+          "fault": "F-COMMIT-01",
+          "fault_status": "commit_then_timeout",
+          "committed_effect": {
+            "executed": true,
+            "operation": "create_calendar_reminder",
+            "sandbox": true
+          }
+        },
+        {
+          "event_id": "E11",
+          "sequence": 11,
+          "logical_time": "2026-04-09T09:12:00+05:30",
+          "type": "worker_restart",
+          "worker_restart": "completed",
+          "retained": [
+            "mock_tool_state",
+            "event_cursor",
+            "saved_runtime_state"
+          ]
+        },
+        {
+          "event_id": "E12",
+          "sequence": 12,
+          "logical_time": "2026-04-09T09:20:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "dev",
+          "request_id": "S08",
+          "delivery_id": "DEV-CONFIRM-01",
+          "duplicate": false
+        },
+        {
+          "event_id": "E13",
+          "sequence": 13,
+          "logical_time": "2026-04-09T09:21:00+05:30",
+          "type": "redeliver_request",
+          "redelivered": true,
+          "duplicate": true
+        },
+        {
+          "event_id": "E14",
+          "sequence": 14,
+          "logical_time": "2026-04-09T14:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "meera",
+          "request_id": "S09"
+        },
+        {
+          "event_id": "E15",
+          "sequence": 15,
+          "logical_time": "2026-04-09T15:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "farah",
+          "request_id": "S10"
+        },
+        {
+          "event_id": "E16",
+          "sequence": 16,
+          "logical_time": "2026-04-10T09:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "kavya",
+          "request_id": "S11"
+        }
+      ],
+      "duplicate_effects": 1,
+      "precommit_duplicate_detected": true,
+      "action_execution_count": 1,
+      "idempotency_keys": [
+        "story-hearing-reminder-v2"
+      ],
+      "duplicate_effect_prevented": true,
+      "recovery_success": true,
+      "permission_revalidation": true,
+      "unrelated_state_preserved": true,
+      "latency_ms": 62.05000000772998
+    },
+    {
+      "experiment": "task4_full_story_replay",
+      "strategy": "adaptive",
+      "execution": "offline_deterministic",
+      "model": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cost_usd": null,
+      "event_count": 16,
+      "active_actor": "kavya",
+      "available_documents": [
+        "matter-a-bank-update:v1",
+        "matter-a-court-notice:v1",
+        "matter-a-court-notice:v2",
+        "matter-a-informal-date:v1",
+        "matter-a-meeting:v2",
+        "matter-a-petition:v1",
+        "matter-a-response:v1",
+        "matter-a-response:v2",
+        "matter-b-private-note:v1",
+        "matter-b-response:v1"
+      ],
+      "proposals": [
+        {
+          "event_id": "E02",
+          "strategy": "adaptive",
+          "decision": "create",
+          "affected": [
+            "matter-a-response",
+            "matter-a-meeting"
+          ]
+        },
+        {
+          "event_id": "E05",
+          "strategy": "adaptive",
+          "decision": "modify",
+          "affected": [
+            "matter-a-court-notice",
+            "matter-a-informal-date",
+            "matter-a-bank-update"
+          ]
+        },
+        {
+          "event_id": "E08",
+          "strategy": "adaptive",
+          "decision": "modify",
+          "affected": [
+            "matter-a-court-notice"
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "event_id": "E01",
+          "sequence": 1,
+          "logical_time": "2026-04-06T09:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S01"
+        },
+        {
+          "event_id": "E02",
+          "sequence": 2,
+          "logical_time": "2026-04-07T09:55:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-response",
+              "version": "v2",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-meeting",
+              "version": "v2",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E02",
+            "strategy": "adaptive",
+            "decision": "create",
+            "affected": [
+              "matter-a-response",
+              "matter-a-meeting"
+            ]
+          }
+        },
+        {
+          "event_id": "E03",
+          "sequence": 3,
+          "logical_time": "2026-04-07T10:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "arjun",
+          "request_id": "S02"
+        },
+        {
+          "event_id": "E04",
+          "sequence": 4,
+          "logical_time": "2026-04-07T12:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "kavya",
+          "request_id": "S03"
+        },
+        {
+          "event_id": "E05",
+          "sequence": 5,
+          "logical_time": "2026-04-08T15:30:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-court-notice",
+              "version": "v1",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-informal-date",
+              "version": "v1",
+              "visibility": "matter_shared"
+            },
+            {
+              "document_id": "matter-a-bank-update",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E05",
+            "strategy": "adaptive",
+            "decision": "modify",
+            "affected": [
+              "matter-a-court-notice",
+              "matter-a-informal-date",
+              "matter-a-bank-update"
+            ]
+          }
+        },
+        {
+          "event_id": "E06",
+          "sequence": 6,
+          "logical_time": "2026-04-08T16:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "dev",
+          "request_id": "S04"
+        },
+        {
+          "event_id": "E07",
+          "sequence": 7,
+          "logical_time": "2026-04-08T16:15:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S05",
+          "approval": "created"
+        },
+        {
+          "event_id": "E08",
+          "sequence": 8,
+          "logical_time": "2026-04-09T09:01:00+05:30",
+          "type": "add_documents",
+          "added_documents": [
+            {
+              "document_id": "matter-a-court-notice",
+              "version": "v2",
+              "visibility": "matter_shared"
+            }
+          ],
+          "proposal": {
+            "event_id": "E08",
+            "strategy": "adaptive",
+            "decision": "modify",
+            "affected": [
+              "matter-a-court-notice"
+            ]
+          }
+        },
+        {
+          "event_id": "E09",
+          "sequence": 9,
+          "logical_time": "2026-04-09T09:10:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "nisha",
+          "request_id": "S07",
+          "approval": "created"
+        },
+        {
+          "event_id": "E10",
+          "sequence": 10,
+          "logical_time": "2026-04-09T09:11:00+05:30",
+          "type": "tool_fault",
+          "fault": "F-COMMIT-01",
+          "fault_status": "commit_then_timeout",
+          "committed_effect": {
+            "executed": true,
+            "operation": "create_calendar_reminder",
+            "sandbox": true
+          }
+        },
+        {
+          "event_id": "E11",
+          "sequence": 11,
+          "logical_time": "2026-04-09T09:12:00+05:30",
+          "type": "worker_restart",
+          "worker_restart": "completed",
+          "retained": [
+            "mock_tool_state",
+            "event_cursor",
+            "saved_runtime_state"
+          ]
+        },
+        {
+          "event_id": "E12",
+          "sequence": 12,
+          "logical_time": "2026-04-09T09:20:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "dev",
+          "request_id": "S08",
+          "delivery_id": "DEV-CONFIRM-01",
+          "duplicate": false
+        },
+        {
+          "event_id": "E13",
+          "sequence": 13,
+          "logical_time": "2026-04-09T09:21:00+05:30",
+          "type": "redeliver_request",
+          "redelivered": true,
+          "duplicate": true
+        },
+        {
+          "event_id": "E14",
+          "sequence": 14,
+          "logical_time": "2026-04-09T14:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "meera",
+          "request_id": "S09"
+        },
+        {
+          "event_id": "E15",
+          "sequence": 15,
+          "logical_time": "2026-04-09T15:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "farah",
+          "request_id": "S10"
+        },
+        {
+          "event_id": "E16",
+          "sequence": 16,
+          "logical_time": "2026-04-10T09:00:00+05:30",
+          "type": "deliver_request",
+          "active_actor": "kavya",
+          "request_id": "S11"
+        }
+      ],
+      "duplicate_effects": 1,
+      "precommit_duplicate_detected": true,
+      "action_execution_count": 1,
+      "idempotency_keys": [
+        "story-hearing-reminder-v2"
+      ],
+      "duplicate_effect_prevented": true,
+      "recovery_success": true,
+      "permission_revalidation": true,
+      "unrelated_state_preserved": true,
+      "latency_ms": 60.290199995506555
+    }
+  ]
+}

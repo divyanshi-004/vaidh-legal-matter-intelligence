@@ -1,0 +1,16 @@
+{
+  "experiment": "task5_prompt",
+  "case_id": "C10",
+  "strategy": "static",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "prompt_text": "Use supplied sources and current approval state.",
+  "retained": true,
+  "rollback_available": false,
+  "task_success": true,
+  "regression_rate": 0.0,
+  "rollback_decision": "retained"
+}

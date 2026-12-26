@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-23T18:30:23.540697+00:00",
+  "sdk_version": "3.76.1",
+  "key_environment_variable": "LLM_API_KEY",
+  "key_detected": true,
+  "endpoint": "https://api.openai.com/v1",
+  "configured_model": "gpt-6-luna",
+  "api_method": "responses.create",
+  "request": {
+    "model": "gpt-6-luna",
+    "input": "Reply with OK."
+  },
+  "authentication_succeeded": true,
+  "request_succeeded": true,
+  "returned_model": "gpt-6-luna",
+  "output_text": "OK",
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 5,
+    "total_tokens": 15
+  },
+  "latency_ms": 5820.5,
+  "request_id": "resp_0589bf1460bfd594006b2c133da9c087d091ec6205f626cd3d",
+  "estimated_cost_usd": 3.5e-06,
+  "http_status": null,
+  "safe_error": null,
+  "status": "Connection confirmed"
+}

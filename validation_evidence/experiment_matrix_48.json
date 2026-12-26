@@ -1,0 +1,25 @@
+{
+  "source": "..\\runtime\\benchmark_results.json",
+  "run_count": 48,
+  "prompt_counts": {
+    "static": 16,
+    "manual": 16,
+    "automatic": 16
+  },
+  "case_counts": {
+    "C01": 3,
+    "C02": 3,
+    "C03": 3,
+    "C04": 3,
+    "C05": 3,
+    "C06": 3,
+    "C07": 3,
+    "C08": 3,
+    "C09": 3,
+    "C10": 9,
+    "C11": 3,
+    "C12": 9
+  },
+  "execution": "offline_deterministic",
+  "live": false
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "task2_memory",
+  "case_id": "C03-equivalent",
+  "strategy": "selective_provenance",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "answer_accuracy": true,
+  "memory_recall": 2,
+  "write_precision": 1.0,
+  "context_size_proxy": 49,
+  "information_loss": 0,
+  "stale_fact_errors": 0,
+  "permission_violations": 0
+}

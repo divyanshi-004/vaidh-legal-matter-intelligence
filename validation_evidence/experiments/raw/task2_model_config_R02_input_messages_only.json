@@ -1,0 +1,257 @@
+{
+  "experiment": "task2_model_configurations",
+  "case_id": "R02",
+  "strategy": "input_messages_only",
+  "execution": "live_llm",
+  "model": "gpt-6-luna",
+  "input_tokens": 5931,
+  "output_tokens": 2508,
+  "total_tokens": 8439,
+  "cost_usd": 0.0018471,
+  "latency_ms": 20075.36,
+  "planning_request_id": "resp_0d0b3d05a4502073006b2c29df23a487d0816f20213d943359",
+  "synthesis_request_id": "resp_080f69ed8b06119f006b2c29e855bc87d0a1635e2574156a93",
+  "memory_strategy": "selective_provenance_fixed",
+  "memory_context_included": true,
+  "retrieval_profile": "plain",
+  "retrieval_method": "offline_bm25_fallback",
+  "actor": "arjun",
+  "matter": "A",
+  "citation_valid": true,
+  "memory_recall": 1,
+  "context_size_proxy": 79,
+  "model_synthesis": "## Evidence-grounded brief\n\n### Bottom line\nThe supplied judgments **do not support** a rule that financial difficulty necessarily invalidates every full-and-final settlement. They treat pressure, voluntariness and discharge as **fact-specific questions**. Financial necessity may help explain why a party signed a no-demand certificate, but the excerpt says the case must be made out and proved; it does not make hardship alone conclusive. [sc-ab2a746e4d3deaf9:plain:0028]\n\n### Findings from the supplied excerpts\n- One excerpt recognizes that a contractor with substantial investment may be unable to refuse payment, perhaps because of liabilities to banks or others, and that a public-sector employer may have the upper hand or require a “No-Demand Certificate.” It immediately cautions that **each case must be considered on its own facts** and that the alleged pressure must be proved before the arbitrator. This supports treating financial pressure as relevant evidence—not an automatic rule of invalidity. [sc-ab2a746e4d3deaf9:plain:0028]\n- The same judgment says a signed discharge voucher is not invariably a bar where its validity is challenged on grounds such as fraud, coercion or undue influence. It also describes cases where the court found accord and satisfaction and no evidence supporting the challenge. The distinction is between a genuine, supported challenge and a bare assertion—not between hardship and no hardship. [sc-ab2a746e4d3deaf9:plain:0030]\n- Another excerpt describes a contrasting situation: money received **unconditionally**, with full-and-final satisfaction acknowledged in a separate written receipt, and records a finding of accord and satisfaction. [sc-d49d61fc4803b680:plain:0011]\n- The excerpts also report earlier arbitration decisions treating whether a contract was fully worked out or payment was in full settlement as questions for the arbitrator when disputed. Those passages concern arbitrability/referral, not a final finding that the settlement was invalid. [sc-d49d61fc4803b680:plain:0009–0011; sc-abaf0e20b5b849c1:plain:0028]\n\n### Contrasts and limits\nThe excerpts describe materially different circumstances: a contractor alleging pressure in a setting of financial exposure and a stronger employer; and a receipt of unconditional payment accompanied by a separate written acknowledgment. They therefore support factual comparison, not a universal result. The arbitration passages also should not be overstated: referral of a disputed settlement issue does **not itself establish** that the settlement is invalid. The cited discussions refer to the Arbitration Act, 1940, and the supplied fragments do not provide enough context to determine the precise reach of each passage under the law applicable here.\n\n### What remains to be established for this matter\nThe permitted matter-shared note says only that Matter A uses a corrected response and meeting and that **bank evidence is still missing**; the note is marked unverified. It does not establish financial distress, coercion, or the terms or voluntariness of any settlement. Before relying on these judgments, establish at least:\n\n1. Whether there was a full-and-final settlement, and its exact terms, timing and supporting documents.\n2. Whether payment was conditional on signing a discharge/no-demand certificate, or was received unconditionally.\n3. The party’s financial position **at the time**, including the missing bank evidence, and whether it constrained the choice to sign.\n4. What conduct by the other party allegedly exerted pressure, and evidence linking that conduct to execution of the settlement.\n5. Whether the challenge was raised contemporaneously and consistently, and what evidence supports or undermines voluntariness.\n\n### Uncertainty\nThe supplied material consists of excerpts, not complete judgments; several document fragments are unrelated to settlement validity. Case names, full procedural context, governing law for this matter, and the matter’s settlement documents are not established by the supplied evidence. The draft’s categorical rule should therefore be replaced with a fact-specific proposition, not treated as established law.",
+  "tool_trace": [
+    {
+      "task_id": "identify_supplied_judgments",
+      "capability": "retrieve_metadata",
+      "input": {
+        "profile": "metadata",
+        "query": "Identify all supplied judgments and retrieve case name, court, jurisdiction, date, procedural posture, and available citation details."
+      },
+      "dependencies": [],
+      "status": "completed",
+      "result": {
+        "query": "Identify all supplied judgments and retrieve case name, court, jurisdiction, date, procedural posture, and available citation details.",
+        "profile": "metadata",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "metadata",
+            "document_id": "sc-46177ea269acd6e5",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-46177ea269acd6e5:metadata:0009",
+            "text": "r on behalf of a person claiming to be the real owner of such property. It means that once a property is found to have been held benami the real owner is deprived of such a defence against the person in whose name the property is held or any other person. In other words, in its sweep Section 4(2) engulfs past benarni transactions also. (3) When an Act is declaratory in nature, the presumption against retrospectivity is not applicable. A statute declaring the benami transactions to be unenforceable belongs to this type. The presumption against taking away vested right will not apply in this case inasmuch as under law it is the benamidar in whose name the property stands, and law only enabled the real owner to recover the property from him which right has now been ceased by the Act. In one sense there was a right to recover or resist in the real owner against the benamidar. Ubi jus ibi remedium. Where the remedy is barred, the right is rendered unenforceable. (4) When the law nullifies the defences available to the real owners in recovering the benami property from the benamidar, the law must apply irrespective of the time of the benami transactions. The expression \"shall lie\" under Section 4(1) and \"shall be allowed\" in Section 4(2) are prospective and shall apply to present (future stages) and future suits, claims or action only. (5) the word \"suits\" would include appeals and further appeals as appeals are in continuation of the suits. This is an aspect of procedural law and, therefore, when procedure is changed for deciding any such proceedings between the parties the provisions of such procedural law can be applied to such pending proceedings by necessary implication. (6) Repelling the contention that rights of the parties to a suit would be determined on the basis of rights available to them on the date of filing of the suit and distinguishing the judgment of this Court in Nand Kishore Marwah v. Samundri Devi it was observed that the aforesaid case was for evicti",
+            "source_start": 15300,
+            "source_end": 17300,
+            "source_text_sha256": "223dc127c8bbfefa9408ee8fa6c05e273a51dd95bf60ee8beff00676ee34cc63",
+            "score": 16.90957738837398,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028",
+            "text": " that the section, as originally enacted, was facsimile with Article 11 of the Uncitral Model of law of arbitration on which the Arbitration Act was drafted and enacted.\" (emphasis supplied) While exercising jurisdiction under Section 11 as the judicial forum, the court may exercise the prima facie test to screen and knockdown ex facie meritless, frivolous, and dishonest litigation. Limited jurisdiction of the Courts would ensure expeditious and efficient disposal at the referral stage. At the referral stage, the Court can interfere \"only\" when it is \"manifest\" that the claims are ex facie time barred and dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows : 19 (2021) 2 SCC 1. \"148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act and Limitation Act, arbitration shall be deemed to have commenced on the date referred to in Section 21. Limitation law is procedural and normally disputes, being factual, would be for the arbitrator to decide guided by the facts found and the law applicable. The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. All other cases should be referred to the Arbitral Tribunal for decision on merits. Similar would be the position in case of disputed \"no-claim certificate\" or defence on the plea of novation and \"accord and satisfaction\". As observed in Premium Nafta Products Ltd. [Fili Shipping Co. Ltd. v. Premium Nafta Products Ltd., 2007 UKHL 40 : 2007 Bus LR 1719 (HL)] , it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held",
+            "source_start": 47600,
+            "source_end": 49600,
+            "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+            "score": 15.354576070559691,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-2a0201a6338e4e2f",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-2a0201a6338e4e2f:metadata:0004",
+            "text": "hen took us through the impugned judgment, and stated that the observations made on merits were themselves erroneous and that \"serious disputes as to jurisdiction\" would not amount to lack of jurisdiction. He also stated that, at best, there can be stated to be a mere error of law, which could not, in any case, be interfered with under Article 227 of the Constitution of India.\n\n9) Mr. K.M. Nataraj, learned Additional Solicitor General appearing on behalf of the respondent, took us through the facts and was at pains to point out that under the relevant clause of the contract, which is Clause 27.1, the notice invoking the arbitration must specify all points of dispute with the details of the amount claimed at the time of invocation of arbitration and not thereafter. He stressed the fact that even a cursory reading of the notice dated 02.11.2017 would show that it was confined to illegal termination and did not raise any plea as to the ban that was imposed for two years. He further went on to distinguish the SBP & Co. (supra) stating that it only applied at a stage where an order of the Arbitral Tribunal was sought to be interfered with directly under Article 226/227, in which context the seven-Judge bench made its observations. The present is a case where the Tribunal's orders had travelled to the first appellate court, which appeal was then dismissed, as a result of which the first appellate court's order came directly under the supervisory jurisdiction of the High Court under Article 227. He then referred to Punjab Agro Industries Corporation Limited vs. Kewal Singh Dhillon, (2008) 10 SCC 128 which is a judgment which distinguished SBP & Co. (supra) in a case in which an article 227 petition was held to be maintainable against an order rejecting a Section 11 application for appointment of an Arbitrator. He then referred to several judgments stating that the power under Article 227, though to be sparingly exercised, can certainly be exercised in cases of patent lack ",
+            "source_start": 6800,
+            "source_end": 8800,
+            "source_text_sha256": "e9ce9d1c7d979d3950901bf77b1a546efcaca466d60d4676ebbb485050b30490",
+            "score": 13.240496118830473,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1054.1693000122905
+    },
+    {
+      "task_id": "check_relevant_authorities",
+      "capability": "search_judgments",
+      "input": {
+        "profile": "plain",
+        "query": "Search within the applicable jurisdictions for authorities cited or discussed in the supplied judgments concerning whether financial difficulty alone invalidates a full-and-final settlement; use results to identify context or contrary authority, not to assume a categorical rule."
+      },
+      "dependencies": [
+        "identify_supplied_judgments"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Search within the applicable jurisdictions for authorities cited or discussed in the supplied judgments concerning whether financial difficulty alone invalidates a full-and-final settlement; use results to identify context or contrary authority, not to assume a categorical rule.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0009",
+            "text": " as may be decided by the arbitrator (s). In the event of disputes or differences arising between one public sector enterprise and a Govt. Department or between two public sector enterprises the above stipulations shall not apply, the provisions of B.P.E. Office Memorandum No. BPE/GL-001/76/MAN/2 (110-75-BPE(GM-1) dated 1st January 1976 or its amendments for arbitration shall be applicable.\"\n\nClause 52 of the agreement reads as follows: \"52. The final bill shall be submitted by the contractor within three months of physical completion of the works. No further claims shall be made by the contractor after submission of the final bill and these shall be deemed to have been waived and extinguished. Payment of those items of the bill in respect of which there is no dispute and of items in dispute, for quantities and at rates as approved by Engineer-in-Charge, shall be made within the period specified hereunder, the period being reckoned from the date of receipt of the bill by the Engineer-in-Charge: (a) Contract amount not exceeding Rs. 5 lakhs \u0016Four months. (b) Contract Amount exceeding Rs. 5 lakhs \u0016 Six months.\n\nAfter payment of the amount of the final bills payable as aforesaid has been made, the Contractor may if he so desires, reconsider his position in respect of the disputed portion of the final bill and if he fails to do so within 90 days, his disputed claim shall be dealt with as provided in contract.\"\n\n[Emphasis supplied] The issues are required to be determined having regard to the facts as which arise for consideration whether by reason of the act of the parties the old contract was substituted by a new contract. Only in the event a new contract came into being, the arbitration agreement cannot be invoked.\n\nIn Damodar Valley Corporation vs. K.K. Kar [(1974) 1 SCC 141],this Court held: \"It appears to us that the question whether there has been a full and final settlement of a claim under the contract is itself a dispute arising 'upon' or 'in relation to' or 'i",
+            "source_start": 15300,
+            "source_end": 17300,
+            "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+            "score": 21.56935776553321,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0011",
+            "text": "s.\n\nOne is whether the claim made in the arbitration is barred by limitation under the relevant provisions of the Limitation Act and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement and secondly differences must arise to which the agreement in question applied and, thirdly, that must be within time as stipulated in Section 20 of the Act.\n\nIt was held that having regard to the fact that the existence of an arbitration agreement was not denied and there had been an assertion of claim and denial thereof, the matter would be arbitrable. It was observed: In order to be entitled to ask for a reference under Section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment get weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable. [Emphasis supplied] This aspect of the matter has also been considered in Jayesh Engineerng Works (supra) wherein following L.K. Ahuja (supra) it was held: \"Whether any amount is due to be paid and how far the claim made by the appellant is tenable are matters to be considered by the arbitrator. In fact, whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the same.\"\n\nIn M/s. P.K. Ramaiah and Company (supra) the amount was received unconditionally. The full and final satisfaction was acknowledged by a separate receipt in writing. In that situation the following finding was recorded : \"Thus there is accord and satisfaction by final settlement of the claims. The subsequen",
+            "source_start": 18700,
+            "source_end": 20700,
+            "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+            "score": 21.461260186469325,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+            "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+            "source_start": 51000,
+            "source_end": 53000,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 21.156648562933444,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 876.6833999834489
+    },
+    {
+      "task_id": "retrieve_relevant_passages",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "For each supplied judgment, retrieve passages setting out the issue, material facts, settlement terms, parties’ financial circumstances and alternatives, arguments, legal test, reasoning, holding, and any qualifications concerning financial difficulty or pressure."
+      },
+      "dependencies": [
+        "identify_supplied_judgments"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "For each supplied judgment, retrieve passages setting out the issue, material facts, settlement terms, parties’ financial circumstances and alternatives, arguments, legal test, reasoning, holding, and any qualifications concerning financial difficulty or pressure.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-9675015a9a3e2793",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-9675015a9a3e2793:plain:0004",
+            "text": "l proceedings.\n\n10. Learned counsel for respondent no. 3 submitted before us that there are serious allegations of fraud and cheating levelled against the appellants in the FIR and a loss has been caused to the bank which ultimately is dealing with public money. The property of a lesser value was valued at exorbitant rates which was offered as security for the loan sanctioned. Further, there was diversion of funds which is also a criminal offence. It was further submitted that a perusal of the FIR does not lead to the conclusion that no cognizable offence is made out against the appellants. Moreover, under clause 15 of the consent terms, it was agreed between the parties that the criminal proceedings and the charges will continue as per law. It is well settled that SLP(CRL.) NO. 10078 of 2023 etc. Page 8 of 14 when a settlement is arrived at between the creditor and debtor, the offence committed as such does not come to an end. Furthermore, in view of the misconduct, the Disciplinary Authority imposed a major penalty of reduction to a lower stage in the time scale of pay on the appellant employees.\n\n11. We have heard the arguments and perused other relevant documents as also the judgment passed by the High Court.\n\n12. The moot question which arises for our consideration in the present case is whether the criminal proceedings can be quashed based upon a settlement arrived at between the parties as per the consent terms drawn and submitted before the DRT.\n\n13. The Counsel for the appellant heavily relied on the case of Gian Singh (supra) to state that their case is squarely covered by the said judgment. Relevant paragraph from the said judgment can be extracted as below:\n\nSLP(CRL.) NO. 10078 of 2023 etc. Page 9 of 14 \"60 .. criminal cases having overwhelmingly and predominantly civil flavour stand on a different footing for the purpose of quashing particularly the offences arising from commercial, financial, mercantile, civil partnership or such like transactions or t",
+            "source_start": 6800,
+            "source_end": 8800,
+            "source_text_sha256": "5c90e17a4dd88897313467cbdfee57f62321dc75b124e97ae26a3adf1d8fc345",
+            "score": 23.724769500615707,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-9675015a9a3e2793",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-9675015a9a3e2793:plain:0006",
+            "text": " be established, heinous and severe offences should not be quashed even if the parties have settled. However, this Court in Gian Singh (supra) categorically made an observation that: \"61. .. The offences of mental depravity under the Indian Penal Code or offences of moral turpitude under special statutes like Prevention of Corruption Act or the offences committed by the public servants while working in that capacity, the settlement between offender and victim can have no legal sanction at all.\"\n\n15. In the light of above, the facts of the present case are distinguishable from the facts that came for consideration before this Court in [the above case] relied on by the appellants herein.\n\n16. Another reference can be made to the judgment of this Court in Parbatbhai Aahir vs State of Gujrat SLP(CRL.) NO. 10078 of 2023 etc. Page 11 of 14 and Anr.8 wherein it was observed that, economic offenses involving financial and economic well-being of the state have implications which lie beyond the domain of a mere dispute between the private disputants. The High Court would be justified in declining to quash where the offender is involved in an activity akin to a financial or economic fraud or misdemeanour. The consequences of the act complained of upon the financial or economic system will weigh in the balance. Thus, it can be concluded that economic offences by their very nature stand on a different footing than other offences and have wider ramifications. They constitute a class apart. Economic offences affect the economy of the country as a whole and pose a serious threat to the financial health of the country. If such offences are viewed lightly, the confidence and trust of the public will be shaken.\n\n17. A profitable reference in this regard can be made to the judgment in State vs. R Vasanthi Stanley9 ( 2017) SCC Online SC 1189 (2015 SSC Online SC 815) SLP(CRL.) NO. 10078 of 2023 etc. Page 12 of 14 wherein this Court declined to quash the proceedings in a case involving al",
+            "source_start": 10200,
+            "source_end": 12200,
+            "source_text_sha256": "5c90e17a4dd88897313467cbdfee57f62321dc75b124e97ae26a3adf1d8fc345",
+            "score": 23.396977191689906,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0028",
+            "text": "ssertion of \"under influence or coercion\" can be said to have been taken by way of an afterthought.\n\n27. Even when rights and obligations of the parties are worked out, the contract does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investments, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts.\n\n28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\n\n29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\" This decision dealt with a case where there was some justification for the contention of the contractor that the `No-demand Certificate' was not given voluntarily but under coercion, and on facts, this Court felt that the question required to be examined.\n\n23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given u",
+            "source_start": 47600,
+            "source_end": 49600,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 23.1836557931842,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 904.7082999895792
+    },
+    {
+      "task_id": "compare_facts_and_holdings",
+      "capability": "compare_evidence",
+      "input": {
+        "profile": "plain",
+        "query": "Compare the supplied judgments’ material facts, settlement circumstances, legal tests, and holdings. Determine whether any judgment treats financial difficulty alone as sufficient, and identify factual or doctrinal limits on any broader proposition."
+      },
+      "dependencies": [
+        "retrieve_relevant_passages",
+        "check_relevant_authorities"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Compare the supplied judgments’ material facts, settlement circumstances, legal tests, and holdings. Determine whether any judgment treats financial difficulty alone as sufficient, and identify factual or doctrinal limits on any broader proposition.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-d3ea0c802db5c7b7",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d3ea0c802db5c7b7:plain:0018",
+            "text": "lainant and his/her witnesses when examined under Section 200 of the Code to elicit answers to find out the truth about the allegations. Only upon being satisfied that there is sufficient ground for summoning the accused to stand the trial, summons should be issued.17 Summoning order is to be passed when the complainant discloses the offence, and when there is material that supports and constitutes essential ingredients of the 17 Birla Corporation Limited v. Adventz Investments and Holdings Limited and Others, (2019) 16 SCC 610; Pepsi Foods Ltd. (Supra); and Mehmood Ul Rehman v. Khazir Mohammad Tunda, (2015) 12 SCC 420.\n\nCriminal Appeal No.2328 of 2022 Page 20 of 23 offence. It should not be passed lightly or as a matter of course.\n\nWhen the violation of law alleged is clearly debatable and doubtful, either on account of paucity and lack of clarity of facts, or on application of law to the facts, the Magistrate must ensure clarification of the ambiguities. Summoning without appreciation of the legal provisions and their application to the facts may result in an innocent being summoned to stand the prosecution/trial. Initiation of prosecution and summoning of the accused to stand trial, apart from monetary loss, sacrifice of time, and effort to prepare a defence, also causes humiliation and disrepute in the society. It results in anxiety of uncertain times.\n\n22. While summoning an accused who resides outside the jurisdiction of court, in terms of the insertion made to Section 202 of the Code by Act No. 25 of 2005, it is obligatory upon the Magistrate to inquire into the case himself or direct investigation be made by a police officer or such other officer for finding out whether or not there is sufficient ground for proceeding against the accused.18 In the present case, the said exercise has not been undertaken. 18 Vijay Dhanuka v. Najima Mamtaj, (2014) 14 SCC 638; Abhijit Pawar v. Hemant Madhukar Nimalkar, (2017) 3 SCC 528; and Birla Corporation Limited (Supra). Cri",
+            "source_start": 30600,
+            "source_end": 32600,
+            "source_text_sha256": "d194b22d9fd18b5e525450b7843101118a69828df819e84603e22292a5cb5437",
+            "score": 18.937928571688104,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-d66523f43dc503da",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d66523f43dc503da:plain:0006",
+            "text": "ed against him and such decree had remained unsatisfied. He submitted that in the present case there is no decree for arrear of rent in respect of the tenancy of the respondent No.4 and, therefore, he was not liable to be evicted under Section 39 of the Punjab Tenancy Act, 1887.\n\n6. Mr. Swarup, learned counsel for the appellant, however, submitted that the Assistant Collector by recording oral evidence adduced on behalf of the parties had not caused any prejudice to the respondent No.4. He cited the decision of the Punjab and Haryana High Court in Manohar & Ors. v. Financial Commissioner, Haryana & Ors. [2000 (2) PLJ 460] in which a Division Bench of the High Court has held that by following a lengthy procedure of framing issues, recording evidence and considering the factual and legal aspects, a tenant does not suffer any prejudice whatsoever, rather he has a better opportunity to prove his case.\n\n7. Sections 9(1)(ii), 10(2) and 14-A of the 1953 Act, on which the counsel for the parties have relied upon, are quoted hereinbelow: \"9(1)(ii) - Liability of tenant to be ejected.--(1) Notwithstanding anything contained in any other law for the time being in force, no land-owner other than a land-owner, who is a member of the Armed Forces of the Union or a Non-Resident Indian shall be competent to eject a tenant except when such tenant-- (i) .. (ii) fails to pay rent regularly without sufficient cause.\n\n.. 10(2) - Restoration of tenant ejected after the 15th of August, 1947.- (1) .. (2) On receipt of an application the Assistant Collector shall, after giving to the parties notice in writing and a reasonable opportunity to be heard, determine the dispute summarily and shall keep a memorandum of evidence and a gist of his final order with brief reasons therefor. 14-A. Procedure for ejectment and recovery of arrears of rents etc. - Notwithstanding anything to the contrary contained in any other law for the time being in force, and subject to the provisions of Section 9-A,-- ",
+            "source_start": 10200,
+            "source_end": 12200,
+            "source_text_sha256": "05fa749eefdb1c006fab895a41e1bfb7d058141a83ad33740cb8268dddfd68f3",
+            "score": 18.545728109412515,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-3b7650ffed923dad",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-3b7650ffed923dad:plain:0009",
+            "text": "that there was some mala fide intention Criminal Appeal No. 3114 of 2024 Page 8 of 31 on the part of the Company. The complainant bona fide continued to make supply under the direction of the Company.\n\nThe invoices were raised by the complainant in similar manner since 1995 to 2017 and thereafter. It appears that there was an oral direction to raise invoices in favour of 'Association' made by the Company, which indicates mala fide of the Company.\n\n19. After hearing the learned counsel for the parties and after perusing the impugned order, this Court is of the opinion that impugned order has been passed on the basis of facts and circumstances of the case after considering the evidence on record. There is no legal infirmity in the impugned orders, which may call for any interference by this Court in exercise of powers conferred under Section 482 Cr.P.C.\"\n\n5. Thus, according to the High Court, the intention on the part of the company was prima facie mala fide and the payment of Rs. 9,11,434/- could be said to be intentionally withheld.\n\nSCOPE OF INQUIRY UNDER SECTION 202 OF THE CRPC\n\n6. It is by now well settled that at the stage of issuing process it is not the duty of the Court to find out as to whether the accused will be ultimately convicted or acquitted. The object of consideration of the merits of the case at this stage could only be to determine whether there are sufficient grounds for proceeding further or not. Mere existence of some grounds which would be material in deciding whether the accused should be convicted or acquitted does not generally indicate that the case must necessarily fail. On the other hand, such grounds may indicate the need for proceeding further in order to discover the truth after a full and proper investigation. If, however, a bare perusal of a complaint or the evidence led in support of it shows essential ingredients of the offences alleged are absent or that Criminal Appeal No. 3114 of 2024 Page 9 of 31 the dispute is only of a civil ",
+            "source_start": 15300,
+            "source_end": 17300,
+            "source_text_sha256": "2baf8dffa1698d778e04ec953418e20ed536f8d228deb3ebc2392569dc99a88a",
+            "score": 18.13475452381476,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1090.4895999992732
+    }
+  ]
+}

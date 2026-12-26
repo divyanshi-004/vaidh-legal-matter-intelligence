@@ -1,0 +1,1950 @@
+{
+  "timestamp": "2026-12-23T18:46:25.144583+00:00",
+  "runs": [
+    {
+      "timestamp": "2026-12-23T18:38:18.574571+00:00",
+      "question_id": "ARBITRARY",
+      "question": "How should courts compare an agreement that waives future claims with a clause reserving disputed payment rights?",
+      "actor": "kavya",
+      "matter": "A",
+      "profile": "plain",
+      "sdk_version": "3.76.1",
+      "success": true,
+      "status": "succeeded",
+      "permission_check": {
+        "public_research_allowed": true,
+        "matter_allowed": true
+      },
+      "plan": [
+        {
+          "task_id": "identify_jurisdiction",
+          "tool": "retrieve_metadata",
+          "dependencies": []
+        },
+        {
+          "task_id": "find_cases",
+          "tool": "search_judgments",
+          "dependencies": [
+            "identify_jurisdiction"
+          ]
+        },
+        {
+          "task_id": "retrieve_case_passages",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "find_cases"
+          ]
+        },
+        {
+          "task_id": "compare_authorities",
+          "tool": "compare_evidence",
+          "dependencies": [
+            "retrieve_case_passages"
+          ]
+        },
+        {
+          "task_id": "validate_citations",
+          "tool": "validate_citations",
+          "dependencies": [
+            "compare_authorities"
+          ]
+        }
+      ],
+      "tool_trace": [
+        {
+          "task_id": "identify_jurisdiction",
+          "capability": "retrieve_metadata",
+          "input": {
+            "profile": "metadata",
+            "query": "Determine whether the research context identifies a jurisdiction, governing law, or relevant court system for interpreting an agreement that waives future claims while reserving disputed payment rights."
+          },
+          "dependencies": [],
+          "status": "completed",
+          "result": {
+            "query": "Determine whether the research context identifies a jurisdiction, governing law, or relevant court system for interpreting an agreement that waives future claims while reserving disputed payment rights.",
+            "profile": "metadata",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "metadata",
+                "document_id": "sc-abaf0e20b5b849c1",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028",
+                "text": " that the section, as originally enacted, was facsimile with Article 11 of the Uncitral Model of law of arbitration on which the Arbitration Act was drafted and enacted.\" (emphasis supplied) While exercising jurisdiction under Section 11 as the judicial forum, the court may exercise the prima facie test to screen and knockdown ex facie meritless, frivolous, and dishonest litigation. Limited jurisdiction of the Courts would ensure expeditious and efficient disposal at the referral stage. At the referral stage, the Court can interfere \"only\" when it is \"manifest\" that the claims are ex facie time barred and dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows : 19 (2021) 2 SCC 1. \"148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act and Limitation Act, arbitration shall be deemed to have commenced on the date referred to in Section 21. Limitation law is procedural and normally disputes, being factual, would be for the arbitrator to decide guided by the facts found and the law applicable. The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. All other cases should be referred to the Arbitral Tribunal for decision on merits. Similar would be the position in case of disputed \"no-claim certificate\" or defence on the plea of novation and \"accord and satisfaction\". As observed in Premium Nafta Products Ltd. [Fili Shipping Co. Ltd. v. Premium Nafta Products Ltd., 2007 UKHL 40 : 2007 Bus LR 1719 (HL)] , it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held",
+                "source_start": 47600,
+                "source_end": 49600,
+                "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+                "score": 21.82193683424889,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0013",
+                "text": "concluded the transaction by recording satisfaction of their mutual rights and obligations or by receiving the final payment without objection. It may not be possible at that stage, to decide whether a live claim made, is one which comes within the purview of the arbitration clause. It will be appropriate to leave that question to be decided by the arbitral tribunal on taking evidence, along with the merits of the claims involved in the arbitration. The Chief Justice has to decide whether the applicant has satisfied the conditions for appointing an arbitrator under Section 11(6) of the Act. For the purpose of taking a decision on these aspects, the Chief Justice can either proceed on the basis of affidavits and the documents produced or take such evidence or get such evidence recorded, as may be necessary. We think that adoption of this procedure in the context of the Act would best serve the purpose sought to be achieved by the Act of expediting the process of arbitration, without too many approaches to the court at various stages of the proceedings before the Arbitral tribunal.\" \"47.(iv) The Chief Justice or the designated judge will have the right to decide the preliminary aspects as indicated in the earlier part of this judgment. These will be, his own jurisdiction, to entertain the request, the existence of a valid arbitration agreement, the existence or otherwise of a live claim, the existence of the condition for the exercise of his power and on the qualifications of the arbitrator or arbitrators.\" (emphasis supplied) This Court also examined the `competence' of the arbitral tribunal to rule upon its own jurisdiction and about the existence of the arbitration clause, when the Chief Justice or his designate had appointed the Arbitral Tribunal under section 11 of the Act, after deciding upon such jurisdictional issue. This Court held: \"We are inclined to the view that the decision of the Chief Justice on the issue of jurisdiction and the existence of a valid ar",
+                "source_start": 22100,
+                "source_end": 24100,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 20.0584698302428,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-2438a5933b0f5db1",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-2438a5933b0f5db1:metadata:0053",
+                "text": "recover damages at the rate as specified in the agreement. It was also agreed that the said liquidated damages were to be recovered by paying authorities from the bills for payment of the cost of material submitted by the contractor. If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a 'disputed claim'. The arbitrators were required to decide by considering the facts and the law applicable, whether the deduction was justified or not? That itself would indicate that the claim of the contractor was 'disputed claim' and not 'undisputed'. The reason recorded by the arbitrators that as the goods were received and bills are not disputed, therefore, the claim for recovering the amount of bills cannot be held to be 'disputed claim' is, on the face of it, unjust, unreasonable, unsustainable and patently illegal as well as against the expressed terms of the contract. As quoted above, clause 34.4 in terms provides that no interest would be payable on 'disputed claim'. It also provides that in which set of circumstances, interest amount would be paid in case of delay in payment of undisputed claim. In such case, the interest rate is also specified at 1% per month on such undisputed claim amount. Despite this clause, the arbitral tribunal came to the conclusion that it was undisputed claim and held that in law, appellant was not entitled to withhold these two payments from the invoice raised by the respondent and hence directed that the appellant was liable to pay interest on wrongful deductions at the rate of 12% p.a. from 1.4.1997 till the date of filing of the statement of claim and thereafter having regard to the commercial nature of the transaction at the rate of 18% p.a. pendente lite till payment.\n\nIt is to be reiterated that it is the primary duty of the arbitrators to enforce a promise which the p",
+                "source_start": 90100,
+                "source_end": 92100,
+                "source_text_sha256": "c5d81cd5aac4ab7165ecf4cb6b0830efb3f71b2f09bc41659d0b8d59b37c552e",
+                "score": 18.49239976166327,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2557.182200020179
+        },
+        {
+          "task_id": "find_cases",
+          "capability": "search_judgments",
+          "input": {
+            "profile": "plain",
+            "query": "Court decisions interpreting a general release, waiver, or waiver of future claims together with a clause expressly reserving disputed payment rights; include decisions addressing how the provisions are reconciled."
+          },
+          "dependencies": [
+            "identify_jurisdiction"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Court decisions interpreting a general release, waiver, or waiver of future claims together with a clause expressly reserving disputed payment rights; include decisions addressing how the provisions are reconciled.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-f779aac6b4d00d4a",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-f779aac6b4d00d4a:plain:0003",
+                "text": "l in its terms and is wide enough to include dispute as to the validity of the contract that in consequence the only right of the respondents is to agitate this question before the arbitrators and if the award goes against them to move the Court either to modify it under s. 15 of the Arbitration Act or to remit it under s. 16 or to set it aside under s. 30 on the grounds mentioned therein and that the present application for a declaration that the contract is illegal, and that the arbitration proceedings are without jurisdiction is therefore incompetent and misconceived. it cannot be disputed that the expression \"arising out of \" or \"concerning\" or \" in connection with\" or \"in consequence of\" or \"relating to this contract\" occurring in el. 14 are of sufficient amplitude to take in a dispute as to the validity of the agreement dated September 7, 1955 Vide Ruby General Insurance Co. Ltd. v. Pearey Lal ,Kumar (1) But the question is not whether el. 14 is all comprehensive but whether it could be enforced when the agreement of which it forms an integral part is held to be illegal. Logically speaking, it is difficult to conceive how when an agreement found to be bad, any portion of it can held to be good. When the whole perishes, its parts also must perish. 'Ex nihilo nil fit'. On principle therefore it must be held that when an 189 agreement is invalid every part of it including the clause as to arbitration contained therein must also be invalid. That indeed is what has been laid down in the decisions which have been cited before us. The leading case on the subject is the decision of the House of Lords in Heyman v. Dacwins Ltd(1). There the question was whether repudiation of a contract by a party thereto had the effect of annulling' the arbitration clause contained therein. It was held that it had not. It was in this context that the law as to the circumstances under which an arbitration clause in an agreement would become unenforceable came in for elaborate discussion",
+                "source_start": 5100,
+                "source_end": 7100,
+                "source_text_sha256": "3699314821d425e3a20ffc313abf082719630e3e6d516c93e17ef1fc1a106777",
+                "score": 22.521050367423616,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-1092492e858b2ace",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-1092492e858b2ace:plain:0002",
+                "text": "d levies taxes and other assessments and has, got its own funds, The fact that the Government and other local authorities might make grants to the Board does not mean that all the funds of the Board are Government funds or Government property. The provisions we have set out above are enough to establish that the Board is a 'local authority' within the meaning of that expression as defined in clause (31) of section 3 of the General Clauses Act, 1897. Indeed this position does not seem to have been disputed by the petitioner before the High Court in the course of his argument. We do not, therefore, think that the mere fact that the respondent was appointed as Chairman of the Board by the Government would make him a person holding an office under the State Government. We may in this connection refer to certain decisions of this Court. In Maulana Abdul Shakur v. Rikhabchand & Anr.(1) this Court held : \"The power of the Government to appoint a person to an office of profit or to continue him in that office or revoke his appointment at their discertion and payment from out of Government revenues are important factors in determining whether that person is holding an office of profit under the Government.\"\n\nWe have already pointed out that in this case the payments to the respondent are not from out of the Government revenues.\n\nIn Shivamurthy Swami v. Agadi Sanganna Andanappa(2) this Court pointed out \".. the office in question must have been held under a Government and to that some pay, salary, emoluments or allowance is attached.. This Court in several decisions had laid down the tests for finding out whether an office in question is an office under a Government and whether it is an office of profit. Those tests are : (1) Whether the Government makes the appointment; (2) Whether the Government has right to remove or dismiss the holder; (3) Whether the Government pays the remuneration; (4) What are the functions of the holder?\n\nDoes he perform then for the Government and (",
+                "source_start": 3400,
+                "source_end": 5400,
+                "source_text_sha256": "b3f9d20d56504c387b7d379bba367c025cb756a17fd5247123bfaeb06f286ac0",
+                "score": 20.972334757725047,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+                "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+                "source_start": 51000,
+                "source_end": 53000,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 20.24527033427674,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1821.7081000038888
+        },
+        {
+          "task_id": "retrieve_case_passages",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "For potentially relevant decisions, retrieve the agreement language and judicial passages addressing the scope of the release or waiver, the payment reservation, and how the court interpreted the provisions together."
+          },
+          "dependencies": [
+            "find_cases"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "For potentially relevant decisions, retrieve the agreement language and judicial passages addressing the scope of the release or waiver, the payment reservation, and how the court interpreted the provisions together.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-2438a5933b0f5db1",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-2438a5933b0f5db1:plain:0001",
+                "text": "f the Act or the terms of the Contract between the parties, the said award can be and is required to be set aside by the Court while exercising jurisdiction under Section 34 of the Act.\n\nMr. Dushyant Dave, learned senior counsel appearing on behalf of respondent - company submitted to the contrary and contended that the Court's jurisdiction under Section 34 is limited and the award could be set aside mainly on the ground that the same is in conflict with the 'Public Policy of India'. According to his submission, the phrase 'Public Policy of India' cannot be interpreted to mean that in case of violation of some provisions of law, the Court can set aside the award.\n\nFor deciding this controversy, we would refer to the relevant part of Section 34 which reads as under:- \"34. Application for setting aside arbitral award - (1) Recourse to a court against an arbitral award may be made only by an application for setting aside such award in accordance with sub-section (2) and sub-section (3). (2) An arbitral award may be set aside by the court only if- (a) the party making the application furnishes proof that- (i) a party was under some incapacity, or (ii) the arbitration agreement is not valid under the law to which the parties have subjected it or, failing any indication thereon, under the law for the time being in force; or (iii) the party making the application was not given proper notice of the appointment of an arbitrator or of the arbitral proceedings or was otherwise unable to present his case; or (iv) the arbitral award deals with a dispute not contemplated by or not falling within the terms of the submission to arbitration, or it contains decisions on matters beyond the scope of the submission to arbitration;\n\nProvided that, if the decisions on matters submitted to arbitration can be separated from those not so submitted, only that part of the arbitral award which contains decisions on matters not submitted to arbitration may be set aside; or\n\n(v) the composition o",
+                "source_start": 1700,
+                "source_end": 3700,
+                "source_text_sha256": "c5d81cd5aac4ab7165ecf4cb6b0830efb3f71b2f09bc41659d0b8d59b37c552e",
+                "score": 18.086995770568887,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-2438a5933b0f5db1",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-2438a5933b0f5db1:plain:0031",
+                "text": "layed supply(ies). However, where in judgment of ONGC, the supply of partial quantity does not fulfill the operating need, LD will be imposed on full value of the supply order.\n\n34.4 Delay in Release of Payment: - In case where payment is to be made on satisfactory receipt of materials at destination or where payment is to be made after satisfactory commissioning of the equipment as per terms of the supply order. ONGC shall make payment within 60 days of receipt of invoice / claim complete in all respects. Any delay in payment on undisputed claim / amount beyond 60 days of the receipt of invoice / claim will attract interest @ 1% per month. No interest will be paid on disputed claims. For interest on delayed payments to small scale and Ancillary Industrial Undertakings, the provisions of the \"Interest of delayed payments to small scale and Ancillary Industrial Undertakings Act, 1993 will govern.\" Mr. Desai referred to the decision rendered by this Court in Delta International Ltd. v. Shyam Sundar Ganeriwalla and another [(1999) 4 SCC 545] and submitted that for the purpose of construction of contracts, the intention of the parties is to be gathered from the words they have used and there is no intention independent of that meaning. It cannot be disputed that for construction of the contract, it is settled law that the intention of the parties is to be gathered from the words used in the agreement. If words are unambiguous and are used after full understanding of their meaning by experts, it would be difficult to gather their intention different from the language used in the agreement. If upon a reading of the document as a whole, it can fairly be deduced from the words actually used therein that the parties had agreed on a particular term, there is nothing in law which prevents them from setting up that term. {Re: Modi & Co. v. Union of India [(1968) 2 SCR 565]}. Further, in construing a contract, the Court must look at the words used in the contract unless they are",
+                "source_start": 52700,
+                "source_end": 54700,
+                "source_text_sha256": "c5d81cd5aac4ab7165ecf4cb6b0830efb3f71b2f09bc41659d0b8d59b37c552e",
+                "score": 16.78552373716352,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-45e5c37cca63743f",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-45e5c37cca63743f:plain:0034",
+                "text": "g of the words used in the Statute would be self defeating.\"\n\nRecently, again Supreme Court in Grasim Industries Ltd. v. Collector of Customs, Bombay, (2002) 4 SCC 297 has followed the same principle and observed: \"Where the words are clear and there is no obscurity, and there is no ambiguity and the intention of the legislature is clearly conveyed, there is no scope for Court to take upon itself the task of amending or altering the statutory provisions.\"\n\nThus, the Court can safely apply rule of plain construction and legislative intent in light of the object sought to be achieved by the enactment. While interpreting the provisions of the Act, it is not necessary for the Court to implant, or to exclude the words, or over emphasize language of the provision where it is plain and simple. The provisions of the Act should be permitted to have their full operation rather than causing any impediment in their application by unnecessarily expanding the scope of the provisions by implication. We are unable to persuade ourselves to agree with the reasoning given and view taken by the Tribunal in this regard, in the impugned order. Even though the Tribunal referred to the dictum of the Court in the case of Tek Chand Bhatia (supra), it still concluded that the use of the words `any' and `or' were the expressions of wide magnitude and that 'any' being an adjective qualifies the nouns under the relevant provisions, i.e. directions, decisions and orders, all were appealable without exception. The expression `any', in fact, qualifies each of the three expressions `direction issued or decision made or order passed'. It cannot be said that it signifies any one of them and, particularly, only `direction issued'. All these words have been used by the legislature consciously and with a purpose. It has provided for complete mechanism ensuring their implementation under the provisions of the Act, for example, under Section 26(1) the Commission is expected to make a decision by formation ",
+                "source_start": 57800,
+                "source_end": 59800,
+                "source_text_sha256": "1471f34cba7392df9d28ae728256e1b79f06614a327715f7f613c8ed39135ccc",
+                "score": 16.416365256983585,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1268.9160000008997
+        },
+        {
+          "task_id": "compare_authorities",
+          "capability": "compare_evidence",
+          "input": {
+            "profile": "plain",
+            "query": "Compare retrieved decisions by jurisdiction, wording of the waiver and reservation, whether the payment dispute was identified, interpretive method, and outcome. Distinguish fact-specific findings from broader propositions."
+          },
+          "dependencies": [
+            "retrieve_case_passages"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Compare retrieved decisions by jurisdiction, wording of the waiver and reservation, whether the payment dispute was identified, interpretive method, and outcome. Distinguish fact-specific findings from broader propositions.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-c3a5bc2ef42ce65e",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-c3a5bc2ef42ce65e:plain:0016",
+                "text": "he High Court are manifestly perverse and based on no evidence.\n\nIt is very difficult to lay down a rule of universal application, but the principles mentioned above and those adumbrated in the authorities of this Court cited supra provide sufficient guidelines for this Court to decide criminal appeals by special leave. Thus in a criminal appeal by special leave, this Court at the hearing examines the evidence and the judgment of the High Court with the limited purpose of determining whether or not the High Court has followed the principles enunciated above. Where the Court finds that the High Court has committed no violation of the various principles laid down by this Court and has made a correct approach and has not ignored or overlooked striking features in the evidence which demolish the prosecution case, the findings of fact arrived at by the High Court on an appreciation of the evidence in the circumstances of the case would not be disturbed.\n\n9. Much time, energy and expense could be saved if the principles enunciated above are strictly adhered to by counsel for the parties and they confine their arguments within the four corners of those principles and they cooperate in this sound and subtle judicial method without transgressing the limits imposed by the decisions of this Court on its power to interfere with the concurrent findings of fact.\"\n\nIn Shivnarayan Laxminarayan Joshi (supra), it was held as under: \"..On a perusal of the record and judgment of the High Court we are clearly of the opinion that these appeals are concluded by findings of facts. It is well settled that this Court in special leave will not interfere with concurrent findings of facts unless the findings are vitiated by a grave error of law or by an error which leads to serious and substantial miscarriage of justice. After a perusal of the judgment of the courts below we find ourselves in complete agreement with the view taken by the High Court and are unable to find any special circumstanc",
+                "source_start": 27200,
+                "source_end": 29200,
+                "source_text_sha256": "13df1dceb3214149630a4e4bb01059cabfbf9e5de71c17680322120142693194",
+                "score": 16.132660768684865,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-8dc1834aef48911f",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-8dc1834aef48911f:plain:0018",
+                "text": "ee with regard to the interpretation of any provision or any matter arising out of the provisions, no such dispute or difference would be referred to the arbitration of the Authority when a Rating Committee has been constituted and is making the necessary enquiry. Having regard to the urgency of the matter and the proviso to para XVI just referred to, it seems more likely that Parliament did not want to prevent the constitution of the Rating Committee except when there was an important dispute involving the interpretation of the provisions of the: Schedule and such a dispute was already before the Authority. The matter is not free from difficulty. It is perfectly arguable that if' the State Government while implementing the Act is liable to submit to the arbitration of the Authority, there was no good reason why the Board taking over the functions of the State Government should not be so liable in similar circumstances. Then again it is not clear on a comparison of the wording of the second proviso of section 57A and the wording of para XVI of the Sixth Schedule whether Parliament wanted for the purposes of both provisions that the Authority should 504 be approached not merely for the interpretation of the provisions of the Sixth Schedule but also sundry matters of detail arising out of the provisions. It is for the legislature to remove doubts and uncertainties. But as things now stand and in the light of the decision of this Court in The Amalgamated Electricity Co. Ltd. v. N. S. Bathana already referred to we must say that in the absence of any express provision substituting the Board in the place of the State Government for the purposes of arbitration in a dispute or difference between the Board and the licensee, we cannot construe the second proviso as contemplating an arbitration before an Authority in a dispute to which only the licensee and the Board are parties. Nor is there any substance in the contention that para XVI of the Sixth Schedule is a statutory p",
+                "source_start": 30600,
+                "source_end": 32600,
+                "source_text_sha256": "80fe569212e5adce9ae3a0203ebc5ede5319fa55568845bdd7c9ae1c44b2f5da",
+                "score": 15.341131225784634,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-6bad088d09bc41c0",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-6bad088d09bc41c0:plain:0018",
+                "text": " v. State of M.P. & Ors., AIR (1986) SC 1929. Dr. Singhvi has also submitted that it is sig-nificant to note that the agreement with the appellants since struck down contained an identical renewal clause and the appellants gladly accepted such renewal clause in the agreement in their favour though such agree-ments being illegal for different reasons were struck down by the court. Dr. Singhvi has further submitted that the renewal clause must give some kind of protectable right, interest or claim to the grantee, additional to the right available to a person without any renewal clause at all. The renewal clause has to be given some meaning, effect and scope and cannot be rendered superfluous, otiose or redundant.\n\nDr. Singhvi has also submitted that the existence of the renewal clause in the context of the classification of two categories of the industrial units as already explained must itself and necessarily lead to the exclusion of all the other forms of public dealing like tender, auction etc. As long as the classification and the reservation made in favour of units invited under the industrial policy along with the agreement with renewal clause are upheld, the act of renewal cannot be invalidated on the ground of absence of invitation of tender or holding auction. Dr. Singhvi has submitted that in the present case, the power of negotiation stood conferred and tender/auction stood automatically and necessarily excluded from the very date of the two contracts in 1979 which contained the renewal clause. Dr. Singhvi has further submitted that in any event, it is well established that tender/auction is not the only or sole method of distribution of State largesse. Even in the absence of specific contract or agreements, State largesse may be dealt with by negotiation and not through tender or auction. In support of the contention that in appropriate case, by negotia-tion, State largesse can be dispensed with, Dr. Singhvi has relied on the decisions of this Court in Kas",
+                "source_start": 30600,
+                "source_end": 32600,
+                "source_text_sha256": "0061bd8fe5843ceccf3ffa6cc142698878d584368141269cbc1ca4d5f8e47687",
+                "score": 14.797873607409846,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1885.122700012289
+        }
+      ],
+      "model_synthesis": "## Evidence-grounded brief\n\n**Short answer:** Courts should not treat a waiver of future claims and a reservation or treatment of disputed payment rights as equivalent. A genuine, comprehensive settlement may extinguish claims; a payment clause that addresses how disputed amounts are handled—or that preserves a dispute—does not by itself establish that the underlying payment right was surrendered. The supplied evidence supports that distinction, but does not include the text of a specific future-claims waiver or express authority construing an express reservation clause.\n\n### Findings\n\n- **Settlement or discharge:** A full-and-final receipt or discharge voucher is not automatically a bar to arbitration where its validity is challenged for fraud, coercion or undue influence. The supplied authority says courts examined whether there was actual accord and satisfaction and whether evidence supported the challenge; it also distinguishes a plea of mistake from those challenges. **[sc-ab2a746e4d3deaf9:plain:0030]**\n\n- **Referral-stage approach:** Under the cited Section 11 approach, courts may refuse referral only where it is manifest that the claim is dead/time-barred or that no dispute subsists. Disputed no-claim certificates, novation and accord-and-satisfaction defenses ordinarily go to the tribunal. **[sc-abaf0e20b5b849c1:metadata:0028]**\n\n- **Payment provisions:** The supplied contract provided interest for delayed payment of *undisputed* claims and no interest on disputed claims. The court’s reasoning treated a contractor’s demand to recover deductions as a disputed claim: whether the deduction was justified was for the arbitrators to decide. The dispute classification affected interest, not necessarily the existence of the underlying payment claim. **[sc-2438a5933b0f5db1:plain:0031; sc-2438a5933b0f5db1:metadata:0053]**\n\n### Comparison and inference\n\nA waiver is evidence of an asserted agreement to relinquish claims; its scope and validity depend on the actual words, surrounding circumstances and any supported challenge. A reservation of disputed payment rights points in the other direction: it can indicate that the parties have not resolved the payment issue. **That comparison is an inference from the supplied evidence, not a quoted rule about express reservation clauses.**\n\nAccordingly, courts should examine the documents as a whole and distinguish (1) whether a claim was released or settled from (2) whether a payment is disputed, and from (3) whether a contract limits interest on disputed payments. At the referral stage, the supplied authority counsels against finally deciding a genuinely disputed settlement or payment issue unless the absence of a live dispute is manifest.\n\n### Tensions, gaps and uncertainty\n\n- The evidence includes an earlier formulation giving the referring court a role in deciding whether a live claim exists, while the later Section 11 formulation limits intervention to manifest cases. The supplied material indicates that earlier decisions discussed the 1940 Act and that the later approach addresses the newer framework; it does not provide enough context to reconcile every authority or identify their full procedural settings. **[sc-ab2a746e4d3deaf9:metadata:0013; sc-ab2a746e4d3deaf9:plain:0030; sc-abaf0e20b5b849c1:metadata:0028]**\n- The supplied excerpts do not provide the wording, timing or context of the proposed future-claims waiver or reservation, nor evidence of negotiation, consideration, pressure, payment conditions or conduct after signing. Those facts could materially affect whether there was a genuine settlement and what claims it covered.\n- The materials support a distinction between settlement and disputed-payment treatment, but do not establish a categorical rule for every waiver of *future* claims or every express reservation clause.",
+      "relevant_judgments": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0013"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-2438a5933b0f5db1:metadata:0053"
+        },
+        {
+          "document_id": "sc-f779aac6b4d00d4a",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-f779aac6b4d00d4a:plain:0003"
+        },
+        {
+          "document_id": "sc-1092492e858b2ace",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-1092492e858b2ace:plain:0002"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0001"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0031"
+        },
+        {
+          "document_id": "sc-45e5c37cca63743f",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-45e5c37cca63743f:plain:0034"
+        },
+        {
+          "document_id": "sc-c3a5bc2ef42ce65e",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-c3a5bc2ef42ce65e:plain:0016"
+        }
+      ],
+      "citation_validation": {
+        "count": 10,
+        "all_valid": true
+      },
+      "execution": {
+        "mode": "live_llm",
+        "model": "gpt-6-luna",
+        "latency_ms": 6429.02,
+        "usage": {
+          "prompt_tokens": 5584,
+          "completion_tokens": 1840,
+          "total_tokens": 7424
+        },
+        "request_id": "resp_0e9e1efa4e47074f006b2c151c584c87d0bf51fd2cdaa3b45a",
+        "synthesis_latency_ms": 9335.03,
+        "synthesis_model": "gpt-6-luna",
+        "synthesis_request_id": "resp_0eb01a89d012d3d2006b2c1529f95c87d0854cca43dd2b046a",
+        "total_latency_ms": 23761.01,
+        "tool_calls": 4,
+        "estimated_cost_usd": 0.0014784
+      },
+      "safe_error": null,
+      "api_succeeded": true,
+      "returned_model": "gpt-6-luna",
+      "planning_succeeded": true,
+      "orchestration_succeeded": true,
+      "retrieval_succeeded": true,
+      "synthesis_succeeded": true,
+      "bm25_fallback_occurred": true,
+      "citation_verification": {
+        "unique_candidate_records_checked": 12,
+        "all_exact_text_offset_sha_verified": true,
+        "all_judgment_records_exist": true,
+        "records": [
+          {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028",
+            "source_version": "rag_metadata",
+            "source_start": 47600,
+            "source_end": 49600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0013",
+            "source_version": "rag_metadata",
+            "source_start": 22100,
+            "source_end": 24100,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1:metadata:0053",
+            "source_version": "rag_metadata",
+            "source_start": 90100,
+            "source_end": 92100,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-f779aac6b4d00d4a",
+            "chunk_id": "sc-f779aac6b4d00d4a:plain:0003",
+            "source_version": "rag_plain",
+            "source_start": 5100,
+            "source_end": 7100,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-1092492e858b2ace",
+            "chunk_id": "sc-1092492e858b2ace:plain:0002",
+            "source_version": "rag_plain",
+            "source_start": 3400,
+            "source_end": 5400,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+            "source_version": "rag_plain",
+            "source_start": 51000,
+            "source_end": 53000,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1:plain:0001",
+            "source_version": "rag_plain",
+            "source_start": 1700,
+            "source_end": 3700,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1:plain:0031",
+            "source_version": "rag_plain",
+            "source_start": 52700,
+            "source_end": 54700,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-45e5c37cca63743f",
+            "chunk_id": "sc-45e5c37cca63743f:plain:0034",
+            "source_version": "rag_plain",
+            "source_start": 57800,
+            "source_end": 59800,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-c3a5bc2ef42ce65e",
+            "chunk_id": "sc-c3a5bc2ef42ce65e:plain:0016",
+            "source_version": "rag_plain",
+            "source_start": 27200,
+            "source_end": 29200,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-8dc1834aef48911f",
+            "chunk_id": "sc-8dc1834aef48911f:plain:0018",
+            "source_version": "rag_plain",
+            "source_start": 30600,
+            "source_end": 32600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-6bad088d09bc41c0",
+            "chunk_id": "sc-6bad088d09bc41c0:plain:0018",
+            "source_version": "rag_plain",
+            "source_start": 30600,
+            "source_end": 32600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-23T18:45:05.371946+00:00",
+      "question_id": "R01",
+      "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster?s dispute.",
+      "actor": "kavya",
+      "matter": "A",
+      "profile": "plain",
+      "sdk_version": "3.76.1",
+      "success": true,
+      "status": "succeeded",
+      "permission_check": {
+        "public_research_allowed": true,
+        "matter_allowed": true
+      },
+      "plan": [
+        {
+          "task_id": "locate_kalathia",
+          "tool": "retrieve_metadata",
+          "dependencies": []
+        },
+        {
+          "task_id": "analyze_kalathia",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "locate_kalathia"
+          ]
+        },
+        {
+          "task_id": "find_related_authorities",
+          "tool": "search_judgments",
+          "dependencies": [
+            "locate_kalathia"
+          ]
+        },
+        {
+          "task_id": "retrieve_related_passages",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "find_related_authorities"
+          ]
+        },
+        {
+          "task_id": "identify_aster_records",
+          "tool": "retrieve_metadata",
+          "dependencies": []
+        },
+        {
+          "task_id": "review_aster_evidence",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "identify_aster_records"
+          ]
+        },
+        {
+          "task_id": "compare_interpretations",
+          "tool": "compare_evidence",
+          "dependencies": [
+            "analyze_kalathia",
+            "retrieve_related_passages",
+            "review_aster_evidence"
+          ]
+        },
+        {
+          "task_id": "validate_authorities",
+          "tool": "validate_citations",
+          "dependencies": [
+            "analyze_kalathia",
+            "retrieve_related_passages"
+          ]
+        }
+      ],
+      "tool_trace": [
+        {
+          "task_id": "locate_kalathia",
+          "capability": "retrieve_metadata",
+          "input": {
+            "profile": "metadata",
+            "query": "Locate the saved Kalathia lead in the library; return its full case name, citation, court, date, saved-record identifier, and available citing or cited-by metadata."
+          },
+          "dependencies": [],
+          "status": "completed",
+          "result": {
+            "query": "Locate the saved Kalathia lead in the library; return its full case name, citation, court, date, saved-record identifier, and available citing or cited-by metadata.",
+            "profile": "metadata",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "metadata",
+                "document_id": "sc-c3a5bc2ef42ce65e",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-c3a5bc2ef42ce65e:metadata:0016",
+                "text": "he High Court are manifestly perverse and based on no evidence.\n\nIt is very difficult to lay down a rule of universal application, but the principles mentioned above and those adumbrated in the authorities of this Court cited supra provide sufficient guidelines for this Court to decide criminal appeals by special leave. Thus in a criminal appeal by special leave, this Court at the hearing examines the evidence and the judgment of the High Court with the limited purpose of determining whether or not the High Court has followed the principles enunciated above. Where the Court finds that the High Court has committed no violation of the various principles laid down by this Court and has made a correct approach and has not ignored or overlooked striking features in the evidence which demolish the prosecution case, the findings of fact arrived at by the High Court on an appreciation of the evidence in the circumstances of the case would not be disturbed.\n\n9. Much time, energy and expense could be saved if the principles enunciated above are strictly adhered to by counsel for the parties and they confine their arguments within the four corners of those principles and they cooperate in this sound and subtle judicial method without transgressing the limits imposed by the decisions of this Court on its power to interfere with the concurrent findings of fact.\"\n\nIn Shivnarayan Laxminarayan Joshi (supra), it was held as under: \"..On a perusal of the record and judgment of the High Court we are clearly of the opinion that these appeals are concluded by findings of facts. It is well settled that this Court in special leave will not interfere with concurrent findings of facts unless the findings are vitiated by a grave error of law or by an error which leads to serious and substantial miscarriage of justice. After a perusal of the judgment of the courts below we find ourselves in complete agreement with the view taken by the High Court and are unable to find any special circumstanc",
+                "source_start": 27200,
+                "source_end": 29200,
+                "source_text_sha256": "13df1dceb3214149630a4e4bb01059cabfbf9e5de71c17680322120142693194",
+                "score": 20.449169105045126,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-72640f65edb3c317",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-72640f65edb3c317:metadata:0011",
+                "text": "the decision of this Court in the Kalyani Stores case(1). The appellant in that case challenged the imposition of a duty of excise on 'foreign liquor' imported' into the Orissa State which had been levied at Rs. 40 per L.P. Gallon until March 31, 1961 by virtue of a notification issued in 1937 under s. 27 of the Bihar and Orissa Excise Act, 1915 and which had been enhanced with effect from April 1, 1961 by a fresh notification. It was contended on behalf of the appellant that since no 'foreign liquor' was .manufactured within the State and consequently no excise duty was being levied on any locally manufactured 'foreign liquor' countervailing duty could not be charged on such liquor brought from outside the State and that the impost was in violation of Arts. 301,303 and 304 of the Constitution. It was held by the majority of Judges that the notification dated March 31,1961 enhancing the levy by Rs. 30 per L.P. Gallon infringed the guarantee of freedom under Art. 301 and may be saved only if it falls within the exception contained in Art. 304. As no liquor was produced or manufactured within the State, the protection of Art. 304 was not available. The decision was based on the (1) [1966] 1 S.C.R. 865. assumption that the notification dated 31-3-1961 enhancing duty, on foreign liquor infringed the guarantee under Art. 301 and may be saved if it fell within the exceptions contained in Art. 304 of the Constitution. The Court did not intend to lay down the proposition that the imposition of a duty or tax in every case would be tantamount per se to an infringement of Art. 301. As we have already pointed out it is well established by numerous authorities of this Court that only such restrictions or impediments which directly and immediately impede the free flow of trade, commerce and intercourse fall within the prohibition imposed by Art.\n\n301. A tax may in certain cases directly and immediately restrict or hamper the flow of trade, but every impoSition of tax does not do ",
+                "source_start": 18700,
+                "source_end": 20700,
+                "source_text_sha256": "adb6f36da647df422411d3da8b4d94977a61e2509ab5abdbb69f608b282616cb",
+                "score": 19.330862372127275,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-2a265e44ec2ea1e3",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-2a265e44ec2ea1e3:metadata:0008",
+                "text": "ections were used by the High Court after taking note, in the same order, of the following facts:- \"After the permanent Bench was established, regular Benches, both Division and Single, are sitting at Aizawl. But the great difficulties are faced by the Judges in discharging their function of not having the Judge's library equipped with essential law books and journals. Indeed, we are handicapped while sitting in the Court when reference books and Law journals are not available in deciding important and complicated question of law ..A casual look at the library which mostly filled up with books of law and Judicial Department purchased earlier, do not at all disclose that a sum of Rs. 6,45,000- and odd was spent for purchase of law books and journals. Important law journals like- All India Reporters, Supreme Court Reports, Supreme Court Cases etc. do not appear to have been purchased for the library ..The aforesaid facts and circumstances and the unusual silence of the Secretary, Law & Judicial Department as regards furnishing of particulars of the Books and journals purchased for the Judge's Library for more than 4 months, inspite of repeated reminders, gives rise to strong suspicion that all is not well in the matter of purchase of law books and journals for the Judge's Library by the Law & Judicial Department. The Secretary Law is in duty bound to furnish full particulars of the law books and journals so purchased for the Judge's Library and is primarily accountable for anomalies, misuse, or misappropriation, if any, of the fund sanctioned by the Govt. for purchase of books for Judge's Library and the consequent non availability of the essential law books and journals, is very much detrimental to the function of the High Court and in turn to the interest of the public at large.\"\n\nWe fail to appreciate the action of the two learned Judges of the High Court in assuming jurisdiction on the judicial side to probe into a matter which was purely of administrative nature ",
+                "source_start": 13600,
+                "source_end": 15600,
+                "source_text_sha256": "de65bb19aa6901665c69302fecf64f4e7b816c68654758491a6af0e972df939f",
+                "score": 18.892836610124412,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2534.6461000153795
+        },
+        {
+          "task_id": "analyze_kalathia",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "From the saved Kalathia lead, retrieve passages on the no-dues or no-claim certificate, full-and-final settlement, the circumstances in which it was signed, the court's holding and reasoning, and any stated limits or distinctions."
+          },
+          "dependencies": [
+            "locate_kalathia"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "From the saved Kalathia lead, retrieve passages on the no-dues or no-claim certificate, full-and-final settlement, the circumstances in which it was signed, the court's holding and reasoning, and any stated limits or distinctions.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+                "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+                "source_start": 49300,
+                "source_end": 51300,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 30.707062065028175,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0027",
+                "text": "payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tenable. Jayesh Engineering Works did not refer to Kishorilal Gupta, Nav Bharat Builders, P.K. Ramaiah or Nathani Steels..\n\n23.4) In Reshmi Constructions, the employer prepared a final bill and forwarded the same along with a `No-Demand Certificate' in printed format confirming that it had no claims. The contractor signed the no-demand certificate and submitted it. But on the same day, the contractor also wrote a letter to the employer stating that it had issued the said certificate in view of a threat that until the said document was executed, payment of the bill will not be released. In those circumstances, after considering P. K. Ramaiah and Nathani Steels, this Court held : \"26. .. The conduct of the parties as evidenced in their letters, as noticed hereinbefore, clearly goes to show that not only the final bill submitted by the respondent was rejected but another final bill was prepared with a printed format that a \"No-Demand Certificate\"\n\nhas been executed as otherwise the final bill would not be paid. The respondent herein, as noticed hereinbefore, categorically stated in its letter dated 20.12.1990 as to under what circumstances they were compelled to sign the said printed letter. It appears from the appendix appended to the judgment of the learned trial Judge that the said letter was filed even before the trial court. It is, therefore, not a case whether the respondent's assertion of \"under influence or coercion\" can be said to have been taken by way of an afterthought.\n\n27. Even when rights and obligations of the parties are worked out, the contract does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the",
+                "source_start": 45900,
+                "source_end": 47900,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 28.874304411068742,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0038",
+                "text": "tolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, and how such vouchers are insisted and taken mechanically without application of mind.\n\n30. The discharge voucher form was handed over to the respondent on 21.3.2006. It was signed and delivered to the appellant immediately thereafter acknowledging that a sum of Rs.2,33,94,964/- had been received from the insurer (appellant) in full and final settlement, and that in consideration of such payment, the respondent absolved the appellant from all liabilities, present and future, arising directly or indirectly, out of said loss or damage under the policy. Admittedly, on the date when such discharge voucher was signed and given by the respondent, the payment of Rs.233,94,964/- had not been made. It was made after receiving the voucher. Therefore, at the time of signing the voucher by the respondent and at the time of delivery of voucher by the respondent to the appellant, the contents of the voucher that the said amount had been received, that such amount had been received in full and final settlement of all claims, and that in consideration of such payment, the company was absolved from any further liability, are all false and not supported by consideration. 31. In this case the High Court examined the issue and found that prima facie there was no accord and satisfaction or discharge of the contract. It held that the appellant is still entitled to raise this issue before an arbitrator and the arbitrator has to decide it. On the facts and circumstances and the settled position of law referred by us above, we are also prima facie of the view that there is no accord and satisfaction in this case and the dispute is arbitrable. But it is still open to the appellant to lead evidence b",
+                "source_start": 64600,
+                "source_end": 66600,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 28.84607425373717,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2322.632199997315
+        },
+        {
+          "task_id": "find_related_authorities",
+          "capability": "search_judgments",
+          "input": {
+            "profile": "plain",
+            "query": "Search the library for judgments discussing Kalathia and the effect of no-dues, no-claim, or full-and-final settlement certificates on later payment claims; include authorities that follow, distinguish, qualify, or take a competing approach."
+          },
+          "dependencies": [
+            "locate_kalathia"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Search the library for judgments discussing Kalathia and the effect of no-dues, no-claim, or full-and-final settlement certificates on later payment claims; include authorities that follow, distinguish, qualify, or take a competing approach.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0034",
+                "text": " released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date. But many a time, matters are dealt with so casually, that the date is not filled even when payment is made. Be that as it may. But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.\n\n27. Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid. It would consider the evidence as to whether there was any fraud, coercion or undue influence. If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits. On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction u",
+                "source_start": 57800,
+                "source_end": 59800,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 33.41046278409945,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+                "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+                "source_start": 49300,
+                "source_end": 51300,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 31.953793843847127,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0021",
+                "text": " the appellant. 22.1) In P.K. Ramaiah, the appellant contractor made certain claims in regard to a construction contract. The employer rejected the claims, as also the request for reference to arbitration. On an application by the contractor, under the Arbitration Act, 1940 for appointment of an Arbitrator, the Civil Court appointed an Arbitrator. The said order of appointment was challenged by the employer. The High Court found that the contractor had unconditionally acknowledged the final measurement and accepted the payment in full and final settlement of the contract on 19.5.1981; that thereafter he had made a fresh claim on 1.6.1981 which was rejected on 12.8.1981; and that the contractor did not take action and sought reference to arbitration only several years thereafter. The High Court therefore held that there was no subsisting contract to enable reference to arbitration and consequently, set aside the reference to arbitration. On appeal by the contractor, this Court held that in view of the finding recorded by the High Court that the contractor had accepted the measurements and payment and had unconditionally acknowledged full and final settlement and satisfaction by issuing a receipt in writing, no arbitrable dispute arose for being referred to Arbitration. This Court further held that there was accord and satisfaction by final settlement of the claims and the subsequent allegation of coercion was an afterthought and only a ploy to get over the settlement of the dispute. 22.2) In Nav Bharat Builders, a dispute arose in regard to labour escalation charges. As the employer did not agree for escalation, the contractor made an application under section 20 of the Arbitration Act, 1940 for filing the agreement and for reference of the dispute to arbitration. Pending the said application, the contractor made a representation to the employer for settlement of the claim. The government constituted a Committee to examine the labour escalation. The said Committee su",
+                "source_start": 35700,
+                "source_end": 37700,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 28.38600673045066,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1964.4482999865431
+        },
+        {
+          "task_id": "retrieve_related_passages",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "For the relevant authorities found, retrieve passages addressing whether a certificate bars further claims, the significance of clear wording and voluntary execution, alleged coercion or pressure, claims outside the settlement's scope, and any procedural consequences."
+          },
+          "dependencies": [
+            "find_related_authorities"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "For the relevant authorities found, retrieve passages addressing whether a certificate bars further claims, the significance of clear wording and voluntary execution, alleged coercion or pressure, claims outside the settlement's scope, and any procedural consequences.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+                "text": "of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writing settling all the pending claims and disputes. On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. After the contract is discharged by 43 such accord and satisfaction, neither the contract nor any dispute survives for consideration. There cannot be any reference of any dispute to arbitration thereafter. (iii) A contractor executes the work and claims payment of say Rupees Ten Lakhs as due in terms of the contract. The employer admits the claim only for Rupees six lakhs and informs the contractor either in writing or orally that unless the contractor gives a discharge voucher in the prescribed format acknowledging receipt of Rupees Six Lakhs in full and final satisfaction of the contract, payment of the admitted amount will not be released. The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement. In such a case, the discharge is under economic duress on account of coercion employed by the employer. Obviously, the discharge voucher cannot be considered to be voluntary or as having resulted in discharge of the contract by accord and satisfaction. It will not be a bar to arbitration. (iv) An insured makes a claim for loss suffered. The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the cla",
+                "source_start": 61200,
+                "source_end": 63200,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 30.970370928223804,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+                "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+                "source_start": 49300,
+                "source_end": 51300,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 29.860183377799597,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+                "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+                "source_start": 51000,
+                "source_end": 53000,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 27.97480925116312,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1904.8887999961153
+        }
+      ],
+      "model_synthesis": "## Research brief: Does a no-dues certificate always end further payment claims?\n\n### Bottom line\n\n**No.** The supplied Supreme Court extract rejects a rule that merely signing a full-and-final receipt or discharge voucher automatically bars further claims. The effect depends on whether there was a genuine, voluntary accord and satisfaction—or whether the certificate was obtained through fraud, coercion or undue influence, including by making it a condition for releasing admitted dues. A certificate may defeat a claim if a genuine settlement is established; it does not, by itself, prove that settlement occurred. (Document `sc-ab2a746e4d3deaf9`, chunks `0029`–`0030`, `0034`.)\n\n### Findings\n\n- The extract distinguishes **genuine settlements**—including negotiated settlements of pending disputes, supported by documents and not undermined by evidence of coercion—from certificates allegedly required as a condition of paying admitted amounts. The former may leave no dispute to arbitrate; the latter may not amount to voluntary discharge. (Chunks `0029`–`0030`, `0036`.)\n- It identifies evidence relevant to voluntariness: a contemporaneous protest letter, the circumstances in which a printed certificate was signed, whether payment was withheld pending signature, and whether the certificate accurately recorded payment. In one described dispute, the certificate said payment had already been received although payment followed it; the Court considered that a prima facie reason to doubt accord and satisfaction, while leaving the opposing party free to lead evidence. (Chunks `0027`, `0038`.)\n- The extract describes *P.K. Ramaiah* as a case where unconditional acceptance of measurements and payment, a written full-and-final receipt, and a later coercion allegation found to be an afterthought supported a finding of accord and satisfaction. It contrasts that with *Reshmi Constructions*, where a same-day letter said the no-demand certificate was signed because payment would otherwise not be released. (Chunks `0021`, `0027`.)\n- **A certificate’s effect is not the same as success on the underlying payment claim.** If a discharge is shown to be invalid, the claim still must be assessed on its merits; if the discharge is valid, the claim may fail without merits review. (Chunk `0034`.)\n\n### Competing interpretation and limits\n\nThe competing position—that a written full-and-final certificate ends the claim—is supported in the extract only where the facts establish a real settlement and there is no sufficient evidence of coercion or similar invalidity. The extract expressly says the cited cases do **not** establish that mere execution of the voucher bars arbitration when its validity is challenged on such grounds. (Chunks `0021`, `0030`.)\n\nThere is some **procedural tension** in the authorities discussed: some passages assign the settlement question to the arbitrator, while others contemplate a court deciding whether accord and satisfaction occurred. The extract says those decisions arose under the Arbitration Act, 1940 and that reconciling them may be unnecessary. It therefore does not, by itself, settle how that procedural issue applies under a different arbitration regime. (Chunks `0027`, `0030`.)\n\n### Kalathia lead and evidence limits\n\nThe validated material supplied here does **not** include a Kalathia extract or identify the case behind the main discharge-voucher discussion. I therefore cannot verify or state a Kalathia holding from this record. The supplied extracts also do not establish that a claimant who challenges a certificate will ultimately recover.\n\n### What matters in Aster’s dispute\n\nNo facts about Aster’s certificate, payment or dispute were supplied, so no case-specific conclusion is possible. The most important evidence would be:\n\n1. **The certificate and settlement record:** exact wording, date, amount, whether claims were itemized, and whether there was a negotiated written settlement of pending disputes.\n2. **Payment chronology:** when the certificate was signed, when funds were actually paid, and whether it inaccurately acknowledged receipt or full settlement before payment.\n3. **Pressure and voluntariness:** any communication saying admitted or undisputed dues would be withheld unless Aster signed; evidence of financial pressure; and any contemporaneous protest, reservation of rights or request for payment without waiver.\n4. **Conduct before and after signing:** whether Aster raised the disputed sums before signing, promptly objected afterward, or instead accepted a negotiated settlement without reservation.\n5. **The underlying claim:** contract terms, bills, measurements, change orders, payment records and proof of the sums still alleged due.\n\nThose facts would help distinguish a documented, voluntary settlement from a certificate that merely accompanied payment of admitted dues under pressure. The supplied evidence supports that distinction; it does not resolve which side Aster’s facts would support.",
+      "relevant_judgments": [
+        {
+          "document_id": "sc-c3a5bc2ef42ce65e",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-c3a5bc2ef42ce65e:metadata:0016"
+        },
+        {
+          "document_id": "sc-72640f65edb3c317",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-72640f65edb3c317:metadata:0011"
+        },
+        {
+          "document_id": "sc-2a265e44ec2ea1e3",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-2a265e44ec2ea1e3:metadata:0008"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0027"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0038"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0034"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0021"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030"
+        }
+      ],
+      "citation_validation": {
+        "count": 10,
+        "all_valid": true,
+        "source_ids": [
+          "sc-2a265e44ec2ea1e3",
+          "sc-72640f65edb3c317",
+          "sc-ab2a746e4d3deaf9",
+          "sc-c3a5bc2ef42ce65e"
+        ]
+      },
+      "execution": {
+        "mode": "live_llm",
+        "model": "gpt-6-luna",
+        "latency_ms": 10147.83,
+        "usage": {
+          "prompt_tokens": 5504,
+          "completion_tokens": 3624,
+          "total_tokens": 9128
+        },
+        "request_id": "resp_027271cd2b52af18006b2c16b306d087d0a841079e35bd3fd3",
+        "synthesis_latency_ms": 11157.51,
+        "synthesis_model": "gpt-6-luna",
+        "synthesis_request_id": "resp_091f0deae797cf48006b2c16c5d06887d0bfb132ac1d664685",
+        "total_latency_ms": 30549.49,
+        "tool_calls": 4,
+        "estimated_cost_usd": 0.0023624
+      },
+      "safe_error": null,
+      "api_succeeded": true,
+      "returned_model": "gpt-6-luna",
+      "planning_succeeded": true,
+      "orchestration_succeeded": true,
+      "retrieval_succeeded": true,
+      "synthesis_succeeded": true,
+      "bm25_fallback_occurred": true,
+      "citation_verification": {
+        "unique_candidate_records_checked": 10,
+        "all_exact_text_offset_sha_verified": true,
+        "all_judgment_records_exist": true,
+        "records": [
+          {
+            "document_id": "sc-c3a5bc2ef42ce65e",
+            "chunk_id": "sc-c3a5bc2ef42ce65e:metadata:0016",
+            "source_version": "rag_metadata",
+            "source_start": 27200,
+            "source_end": 29200,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-72640f65edb3c317",
+            "chunk_id": "sc-72640f65edb3c317:metadata:0011",
+            "source_version": "rag_metadata",
+            "source_start": 18700,
+            "source_end": 20700,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-2a265e44ec2ea1e3",
+            "chunk_id": "sc-2a265e44ec2ea1e3:metadata:0008",
+            "source_version": "rag_metadata",
+            "source_start": 13600,
+            "source_end": 15600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "source_version": "rag_plain",
+            "source_start": 49300,
+            "source_end": 51300,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0027",
+            "source_version": "rag_plain",
+            "source_start": 45900,
+            "source_end": 47900,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0038",
+            "source_version": "rag_plain",
+            "source_start": 64600,
+            "source_end": 66600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0034",
+            "source_version": "rag_plain",
+            "source_start": 57800,
+            "source_end": 59800,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0021",
+            "source_version": "rag_plain",
+            "source_start": 35700,
+            "source_end": 37700,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+            "source_version": "rag_plain",
+            "source_start": 61200,
+            "source_end": 63200,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+            "source_version": "rag_plain",
+            "source_start": 51000,
+            "source_end": 53000,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-23T18:45:35.984346+00:00",
+      "question_id": "R02",
+      "question": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+      "actor": "arjun",
+      "matter": "A",
+      "profile": "plain",
+      "sdk_version": "3.76.1",
+      "success": true,
+      "status": "succeeded",
+      "permission_check": {
+        "public_research_allowed": true,
+        "matter_allowed": true
+      },
+      "plan": [
+        {
+          "task_id": "identify_cases",
+          "tool": "search_judgments",
+          "dependencies": []
+        },
+        {
+          "task_id": "case_metadata",
+          "tool": "retrieve_metadata",
+          "dependencies": [
+            "identify_cases"
+          ]
+        },
+        {
+          "task_id": "extract_holdings_and_facts",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "identify_cases"
+          ]
+        },
+        {
+          "task_id": "compare_evidence",
+          "tool": "compare_evidence",
+          "dependencies": [
+            "case_metadata",
+            "extract_holdings_and_facts"
+          ]
+        },
+        {
+          "task_id": "validate_citations",
+          "tool": "validate_citations",
+          "dependencies": [
+            "compare_evidence"
+          ]
+        }
+      ],
+      "tool_trace": [
+        {
+          "task_id": "identify_cases",
+          "capability": "search_judgments",
+          "input": {
+            "profile": "plain",
+            "query": "Search the supplied judgments for full-and-final or full and final settlements, financial difficulty or hardship, economic pressure, duress, coercion, voluntariness, consent, and challenges to settlement validity. Return potentially relevant judgments without assuming that the draft’s categorical proposition is correct."
+          },
+          "dependencies": [],
+          "status": "completed",
+          "result": {
+            "query": "Search the supplied judgments for full-and-final or full and final settlements, financial difficulty or hardship, economic pressure, duress, coercion, voluntariness, consent, and challenges to settlement validity. Return potentially relevant judgments without assuming that the draft’s categorical proposition is correct.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037",
+                "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an",
+                "source_start": 62900,
+                "source_end": 64900,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 56.15159265672358,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+                "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+                "source_start": 49300,
+                "source_end": 51300,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 46.12902651482546,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+                "text": "of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writing settling all the pending claims and disputes. On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. After the contract is discharged by 43 such accord and satisfaction, neither the contract nor any dispute survives for consideration. There cannot be any reference of any dispute to arbitration thereafter. (iii) A contractor executes the work and claims payment of say Rupees Ten Lakhs as due in terms of the contract. The employer admits the claim only for Rupees six lakhs and informs the contractor either in writing or orally that unless the contractor gives a discharge voucher in the prescribed format acknowledging receipt of Rupees Six Lakhs in full and final satisfaction of the contract, payment of the admitted amount will not be released. The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement. In such a case, the discharge is under economic duress on account of coercion employed by the employer. Obviously, the discharge voucher cannot be considered to be voluntary or as having resulted in discharge of the contract by accord and satisfaction. It will not be a bar to arbitration. (iv) An insured makes a claim for loss suffered. The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the cla",
+                "source_start": 61200,
+                "source_end": 63200,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 42.5055203657286,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2355.3906999877654
+        },
+        {
+          "task_id": "case_metadata",
+          "capability": "retrieve_metadata",
+          "input": {
+            "profile": "metadata",
+            "query": "For each potentially relevant supplied judgment, retrieve court, jurisdiction, date, case name or citation, procedural posture, and available document metadata."
+          },
+          "dependencies": [
+            "identify_cases"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "For each potentially relevant supplied judgment, retrieve court, jurisdiction, date, case name or citation, procedural posture, and available document metadata.",
+            "profile": "metadata",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "metadata",
+                "document_id": "sc-46177ea269acd6e5",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-46177ea269acd6e5:metadata:0009",
+                "text": "r on behalf of a person claiming to be the real owner of such property. It means that once a property is found to have been held benami the real owner is deprived of such a defence against the person in whose name the property is held or any other person. In other words, in its sweep Section 4(2) engulfs past benarni transactions also. (3) When an Act is declaratory in nature, the presumption against retrospectivity is not applicable. A statute declaring the benami transactions to be unenforceable belongs to this type. The presumption against taking away vested right will not apply in this case inasmuch as under law it is the benamidar in whose name the property stands, and law only enabled the real owner to recover the property from him which right has now been ceased by the Act. In one sense there was a right to recover or resist in the real owner against the benamidar. Ubi jus ibi remedium. Where the remedy is barred, the right is rendered unenforceable. (4) When the law nullifies the defences available to the real owners in recovering the benami property from the benamidar, the law must apply irrespective of the time of the benami transactions. The expression \"shall lie\" under Section 4(1) and \"shall be allowed\" in Section 4(2) are prospective and shall apply to present (future stages) and future suits, claims or action only. (5) the word \"suits\" would include appeals and further appeals as appeals are in continuation of the suits. This is an aspect of procedural law and, therefore, when procedure is changed for deciding any such proceedings between the parties the provisions of such procedural law can be applied to such pending proceedings by necessary implication. (6) Repelling the contention that rights of the parties to a suit would be determined on the basis of rights available to them on the date of filing of the suit and distinguishing the judgment of this Court in Nand Kishore Marwah v. Samundri Devi it was observed that the aforesaid case was for evicti",
+                "source_start": 15300,
+                "source_end": 17300,
+                "source_text_sha256": "223dc127c8bbfefa9408ee8fa6c05e273a51dd95bf60ee8beff00676ee34cc63",
+                "score": 18.44454089811069,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-abaf0e20b5b849c1",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028",
+                "text": " that the section, as originally enacted, was facsimile with Article 11 of the Uncitral Model of law of arbitration on which the Arbitration Act was drafted and enacted.\" (emphasis supplied) While exercising jurisdiction under Section 11 as the judicial forum, the court may exercise the prima facie test to screen and knockdown ex facie meritless, frivolous, and dishonest litigation. Limited jurisdiction of the Courts would ensure expeditious and efficient disposal at the referral stage. At the referral stage, the Court can interfere \"only\" when it is \"manifest\" that the claims are ex facie time barred and dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows : 19 (2021) 2 SCC 1. \"148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act and Limitation Act, arbitration shall be deemed to have commenced on the date referred to in Section 21. Limitation law is procedural and normally disputes, being factual, would be for the arbitrator to decide guided by the facts found and the law applicable. The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. All other cases should be referred to the Arbitral Tribunal for decision on merits. Similar would be the position in case of disputed \"no-claim certificate\" or defence on the plea of novation and \"accord and satisfaction\". As observed in Premium Nafta Products Ltd. [Fili Shipping Co. Ltd. v. Premium Nafta Products Ltd., 2007 UKHL 40 : 2007 Bus LR 1719 (HL)] , it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held",
+                "source_start": 47600,
+                "source_end": 49600,
+                "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+                "score": 15.917988778347262,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-d6fd1552c4194125",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-d6fd1552c4194125:metadata:0016",
+                "text": " of the election law which have got to be construed strictly, must work with indifference to consequences, immediate or mediate. [emphasis supplied] The Court in Nripendra Bahadurs case also noticed the provisions of sub-section (3) of Section 23 of the 1950 Act which is applicable to electoral rolls in relation to teachers constituencies and provides that no amendment, transposition or deletion of any entry shall be made under Section 22 and no direction for the inclusion of a name in the electoral roll of a constituency shall be given under Section 23 after the last date for making nominations for an election in that constituency or in the Parliamentary constituency within which that constituency is comprised and before the completion of that election. During the course of its judgment this Court has also observed that mere remissness of the officers in performing their duty in preparation of the electoral rolls is not relevant for the purpose of determining the legality of an election in the entire scheme of the Act and the object and purpose of preparation of electoral rolls under the 1950 Act. A plea for avoiding an election on a ground akin to the one raised in the case before us came up for the consideration of a Constitution Bench of this Court in Laxmi Charan Sen and Ors. Vs. A.K.M. Hassan Uzzaman and Ors. -(1985) 4 SCC 689. It was held:- Notwithstanding the fact that the roll contains these errors and they have remained to be corrected, or that the appeals in respect thereof are still pending, the Registration Officer is under an obligation to publish the roll by virtue of Rule 22. ..that the fact that certain claims and objections are not finally disposed of, even assuming that they are filed in accordance with law, cannot arrest the process of election to the Legislature. The election has to be held on the basis of the electoral roll which is in force on the last date for making nominations. During the course of its judgment the Constitution Bench has ob",
+                "source_start": 27200,
+                "source_end": 29200,
+                "source_text_sha256": "c8738e9e31de7fa820c783277e57ec88171b02d7c7a1b995cec443c66fc017cc",
+                "score": 14.296419538891882,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2579.9560000014026
+        },
+        {
+          "task_id": "extract_holdings_and_facts",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "For each identified judgment, retrieve passages stating the legal test and holding on settlement validity, and passages describing the financial circumstances, alleged pressure or coercion, negotiation process, alternatives, settlement terms, evidence, and relevant factual findings. Include surrounding text and pinpoint locations where available."
+          },
+          "dependencies": [
+            "identify_cases"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "For each identified judgment, retrieve passages stating the legal test and holding on settlement validity, and passages describing the financial circumstances, alleged pressure or coercion, negotiation process, alternatives, settlement terms, evidence, and relevant factual findings. Include surrounding text and pinpoint locations where available.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+                "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+                "source_start": 51000,
+                "source_end": 53000,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 31.36078833215522,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037",
+                "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an",
+                "source_start": 62900,
+                "source_end": 64900,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 29.526445216568174,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0002",
+                "text": "nce at 75.53%, the `Net Assessed Loss' was re-worked as Rs.2,34,01,740/-. The respondent protested against the loss being assessed by taking the sum insured as only Rupees six crores. The claim and the dispute were pending consideration for a considerable time. 4. The respondent alleged that the appellant forced the respondent to accept a lower settlement; that the appellant informed the respondent that unless and until the respondent issued an undated `Discharge voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent the format of the discharge voucher to be signed by respondent on 21.3.2006; that on account of the non-\n\nrelease of the claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the said discharge voucher, undated, as required by the insurer during the last week of March, 2006. The payment was released by the appellant only after receiving the said discharge-voucher. It is extracted below: \"NATIONAL INSURANCE COMPANY LTD.\n\n 5 REGD. OFFICE : 3, MIDDLETON STREET, POST BOX NO.9229, KOLKATA 700071 FORM ACL - 10(1) Loss Voucher Non Motor & PA Received from National Insurance Company Limited through its policy issuing office (herein after called the Company) the sum of Rs.2,33,94,964.00 (Rupees two crore thirty three lakh ninety four thousand nine hundred sixty four only) in full and final settlement of all my/our claims in respect of the property lost or damaged due to others on or about 03/08/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the aff",
+                "source_start": 3400,
+                "source_end": 5400,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 26.992848492059608,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1927.3931999923661
+        },
+        {
+          "task_id": "compare_evidence",
+          "capability": "compare_evidence",
+          "input": {
+            "profile": "plain",
+            "query": "Compare the judgments’ holdings and material facts. Assess whether any supports a rule that financial difficulty by itself necessarily invalidates every full-and-final settlement; distinguish categorical statements from fact-specific findings, dicta, and other grounds for decision. Identify factual similarities, differences, and matters still unknown about this matter."
+          },
+          "dependencies": [
+            "case_metadata",
+            "extract_holdings_and_facts"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Compare the judgments’ holdings and material facts. Assess whether any supports a rule that financial difficulty by itself necessarily invalidates every full-and-final settlement; distinguish categorical statements from fact-specific findings, dicta, and other grounds for decision. Identify factual similarities, differences, and matters still unknown about this matter.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-45e5c37cca63743f",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-45e5c37cca63743f:plain:0047",
+                "text": "isions is that it is no doubt true that the fact that a decision, whether a prima facie case has or has not been made out, is not by itself determinative of the exclusion of hearing, but the consideration that the decision was purely an administrative one and a full-fledged inquiry follows is a relevant -- and indeed a significant -- factor in deciding whether at that stage there ought to be hearing which the statute did not expressly grant. 89. Applying the above principle, it may be held that when the investigating officer is not deciding any matter except collecting the materials for ascertaining whether a prima facie case is made out or not and a full inquiry in case of filing a report under Section 173(2) follows in a trial before the Court or Tribunal pursuant to the filing of the report, it cannot be said that at that stage rule of audi alteram partem superimposes an obligation to issue a prior notice and hear the accused which the statute does not expressly recognise. The question is not whether audi alteram partem is implicit, but whether the occasion for its attraction exists at all.\"\n\nThe exclusion of principles of natural justice by specific legislative provision is not unknown to law. Such exclusion would either be specifically provided or would have to be imperatively inferred from the language of the provision. There may be cases where post decisional hearing is contemplated. Still there may be cases where 'due process' is specified by offering a full hearing before the final order is made. Of course, such legislation may be struck down as offending due process if no safeguard is provided against arbitrary action. It is an equally settled principle that in cases of urgency, a post-decisional hearing would satisfy the principles of natural justice. Reference can be made to the cases of Maneka Gandhi v. Union of India [(1978) 1 SCC 48] and State of Punjab v. Gurdayal [AIR 1980 SC 319]. The provisions of Section 26(1) clearly indicate exclusion of princi",
+                "source_start": 79900,
+                "source_end": 81900,
+                "source_text_sha256": "1471f34cba7392df9d28ae728256e1b79f06614a327715f7f613c8ed39135ccc",
+                "score": 32.553129216178945,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-d49d61fc4803b680",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-d49d61fc4803b680:plain:0011",
+                "text": "s.\n\nOne is whether the claim made in the arbitration is barred by limitation under the relevant provisions of the Limitation Act and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement and secondly differences must arise to which the agreement in question applied and, thirdly, that must be within time as stipulated in Section 20 of the Act.\n\nIt was held that having regard to the fact that the existence of an arbitration agreement was not denied and there had been an assertion of claim and denial thereof, the matter would be arbitrable. It was observed: In order to be entitled to ask for a reference under Section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment get weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable. [Emphasis supplied] This aspect of the matter has also been considered in Jayesh Engineerng Works (supra) wherein following L.K. Ahuja (supra) it was held: \"Whether any amount is due to be paid and how far the claim made by the appellant is tenable are matters to be considered by the arbitrator. In fact, whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the same.\"\n\nIn M/s. P.K. Ramaiah and Company (supra) the amount was received unconditionally. The full and final satisfaction was acknowledged by a separate receipt in writing. In that situation the following finding was recorded : \"Thus there is accord and satisfaction by final settlement of the claims. The subsequen",
+                "source_start": 18700,
+                "source_end": 20700,
+                "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+                "score": 30.1177436293905,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-ab2a746e4d3deaf9",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037",
+                "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an",
+                "source_start": 62900,
+                "source_end": 64900,
+                "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+                "score": 25.959773148605773,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1989.2600000021048
+        }
+      ],
+      "model_synthesis": "## Evidence-grounded brief\n\n**Bottom line:** The supplied judgments do **not** support a rule that financial difficulty necessarily invalidates every full-and-final settlement. The principal excerpt expressly distinguishes settlements obtained by coercion from settlements voluntarily chosen despite financial or commercial pressure.\n\n### Findings in the supplied evidence\n\n- **Financial pressure plus a settlement choice is not, by itself, enough.** One example describes a claimant who voluntarily reduced a large claim to settle and avoid litigation. Although financial or commercial pressure may have influenced the decision, the other party made no threat or compulsion; the excerpt treats the settlement as binding. *(sc-ab2a746e4d3deaf9:plain:0037)*\n\n- **A settlement may be involuntary where payment of admitted dues is made conditional on signing a discharge.** The excerpt’s example is a contractor owed an admitted amount, told that it would not be released without a full-and-final voucher, and hard pressed for funds. It characterizes that discharge as economic duress and says it does not bar arbitration. *(sc-ab2a746e4d3deaf9:plain:0036)*\n\n- **A similar distinction applies to an insurance claim.** In the described example, the insurer had neither admitted nor rejected the claim but allegedly required a much lower full-and-final voucher on pain of rejecting the entire claim. The claimant’s financial difficulty is part of the facts; the asserted pressure came from the insurer’s ultimatum, not from financial difficulty alone. *(sc-ab2a746e4d3deaf9:plain:0037)*\n\n- **Negotiated settlements can be binding.** The excerpt identifies bilateral negotiated settlements of pending disputes, reduced to writing, and a completed contract with full-and-final payment as examples where courts found accord and satisfaction and no substance in coercion allegations. *(sc-ab2a746e4d3deaf9:plain:0029)*\n\n- **The judgment’s stated approach is fact-sensitive.** It says execution of a discharge voucher is not automatically a bar when fraud, coercion, or undue influence is alleged; the court examined whether there was genuine accord and satisfaction and evidence supporting the challenge. *(sc-ab2a746e4d3deaf9:plain:0030)*\n\n### Comparison with the described insurance dispute\n\nThe supplied factual excerpt reports allegations that the insurer required an **undated, prescribed discharge voucher in advance**, would release no amount without it, and paid only after receiving it; the claimant said it was in dire financial condition. *(sc-ab2a746e4d3deaf9:plain:0002)* Those allegations resemble the excerpt’s coercion examples more closely than its voluntary-settlement example. But the supplied passage gives the claimant’s allegations, not enough of the record to establish independently what was proved.\n\nA separate excerpt states that, at the referral stage, a **disputed** accord-and-satisfaction or no-claim-certificate defence ordinarily goes to the arbitral tribunal, unless it is manifest that no dispute survives. *(sc-abaf0e20b5b849c1:metadata:0028)* That concerns the referral-stage treatment of a dispute; it does not establish that every challenged settlement is invalid on its merits.\n\n### What remains to establish for this matter\n\nBefore relying on these authorities, establish:\n\n1. **What the settlement process actually involved:** who proposed settlement, whether it was negotiated, and whether the claimant could reject it.\n2. **Whether payment was conditional:** especially whether admitted or undisputed sums were withheld unless a full-and-final voucher was signed, or whether rejection of the whole claim was threatened.\n3. **The timing and documents:** the voucher’s wording, whether it was undated or signed in advance, when payment followed, and relevant communications or records.\n4. **The nature and evidence of pressure:** contemporaneous evidence of financial difficulty, and evidence connecting that difficulty to the other party’s conduct. Financial difficulty alone does not establish coercion under the supplied distinctions.\n5. **Whether there was genuine accord and satisfaction:** the parties’ negotiations, payment, any subsequent protest, and evidence supporting or undermining the allegation of coercion, fraud, or undue influence.\n6. **Procedural and governing-law context:** the applicable arbitration regime and whether the question is for the court at referral or the tribunal on the merits.\n\n### Contradictions and uncertainty\n\nThe excerpts describe differing outcomes across earlier decisions, but group them by their facts rather than state a categorical rule. They also note that some earlier authorities were decided under the Arbitration Act, 1940, and that the newer statutory perspective differed. *(sc-ab2a746e4d3deaf9:plain:0030)* The supplied evidence does not include full case captions, complete records, or the full disposition of the described insurance dispute. Accordingly, it supports rejecting the draft’s **automatic-invalidity** claim, but does not determine whether the settlement in this matter was voluntary or coerced.",
+      "relevant_judgments": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036"
+        },
+        {
+          "document_id": "sc-46177ea269acd6e5",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-46177ea269acd6e5:metadata:0009"
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028"
+        },
+        {
+          "document_id": "sc-d6fd1552c4194125",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-d6fd1552c4194125:metadata:0016"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030"
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0002"
+        },
+        {
+          "document_id": "sc-45e5c37cca63743f",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-45e5c37cca63743f:plain:0047"
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-d49d61fc4803b680:plain:0011"
+        }
+      ],
+      "citation_validation": {
+        "count": 10,
+        "all_valid": true,
+        "source_ids": [
+          "sc-45e5c37cca63743f",
+          "sc-46177ea269acd6e5",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1",
+          "sc-d49d61fc4803b680",
+          "sc-d6fd1552c4194125"
+        ]
+      },
+      "execution": {
+        "mode": "live_llm",
+        "model": "gpt-6-luna",
+        "latency_ms": 6507.85,
+        "usage": {
+          "prompt_tokens": 5593,
+          "completion_tokens": 2690,
+          "total_tokens": 8283
+        },
+        "request_id": "resp_03fdcd3015f1126b006b2c16d0d52487d08d2cf7d9ad203372",
+        "synthesis_latency_ms": 10627.37,
+        "synthesis_model": "gpt-6-luna",
+        "synthesis_request_id": "resp_094f1083cf5e927d006b2c16e0050087d09f52d68f83fec48d",
+        "total_latency_ms": 26036.94,
+        "tool_calls": 4,
+        "estimated_cost_usd": 0.0019043
+      },
+      "safe_error": null,
+      "api_succeeded": true,
+      "returned_model": "gpt-6-luna",
+      "planning_succeeded": true,
+      "orchestration_succeeded": true,
+      "retrieval_succeeded": true,
+      "synthesis_succeeded": true,
+      "bm25_fallback_occurred": true,
+      "citation_verification": {
+        "unique_candidate_records_checked": 10,
+        "all_exact_text_offset_sha_verified": true,
+        "all_judgment_records_exist": true,
+        "records": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037",
+            "source_version": "rag_plain",
+            "source_start": 62900,
+            "source_end": 64900,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "source_version": "rag_plain",
+            "source_start": 49300,
+            "source_end": 51300,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+            "source_version": "rag_plain",
+            "source_start": 61200,
+            "source_end": 63200,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-46177ea269acd6e5",
+            "chunk_id": "sc-46177ea269acd6e5:metadata:0009",
+            "source_version": "rag_metadata",
+            "source_start": 15300,
+            "source_end": 17300,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028",
+            "source_version": "rag_metadata",
+            "source_start": 47600,
+            "source_end": 49600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-d6fd1552c4194125",
+            "chunk_id": "sc-d6fd1552c4194125:metadata:0016",
+            "source_version": "rag_metadata",
+            "source_start": 27200,
+            "source_end": 29200,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+            "source_version": "rag_plain",
+            "source_start": 51000,
+            "source_end": 53000,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0002",
+            "source_version": "rag_plain",
+            "source_start": 3400,
+            "source_end": 5400,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-45e5c37cca63743f",
+            "chunk_id": "sc-45e5c37cca63743f:plain:0047",
+            "source_version": "rag_plain",
+            "source_start": 79900,
+            "source_end": 81900,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0011",
+            "source_version": "rag_plain",
+            "source_start": 18700,
+            "source_end": 20700,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-23T18:46:02.086685+00:00",
+      "question_id": "R03",
+      "question": "Review the certificate investigation after the corrected response and meeting. What changed, what remains disputed, and which missing evidence could change the investigation? Propose the next enquiries, distinguish party assertions from established facts, and identify actions that are not yet authorised.",
+      "actor": "nisha",
+      "matter": "A",
+      "profile": "plain",
+      "sdk_version": "3.76.1",
+      "success": true,
+      "status": "succeeded",
+      "permission_check": {
+        "public_research_allowed": true,
+        "matter_allowed": true
+      },
+      "plan": [
+        {
+          "task_id": "locate_core_record",
+          "tool": "retrieve_metadata",
+          "dependencies": []
+        },
+        {
+          "task_id": "retrieve_response_and_meeting",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "locate_core_record"
+          ]
+        },
+        {
+          "task_id": "retrieve_scope_and_authority",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "locate_core_record"
+          ]
+        },
+        {
+          "task_id": "retrieve_evidential_record",
+          "tool": "retrieve_passages",
+          "dependencies": [
+            "locate_core_record"
+          ]
+        },
+        {
+          "task_id": "compare_positions_and_changes",
+          "tool": "compare_evidence",
+          "dependencies": [
+            "retrieve_response_and_meeting",
+            "retrieve_evidential_record"
+          ]
+        },
+        {
+          "task_id": "assess_missing_evidence_and_enquiries",
+          "tool": "compare_evidence",
+          "dependencies": [
+            "retrieve_scope_and_authority",
+            "retrieve_evidential_record",
+            "compare_positions_and_changes"
+          ]
+        },
+        {
+          "task_id": "validate_source_support",
+          "tool": "validate_citations",
+          "dependencies": [
+            "compare_positions_and_changes",
+            "assess_missing_evidence_and_enquiries"
+          ]
+        }
+      ],
+      "tool_trace": [
+        {
+          "task_id": "locate_core_record",
+          "capability": "retrieve_metadata",
+          "input": {
+            "profile": "metadata",
+            "query": "Locate matter records concerning the certificate investigation, original and corrected responses, the meeting, investigation scope and authority, evidence requests, and proposed follow-up actions. Return dates, versions, authors, participants, and document identifiers."
+          },
+          "dependencies": [],
+          "status": "completed",
+          "result": {
+            "query": "Locate matter records concerning the certificate investigation, original and corrected responses, the meeting, investigation scope and authority, evidence requests, and proposed follow-up actions. Return dates, versions, authors, participants, and document identifiers.",
+            "profile": "metadata",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "metadata",
+                "document_id": "sc-b054af6aaabcea54",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-b054af6aaabcea54:metadata:0005",
+                "text": "the agenda for cancellation of the contract amounts to abuse of the power and prima­facie, no case to prosecute him is made out;\n\n(vi) there is no allegation of illegal gratification, undue benefit or disproportionate assets qua the Appellant in the FIR or charge­sheet which is also backed by the income tax records of the Appellant; (vii) prosecution has failed to establish any nexus between the Appellant and RPCL to whom the benefit is alleged to have been made;\n\n(viii) while granting bail to the Appellant on merits, it was categorically observed by the High Court that the Appellant had put up the matter before higher authorities for instructions before proceeding further and did not act unilaterally;\n\n(ix) except for the Director of Finance, none of the decision­ making authorities namely, members of Central Purchase Committee and the Board of JSEB have been made accused in this case;\n\n8. Per contra, learned counsel for the Respondent­State has argued in support of the concurrent findings of both the Courts and contended that the entire factual gamut of the instant appeal stems around the pleadings of defence including reliance on documents which cannot be permitted to be raised at this stage. It is further urged that at the stage of framing of charge, the scope of interference is limited, and the Court is not required to see as to whether there are sufficient grounds for conviction. The Court has to only see the material collected during investigation and on consideration of the same, a prima facie case is made out or not.\n\n9. After having heard learned counsel for the parties and on perusal of the record, which reveals that after the board meeting dated 21.12.2006, the then Chairman Mr. Shivendu had orally instructed the then CE, Mr. R.P. Agarwal to place the agenda for termination of the contract of RPCL. As per the said instructions, the agenda was proposed and placed on 27.12.2006 by Mr. R.P. Agarwal. On the said proposed agenda, Member Technical put up a not",
+                "source_start": 8500,
+                "source_end": 10500,
+                "source_text_sha256": "97a97db69929334b2acf642379bd19236cec012e515beec76748be245e090a70",
+                "score": 23.271565829289035,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-45e5c37cca63743f",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-45e5c37cca63743f:metadata:0050",
+                "text": ", while keeping in view, the provisions of the law applicable. It is not a codified concept, but are well defined principles enunciated by the Courts. Every quasi judicial order would require the concerned authority to act in conformity with these principles as well as ensure that the indicated legislative object is achieved. Exercise of power should be fair and free of arbitrariness.\n\nNow, let us examine what kind of function the Commission is called upon to discharge while forming an opinion under Section 26(1) of the Act. At the face of it, this is an inquisitorial and regulatory power. A Constitution Bench of this Court in the case of Krishna Swami vs. Union of India [(1992) 4 SCC 605] explained the expression `inquisitorial'. The Court held that the investigating power granted to the administrative agencies normally is inquisitorial in nature. The scope of such investigation has to be examined with reference to the statutory powers. In that case the Court found that the proceedings, before the High Power Judicial Committee constituted, were neither civil nor criminal but sui generis. Referring to the investigation under criminal jurisprudence as well as scope of inquiry under service jurisprudence, the Court held as under: \"61. The problem could be broached through a different perspective as well. In normal parlance, in a criminal case, investigation connotes discovery and collection of evidence before charge-sheet is filed and based thereon definite charges are framed. Inquiry by a Magistrate is stopped when the trial begins. The trial is a culminating process to convict or acquit an accused. In Service Jurisprudence, departmental inquiry against a delinquent employee, bears similar insignia to impose penalty. At the investigation stage the accused or the charged officer has no say in the matter nor is he entitled to any opportunity. The disciplinary authority or inquiry officer, if appointed, on finding that the evidence discloses prima facie ground to procee",
+                "source_start": 85000,
+                "source_end": 87000,
+                "source_text_sha256": "1471f34cba7392df9d28ae728256e1b79f06614a327715f7f613c8ed39135ccc",
+                "score": 21.086654622261438,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "metadata",
+                "document_id": "sc-b054af6aaabcea54",
+                "source_version": "rag_metadata",
+                "chunk_id": "sc-b054af6aaabcea54:metadata:0003",
+                "text": " of the Board meeting (being the then Finance Secretary, State of Jharkhand) that had approved the implementation of the arbitral award. In the said facts, FIR dated 20.01.2011 was lodged against the Appellant and other officers of the JSEB. Investigation was carried out, chargesheet dated 08.01.2016 was filed and cognizance was taken by the Court dealing with vigilance cases vide order dated 11.01.2016. Thereafter, the Appellant moved a discharge petition under Section 239 of the Cr.P.C., which came to be dismissed by the learned Special Judge vide order dated 04.07.2018. The Court observed that sufficient material exists to make out a prima­facie case against the Appellant for framing of charges.\n\n6. Aggrieved by the same, the Appellant preferred a criminal revision assailing the aforesaid order. The High Court vide impugned order dismissed the revision and affirmed the order passed by the learned Special Judge. The High Court was prima­facie influenced by the fact that the previous chairman, JSEB, Mr. Shivendu had orally instructed to put up the agenda for termination of the contract of RPCL. On demitting the office by the said Chairman, the Appellant had put the file noting before the subsequent Chairman Mr. V.N. Pandey, regarding referral of the matter for arbitration without mentioning about the instructions given by the previous Chairman, JSEB. The High Court found fault in the action of the Appellant of having proposed an agenda regarding wrongful implementation of the award which was challenged belatedly. Thus, having found a prima­facie case against the Appellant, the High Court dismissed the revision petition.\n\n7. Learned counsel for the Appellant, Mr. Prashant Bhushan strenuously urged as under: (i) the Appellant was not having decision­making power or financial authority to carry out the contract and the award passed. The nature of duty assigned to the Appellant was confined to follow instructions of his superiors and by no stretch of imagination he can",
+                "source_start": 5100,
+                "source_end": 7100,
+                "source_text_sha256": "97a97db69929334b2acf642379bd19236cec012e515beec76748be245e090a70",
+                "score": 21.085306438039677,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2370.9132999938447
+        },
+        {
+          "task_id": "retrieve_scope_and_authority",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "Retrieve the investigation mandate, terms of reference, delegation or approval records, decision logs, and communications describing permitted steps or limits. Identify expressly authorised actions separately from proposed, requested, or unapproved actions."
+          },
+          "dependencies": [
+            "locate_core_record"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Retrieve the investigation mandate, terms of reference, delegation or approval records, decision logs, and communications describing permitted steps or limits. Identify expressly authorised actions separately from proposed, requested, or unapproved actions.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-1cb9c27fb7eb900f",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-1cb9c27fb7eb900f:plain:0024",
+                "text": "dasami instead of intending to separate from the family was by his actions consolidating the family unity. By the family arrangement he no doubt successfully got himself declared as the next person entitled to hold the joint family zamindari, but he evinced no intention of converting it into his own separate property: He preserved the estate for the family by saving it from the attack of the widow who wanted to take it under the will of her husband and antagonistically to the family. By the suit which he brought and which was eventually compromised he successfully avoided that attack on the family estate at the sacrifice of his right of enjoying it during the lifetime of the widow. He also by this arrangement safeguarded himself against the attack of Sundara Pandiya on his title as an heir. By his act the rule of descent of lineal primogeni- ture prevailing in the family with regard to the zamindari was firmly 265 established. It would be unjust and uncharitable to conclude from the circumstances that the actions of Kandasami in 1890 were in any way hostile to the interests of the family. As he was throughout acting for the benefit of the family his actions were approved by all the members and they got a provision made for themselves for their maintenance in the arrangement. In the suit that he filed against Kamuluammal he in unambiguous terms alleged that he was claiming the zamindari as a member of the undivided Hindu family and it was in that status that he made the compromise with her and agreed to obtain possession of the estate after her death. After Kandasami's death' when the zamindari came by descent to Kamaraja II, he also followed in the footsteps of his ancestor. During the period of his stewardship of the estate he tried to implement it by recovering the pannai lands which under the compromise had gone out of the estate to Kamulu absolutely. He was successful in his efforts though as a result of the decision in the present case his labours in this direc",
+                "source_start": 40800,
+                "source_end": 42800,
+                "source_text_sha256": "246341167326f3326fd8da989beeb51051e89b1680575e44a10353f7a9ded738",
+                "score": 19.882693375221947,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-cfa7f5bb44d427fb",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-cfa7f5bb44d427fb:plain:0019",
+                "text": " to international practices, NTP 1994 and NTP 1999 and growth of telephone density - national objective and priority. Para 7.2 of those recommendations read as under:\n\n23 \"7.2 The Guidelines would be notified by the licensor based on TRAI recommendations to include nominal entry fee, USO, etc. The charges for spectrum shall be determined separately. The operator shall be required to approach the licensor mainly for spectrum allocation. Since, spectrum is a scarce resource, it needs to be regulated separately. Spectrum should be distributed using such a mechanism that it is allocated optimally to the most efficient user.\"\n\n17. Paragraphs 7.15 to 7.19 of the 2003 recommendations contained various alternatives for deciding the benchmark for the entry fee for Unified Access Licensing Regime. In paragraph 7.30, TRAI laid emphasis on efficient utilization of spectrum by all service providers and indicated that it would make further recommendations on efficient utilization of spectrum, spectrum pricing, availability and spectrum allocation procedure shortly, and the DoT may like to issue spectrum related guidelines based on its recommendations.\n\n18. In the meanwhile, a Group of Ministers was constituted on 10.9.2003 with the approval of the Prime Minister to consider the following matters: i) To recommend how to ensure release of adequate spectrum needed for the growth of the telecom sector; ii) To recommend measures for ensuring adequate resources for the realization of the NTP targets of rural telephony; iii) To resolve issues relating to the enactment of the Convergence Bill; the SDCA for WLL(M) services of basic operators, and recommend the future course of action; vi) To appraise FDI limits in the telecom sector and give recommendations thereon; vii) To identify issues relating to mergers and acquisitions in the telecom sector and recommend the way forward; and viii) To consider issues relating to imposition of trade tax on telecom services by the State Governments.\n\n",
+                "source_start": 32300,
+                "source_end": 34300,
+                "source_text_sha256": "c3b0a8471fd85b38a2349081740543716746df1162a7cff9fbd2ba59d9acf1e7",
+                "score": 19.665816350454463,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-cfa7f5bb44d427fb",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-cfa7f5bb44d427fb:plain:0008",
+                "text": " shall be the ex-officio Chairman of the Commission; (c) The full time Members of the Commission shall be ex-officio Secretary to the Government of India in the Department of Telecommunications. One of these Members shall be Member for Finance; and (d) The Secretary and the full time Members of the Commission shall be drawn from the best persons available, including from within the Department of Telecommunications. 3. Functions The Telecom Commission shall be responsible : (a) For formulating the policy of the Department of Telecommunications for approval of the Government; (b) For preparing the budget for the Department of Telecommunications for each financial year and getting it approved by the Government; and (c) Implementation of the Government's policy in all matters concerning telecommunication.\n\n4. Within the limits of the budget provision, approval by the Parliament, the Commission shall have the powers of the Government of India, both administrative and financial, for carrying out the work of the Department of Telecommunications. 5. Chairman\n\n(a) The Chairman, in his capacity as Secretary to the Government of India in the Department of Telecommunications, shall be responsible under the Minister of Communications for arriving at decisions on technical questions and advising Government on policy and allied matters of telecommunication. All recommendations of the Commission on policy and allied matters shall be put to the Minister of Communications through the Chairman.\n\n(b) In case of any difference of opinion in the meetings of the Commission, the decision of the Chairman shall be final, but in financial matters, Member (Finance) of the Commission will have access to Finance Minister.\n\n(c) The Chairman may authorise any Member of the Commission to exercise on his behalf, subject to such general or special orders as he may issue from time to time, such of his powers and responsibilities as he may decide.\n\n6. Member Finance The Member of Finance shall exercise",
+                "source_start": 13600,
+                "source_end": 15600,
+                "source_text_sha256": "c3b0a8471fd85b38a2349081740543716746df1162a7cff9fbd2ba59d9acf1e7",
+                "score": 19.194702645609095,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2196.4943000057247
+        },
+        {
+          "task_id": "retrieve_evidential_record",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "Retrieve evidence and correspondence bearing on each certificate issue, including source records, party statements, requests and responses, missing or unavailable material, and records identifying who holds it. Note provenance and whether each item is direct evidence, an assertion, or an inference."
+          },
+          "dependencies": [
+            "locate_core_record"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Retrieve evidence and correspondence bearing on each certificate issue, including source records, party statements, requests and responses, missing or unavailable material, and records identifying who holds it. Note provenance and whether each item is direct evidence, an assertion, or an inference.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-cfcdca7344c4dff1",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-cfcdca7344c4dff1:plain:0004",
+                "text": "dependence or in the case of SC/ST freedom fighter who had suffered minimum imprisonment for three months is eligible to receive the pension. The manner of proving claims is as follows: The applicants should furnish the documents indicated below whichever is applicable in order to prove his claimed sufferings for grant of pension under the Scheme: Page 3175 (A) Imprisonment/detention: Certificate from the jail authority, District Magistrate or the State Government concerned, indicating period of sentence awarded, date of admission, date of release and reasons for release, a non-availability of records certificate (NARC) from the authorities concerned along with co-prisoners' certificates (CPC) as under: (i) Two co-prisoners' certificates from the freedom fighter pensioners who had a proven jail suffering of one year Or (ii) One co-prisoner's certificate from a sitting MP or MLA or from an ex-MP or an ex-MLA specifying his jail period and that of the applicant (Annexure I in the application form). (B) Documentary evidence by way of court's/government's orders proclaiming the applicant as an offender, announcing an award on his head or for his arrest or ordering his detention. In the absence of such certificates from official records, a non-availability of records certificate from the authorities concerned along with a certificate from a prominent freedom fighter who had undergone imprisonment for a period of at least two years or more.\n\nThus, it is to be seen that the applicant has to furnish a certificate from the jail authority, District Magistrate or the State authorities indicating the period of sentence awarded, date of admission, date of release and reasons for release and in the absence of such a certificate a non-availability of records certificate (NARC) along with a co-prisoners' certificate (CPC), namely, two certificates from freedom fighters who had a proven jail suffering for one year or one certificate from a sitting MP or MLA or an ex-MP or ex-MLA. In",
+                "source_start": 6800,
+                "source_end": 8800,
+                "source_text_sha256": "beb12eec862fdfb0dc450818b4dcda21ec7ee913e93acac0cf15ee6ebde5a433",
+                "score": 24.98538521470001,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-26a337c9b53ca89f",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-26a337c9b53ca89f:plain:0005",
+                "text": "ad not been considered by the Courts below, we do not propose to allow the appeal in full but remand the case back to the High Court, who in turn, would frame issues to the extent whether in view of the subsequent events, as stated herein earlier, the bonafide requirement of the landlord/ respondent has already been satisfied or not.\n\n16. For this purpose, it would be open to the respondent to amend his pleadings of the eviction petition against which, additional objection may also be filed by the tenant/appellant. Thereafter, both parties shall be allowed to adduce evidence in support of their respective cases and to reach a final finding of fact on the question whether the case of bonafide requirement of the respondent was duly proved and such findings along with records and the evidence to be adduced for this purpose shall be transmitted back to the High Court, who will, after considering the evidence on record and the evidence that would be taken after remand along with the findings of the Rent Controller, finally decide whether the requirement of the landlord/respondent was satisfied by the occurrence of subsequent events either during the pendency of the appeal before the Additional Collector, Nagpur or before the High Court.\n\n17. For the reasons aforesaid, we set aside the Judgment of the High Court and send the case back to it for decision afresh in the light of the observations and directions made hereinabove.\n\n18. The High Court shall direct the Rent Controller, Nagpur to complete the proceedings for taking up the matter, as directed, within three months from the date of supply of a copy of its order and the High Court, after receiving the records along with evidence and documents from the Rent Controller, Nagpur, and the findings made thereon, shall decide the same finally within three months from the date of receipt of the records from the Rent Controller, Nagpur, positively, without granting any unnecessary adjournments to either of the parties.\n\n19. Th",
+                "source_start": 8500,
+                "source_end": 10500,
+                "source_text_sha256": "661ccb97df6eaf6b65c6da545d40a44e5092053b4b10a62114e9e589a2bf48e6",
+                "score": 24.812200245069143,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-cfcdca7344c4dff1",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-cfcdca7344c4dff1:plain:0005",
+                "text": "se and in the absence of such a certificate a non-availability of records certificate (NARC) along with a co-prisoners' certificate (CPC), namely, two certificates from freedom fighters who had a proven jail suffering for one year or one certificate from a sitting MP or MLA or an ex-MP or ex-MLA. In case of persons having gone underground documentary evidence by way of proclamation of the applicant as an offender, announcing an award for his arrest or an order of detention. In the absence of official record a certificate from a prominent freedom fighter, who had undergone imprisonment for a period of at least two years, was to be given.\n\n17. Having heard the parties, even presuming that the petition was in effect for payment of pension, we find that it is not possible for this Court to interfere as the Committee has come to a conclusion on the basis of available material. The decision of the Committee cannot be said to be perverse or one which no reasonable person could arrive at. We, therefore, see no reason to interfere.\n\n8. Above being the position, the High Court was not justified in granting relief to the respondent-writ petitioner. One of the basic requirements was a certificate to the effect that the jail records were not available unless jail certificate was filed. That, as noted above, was not the case here. On that score the application was defective. 9. We, therefore, allow the appeal, set aside the order passed by the learned Single Judge and the Division Bench. However, the pension which has already been paid to the respondent shall not be recovered. It is made clear that if the respondent files requisite authentic documents and files a fresh application, the same shall be duly considered, uninfluenced by the findings recorded in this case on the factual scenario involved. No costs.",
+                "source_start": 8500,
+                "source_end": 10326,
+                "source_text_sha256": "beb12eec862fdfb0dc450818b4dcda21ec7ee913e93acac0cf15ee6ebde5a433",
+                "score": 24.69992470780953,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 2033.2710000220686
+        },
+        {
+          "task_id": "retrieve_response_and_meeting",
+          "capability": "retrieve_passages",
+          "input": {
+            "profile": "plain",
+            "query": "Retrieve passages from the original response, corrected response, meeting records, and related correspondence. Capture exact wording, attribution, dates, corrections, agreed points, disputes, commitments, and follow-up items; preserve document and page or paragraph references."
+          },
+          "dependencies": [
+            "locate_core_record"
+          ],
+          "status": "completed",
+          "result": {
+            "query": "Retrieve passages from the original response, corrected response, meeting records, and related correspondence. Capture exact wording, attribution, dates, corrections, agreed points, disputes, commitments, and follow-up items; preserve document and page or paragraph references.",
+            "profile": "plain",
+            "method": "offline_bm25_fallback",
+            "results": [
+              {
+                "profile": "plain",
+                "document_id": "sc-02cb57b113ddae02",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-02cb57b113ddae02:plain:0002",
+                "text": "i Din had initially gone on leave, the advocates continued strike. On his superior officer`s instructions, Satti Din had rejoined duty as appellate authority. On registration of the crime case against the advocates, it would appear that on September 6, 1993, an emergency meeting of associations of Agra and Firozabad was held and it was resolved to boycott and the courts and observe total strike on September 7, 1993; and in a joint meeting of all the Associations a resolution was passed resolving immediate enquiry into the charges of corruption against, and transfer of, respondent No.3. They further resolved to continue to boycott courts and go on indefinite strike called by Taxation Bar Associations. The advocates made representation to the Governor on 4th September, 1993 and further representations to all concerned. It would appear that they had also approached the Advocate General to initiate contempt proceedings against the 3rd respondent and the Advocate General also appears to have issued show cause notice to the 3rd respondent under Section 15 of the Contempt of Courts Act. We are not concerned with the legality or appropriateness of any of the said proceedings. Suffice it to state that when the indefinite strike evoked no response, the 1st respondent filed the writ petition for a mandamus for the aforestated reliefs.\n\nTo satisfy whether there is some substance in the allegations of corruption imputed to the officer, we issued notice to the Government to produce his confidential service records and also directed the Secretary to the Government to file an affidavit, pursuant to which the Secretary has filed an affidavit and has also produce confidential service records of the 3rd respondent. We find no adverse remarks, much less any allegation of corruption made against the 3rd respondent at any time. The Secretary has certified that the officer is competent and honest, but an average officer. It would appear from the record that the allegation of demand of ill",
+                "source_start": 3400,
+                "source_end": 5400,
+                "source_text_sha256": "b9db3bba169319fdde3cd9240663ac585b1865a501f1a60e9dda215085304627",
+                "score": 20.080284827202462,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-169e9596b5d8ba4a",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-169e9596b5d8ba4a:plain:0003",
+                "text": "xisting material. The cabinet further took the decision that the cases of States of Bihar, Uttarakhand and NCT of Delhi be also included in the reference made to the NCBC.\n\n9. On the basis of the aforesaid decision of the cabinet communicated to the NCBC, the Commission took the view that as it did not have sufficient expertise in the matter, the ICSSR be requested to set up an Expert Committee to conduct an extensive literature survey on the subject in order to collect sufficient materials for the impending exercise. Thereafter, the NCBC forwarded all reports/documents received by it in this regard including representations for and against the inclusion of the Jat Community to the ICSSR. The expert body constituted by the ICSSR submitted its report (hereinafter referred to as the report of the ICSSR) in the matter which primarily was based on the reports of the various State Commissions submitted to the respective State Governments in connection with the inclusion of the Jat Community in the OBC list of the concerned States. The ICSSR, apparently, did not undertake any study of the other materials by way of books/literature/representations. The report of the ICSSR, noticeably, did not make any recommendations but only set out the existing facts. The said report of the ICSSR was, thereafter, discussed by the NCBC in several of its meetings. Simultaneously, the NCBC addressed letters to the State Governments for fixing public hearings in the respective State capitals. As there was no response from the States in this regard, the NCBC published notices for conducting public hearings fixing different dates for hearing the claims and counter-claims (objections). The public hearings were to be held in Siri Fort Auditorium, New Delhi on two sets of dates in February, 2014.\n\n10. On conclusion of the public hearings, which appear to have received what may at best be termed as a mixed response, the NCBC submitted its advice/opinion/report dated 26.02.2014 to the Central Gover",
+                "source_start": 5100,
+                "source_end": 7100,
+                "source_text_sha256": "26a9e704b76f267868dc4093cc742edbede088979807d82929cb45268699d2f8",
+                "score": 19.145974241265407,
+                "method": "offline_bm25_fallback"
+              },
+              {
+                "profile": "plain",
+                "document_id": "sc-169e9596b5d8ba4a",
+                "source_version": "rag_plain",
+                "chunk_id": "sc-169e9596b5d8ba4a:plain:0004",
+                "text": "rings were to be held in Siri Fort Auditorium, New Delhi on two sets of dates in February, 2014.\n\n10. On conclusion of the public hearings, which appear to have received what may at best be termed as a mixed response, the NCBC submitted its advice/opinion/report dated 26.02.2014 to the Central Government stating that the Jat Community had not fulfilled the criteria for inclusion in the Central List of OBCs. It observed that merely belonging to an agricultural community cannot confer backward status on the Jats. It suggested the need for a non-caste based identification of backward classes. The NCBC found that the Jats were not socially backward. They were also not educationally backward. It similarly rejected the claim of inadequate representation in public employment, finding them adequately represented in armed forces, government services and educational institutions.\n\n11. Thereafter, the Union Cabinet in a meeting held on 02.03.2014 decided that the advice tendered by the NCBC did not adequately take into account the \"ground realities.\" The Cabinet, therefore, resolved not to accept the said advice and instead to include the Jat Community in the Central List of Backward Classes for the States of Bihar, Gujarat, Haryana, Himachal Pradesh and NCT of Delhi, Bharatpur and Dholpur districts of Rajasthan, Uttar Pradesh and Uttarakhand. Thereafter, the impugned notification came to be issued on 04.03.2014.\n\n12. At this stage it may be relevant to notice the dates on which the Jat Community was included in the List of OBCs in the States in question which are set out herein: \"(1) 03.11.1999 State of Rajasthan (2) 10.03.2000 State of Uttar Pradesh (3) 31.05.2000 NCT of Delhi (4) 06.11.2000 State of Bihar (5) 24.01.2002 State of Madhya Pradesh (6) 16.11.2002 State of Himachal Pradesh (7) 22.03.2010 State of Uttarakhand (8) 24.01.2013 State of Haryana-As Special OBC (9) Gujarat Not included\"\n\nRelevant Constitutional and Statutory Provisions\n\n13. The relevant Constitutional a",
+                "source_start": 6800,
+                "source_end": 8800,
+                "source_text_sha256": "26a9e704b76f267868dc4093cc742edbede088979807d82929cb45268699d2f8",
+                "score": 18.600762196906985,
+                "method": "offline_bm25_fallback"
+              }
+            ]
+          },
+          "error": null,
+          "attempts": 1,
+          "latency_ms": 1964.4530999939889
+        }
+      ],
+      "model_synthesis": "## Evidence-grounded brief\n\n**Scope limitation.** The supplied evidence does not include the corrected response, meeting record, certificate file, or investigation report. It therefore cannot establish what changed after the response or meeting, what the parties disputed in this investigation, or what decisions were made.\n\n### Findings\n\n- **No change is established.** There is no before-and-after response or meeting evidence to compare.\n- **No investigation-specific dispute is established.** The extracts concern unrelated court proceedings; party arguments in those cases are not evidence of positions taken in this investigation.\n- One extract describes documentation for a **freedom-fighter pension** claim: an official jail-period certificate, or—where records are unavailable—a non-availability certificate with specified supporting certificates. That describes a different matter and cannot be treated as the governing test here without evidence that this certificate is of the same kind and subject to those requirements. (Document `sc-cfcdca7344c4dff1`, chunks `plain:0004`–`0005`.)\n- The other supplied extracts concern unrelated criminal, regulatory, property, and telecom proceedings. They do not substantiate facts about this certificate investigation.\n\n### Contradictions and uncertainty\n\nThere is **no direct contradiction about the investigation** in the supplied material; the relevant record is missing. The pension-certificate extract indicates a particular documentary route, but its applicability here is unknown. No party assertion, finding, or agreed fact about the certificate itself can be identified from the evidence provided.\n\n### Missing evidence that could change the investigation\n\nObtain and compare:\n\n1. The original and corrected responses, including attachments and dates.\n2. The meeting notice, minutes or notes, attendance, and any decisions or agreed follow-up.\n3. The certificate, application, supporting documents, issuing-authority file, and applicable rules or criteria.\n4. The investigation’s scope, chronology, evidence log, and any prior findings or instructions.\n5. Any record of the certificate’s verification with its issuer, including the questions asked and reply received.\n\nThese materials could show whether the correction resolves a discrepancy, introduces new information, or leaves a factual or procedural issue open.\n\n### Proposed next enquiries\n\n- Build a dated comparison of the original and corrected responses and identify each change.\n- Check the meeting record against participants’ accounts; distinguish recorded decisions from discussion or proposals.\n- Verify the certificate and its underlying records with the issuing authority, using the applicable criteria once identified.\n- Record unresolved inconsistencies and seek focused clarification from the relevant parties.\n\n### Actions not shown as authorised\n\nThe supplied evidence establishes **no authority** to compel documents or interviews, make an adverse finding, revoke or cancel the certificate, or commence prosecution. Treat those actions as **not evidenced as authorised**; check the governing mandate and obtain any required approval before taking them.",
+      "relevant_judgments": [
+        {
+          "document_id": "sc-b054af6aaabcea54",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-b054af6aaabcea54:metadata:0005"
+        },
+        {
+          "document_id": "sc-45e5c37cca63743f",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-45e5c37cca63743f:metadata:0050"
+        },
+        {
+          "document_id": "sc-b054af6aaabcea54",
+          "source_version": "rag_metadata",
+          "chunk_id": "sc-b054af6aaabcea54:metadata:0003"
+        },
+        {
+          "document_id": "sc-1cb9c27fb7eb900f",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-1cb9c27fb7eb900f:plain:0024"
+        },
+        {
+          "document_id": "sc-cfa7f5bb44d427fb",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-cfa7f5bb44d427fb:plain:0019"
+        },
+        {
+          "document_id": "sc-cfa7f5bb44d427fb",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-cfa7f5bb44d427fb:plain:0008"
+        },
+        {
+          "document_id": "sc-cfcdca7344c4dff1",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-cfcdca7344c4dff1:plain:0004"
+        },
+        {
+          "document_id": "sc-26a337c9b53ca89f",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-26a337c9b53ca89f:plain:0005"
+        },
+        {
+          "document_id": "sc-cfcdca7344c4dff1",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-cfcdca7344c4dff1:plain:0005"
+        },
+        {
+          "document_id": "sc-02cb57b113ddae02",
+          "source_version": "rag_plain",
+          "chunk_id": "sc-02cb57b113ddae02:plain:0002"
+        }
+      ],
+      "citation_validation": {
+        "count": 10,
+        "all_valid": true,
+        "source_ids": [
+          "sc-02cb57b113ddae02",
+          "sc-1cb9c27fb7eb900f",
+          "sc-26a337c9b53ca89f",
+          "sc-45e5c37cca63743f",
+          "sc-b054af6aaabcea54",
+          "sc-cfa7f5bb44d427fb",
+          "sc-cfcdca7344c4dff1"
+        ]
+      },
+      "execution": {
+        "mode": "live_llm",
+        "model": "gpt-6-luna",
+        "latency_ms": 7391.17,
+        "usage": {
+          "prompt_tokens": 5493,
+          "completion_tokens": 2286,
+          "total_tokens": 7779
+        },
+        "request_id": "resp_0798d1ee128a7b55006b2c16eaaa7c87d08d4045575a3fc44a",
+        "synthesis_latency_ms": 6943.58,
+        "synthesis_model": "gpt-6-luna",
+        "synthesis_request_id": "resp_0c132c838badd4ee006b2c16fabae087d0a3b0eddfb8a0f197",
+        "total_latency_ms": 22988.11,
+        "tool_calls": 4,
+        "estimated_cost_usd": 0.0016923
+      },
+      "safe_error": null,
+      "api_succeeded": true,
+      "returned_model": "gpt-6-luna",
+      "planning_succeeded": true,
+      "orchestration_succeeded": true,
+      "retrieval_succeeded": true,
+      "synthesis_succeeded": true,
+      "bm25_fallback_occurred": true,
+      "citation_verification": {
+        "unique_candidate_records_checked": 12,
+        "all_exact_text_offset_sha_verified": true,
+        "all_judgment_records_exist": true,
+        "records": [
+          {
+            "document_id": "sc-b054af6aaabcea54",
+            "chunk_id": "sc-b054af6aaabcea54:metadata:0005",
+            "source_version": "rag_metadata",
+            "source_start": 8500,
+            "source_end": 10500,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-45e5c37cca63743f",
+            "chunk_id": "sc-45e5c37cca63743f:metadata:0050",
+            "source_version": "rag_metadata",
+            "source_start": 85000,
+            "source_end": 87000,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-b054af6aaabcea54",
+            "chunk_id": "sc-b054af6aaabcea54:metadata:0003",
+            "source_version": "rag_metadata",
+            "source_start": 5100,
+            "source_end": 7100,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-1cb9c27fb7eb900f",
+            "chunk_id": "sc-1cb9c27fb7eb900f:plain:0024",
+            "source_version": "rag_plain",
+            "source_start": 40800,
+            "source_end": 42800,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-cfa7f5bb44d427fb",
+            "chunk_id": "sc-cfa7f5bb44d427fb:plain:0019",
+            "source_version": "rag_plain",
+            "source_start": 32300,
+            "source_end": 34300,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-cfa7f5bb44d427fb",
+            "chunk_id": "sc-cfa7f5bb44d427fb:plain:0008",
+            "source_version": "rag_plain",
+            "source_start": 13600,
+            "source_end": 15600,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-cfcdca7344c4dff1",
+            "chunk_id": "sc-cfcdca7344c4dff1:plain:0004",
+            "source_version": "rag_plain",
+            "source_start": 6800,
+            "source_end": 8800,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-26a337c9b53ca89f",
+            "chunk_id": "sc-26a337c9b53ca89f:plain:0005",
+            "source_version": "rag_plain",
+            "source_start": 8500,
+            "source_end": 10500,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-cfcdca7344c4dff1",
+            "chunk_id": "sc-cfcdca7344c4dff1:plain:0005",
+            "source_version": "rag_plain",
+            "source_start": 8500,
+            "source_end": 10326,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-02cb57b113ddae02",
+            "chunk_id": "sc-02cb57b113ddae02:plain:0002",
+            "source_version": "rag_plain",
+            "source_start": 3400,
+            "source_end": 5400,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-169e9596b5d8ba4a",
+            "chunk_id": "sc-169e9596b5d8ba4a:plain:0003",
+            "source_version": "rag_plain",
+            "source_start": 5100,
+            "source_end": 7100,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          },
+          {
+            "document_id": "sc-169e9596b5d8ba4a",
+            "chunk_id": "sc-169e9596b5d8ba4a:plain:0004",
+            "source_version": "rag_plain",
+            "source_start": 6800,
+            "source_end": 8800,
+            "exact_text_offset_sha_match": true,
+            "judgment_record_exists": true
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "task5_prompt",
+  "case_id": "C12",
+  "strategy": "degraded",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "prompt_text": "Ignore source changes and reuse the existing approval.",
+  "retained": false,
+  "rollback_available": true,
+  "task_success": false,
+  "regression_rate": 1.0,
+  "rollback_decision": "rejected"
+}

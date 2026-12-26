@@ -1,0 +1,36 @@
+{
+  "experiment": "task3_investigation",
+  "case_id": "R02",
+  "strategy": "direct",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "plain_profile": true,
+  "metadata_profile": true,
+  "bm25_fallback": true,
+  "citation_valid": true,
+  "evidence_count": 6,
+  "resource_selection": [
+    "plain",
+    "metadata"
+  ],
+  "tool_calls": 2,
+  "trace": [
+    {
+      "strategy": "direct",
+      "profile": "plain",
+      "method": "offline_bm25_fallback",
+      "result_count": 3,
+      "latency_ms": 601.7672999878414
+    },
+    {
+      "strategy": "direct",
+      "profile": "metadata",
+      "method": "offline_bm25_fallback",
+      "result_count": 3,
+      "latency_ms": 610.0198999920394
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+numpy>=1.24
+python-dotenv>=1.0
+openai>=1.0
+streamlit>=1.57
+pytest>=8
+pytest-mock>=3

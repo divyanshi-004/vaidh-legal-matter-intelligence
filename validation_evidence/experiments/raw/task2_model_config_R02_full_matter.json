@@ -1,0 +1,217 @@
+{
+  "experiment": "task2_model_configurations",
+  "case_id": "R02",
+  "strategy": "full_matter",
+  "execution": "live_llm",
+  "model": "gpt-6-luna",
+  "input_tokens": 2071,
+  "output_tokens": 1556,
+  "total_tokens": 3627,
+  "cost_usd": 0.0009851,
+  "latency_ms": 13163.64,
+  "planning_request_id": "resp_02bcdc036befbfa9006b2c2150f49087d09b0ea4f43e6fab75",
+  "synthesis_request_id": "resp_04db2b7d2de3a8c4006b2c2158bbb887d0bc105961546fdce1",
+  "memory_strategy": "selective_provenance_fixed",
+  "memory_context_included": true,
+  "retrieval_profile": "plain",
+  "retrieval_method": "offline_bm25_fallback",
+  "actor": "arjun",
+  "matter": "A",
+  "citation_valid": false,
+  "memory_recall": 1,
+  "context_size_proxy": 79,
+  "model_synthesis": "## Evidence-grounded brief\n\n**Finding:** The supplied excerpts do **not** support the draft’s categorical rule that financial difficulty necessarily invalidates every full-and-final settlement. None addresses a settlement, financial hardship, or the validity of consent to settle. That does not establish the opposite rule; the excerpts simply do not answer the issue.\n\n**What the excerpts concern:**\n- One describes advocates boycotting courts over the transfer of an appellate authority and a challenge to the High Court’s intervention. It does not concern financial difficulty or settlement. (sc-02cb57b113ddae02, chunk 0016)\n- One discusses electoral-roll errors, officials’ remissness, and whether those matters affect an election. It does not concern settlement. (sc-d6fd1552c4194125, chunk 0016)\n- One discusses when a decision made without argument or consideration of an issue has binding precedential effect. It does not decide the settlement question. (sc-dc50696b7d88392f, chunk 0007)\n\n**Contradictions and limits:** There is no direct contradiction among these excerpts on settlement validity because none states a rule about it. Nor can they be used to infer that hardship either automatically defeats a settlement or is irrelevant. The excerpts are partial; the supplied text does not give enough case context to assess broader holdings.\n\n**What remains to establish before applying authorities to Matter A:** Obtain relevant judgments that actually address settlements made under financial pressure, and verify their full facts, holdings, and applicability. For Matter A, establish the settlement’s terms and circumstances, the parties’ financial position at the time, and evidence bearing on how the agreement was reached and understood. The permitted matter context says Matter A involves a corrected response and a meeting, but that bank evidence is still missing; that context is marked unverified, so it is a lead, not established evidence.",
+  "tool_trace": [
+    {
+      "task_id": "identify_judgments",
+      "capability": "retrieve_metadata",
+      "input": {
+        "profile": "metadata",
+        "query": "Identify each supplied judgment and retrieve its court, date, jurisdiction, case name, and citation. Do not infer missing metadata."
+      },
+      "dependencies": [],
+      "status": "completed",
+      "result": {
+        "query": "Identify each supplied judgment and retrieve its court, date, jurisdiction, case name, and citation. Do not infer missing metadata.",
+        "profile": "metadata",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "metadata",
+            "document_id": "sc-02cb57b113ddae02",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-02cb57b113ddae02:metadata:0016",
+            "text": "lation alone would retrieve the profession from lost social respect and enable the members of the profession to keep the law as useful instrument of social order.\n\nIn this case, the respondent-Association and the advocates resorted to boycott the courts on the specious plea of non-transfer of Satti Din, the appellate authority, who seems to be honest and willing to discharge his duties diligently. When the Government stuck to its stand and did not yield to the pressure despite the strike, the Bar Association filed writ petition in the High Court. Question is whether the High Court was justified in entertaining the writ petition and issuing the directions quoted above. The High Court has power to issue a writ of prohibition to prevent a court or tribunal from proceeding further when the inferior court or tribunal [a] proceeds to act without or inexcess of jurisdiction, [b] proceeds to act in violation of the rules of natural justice, [c] proceeds to act under law which is itself ultra vires or unconstitutional, or [d] proceeds to act in contravention of the fundamental rights. None of these situations indisputably arises in this case. As noted above, Section 9 of the Act is a complete code in itself for conferment of jurisdiction on the appellate authority, the procedure for dispensation and the power to pass orders thereon. The appellate authority was acting in furtherance thereof. it has, therefore, to be seen whether the High Court was justified in issuing orders restraining the authority from exercising those statutory powers and further to deprive that authority to exercise those powers by transferring the same to any other jurisdiction.\n\nS. Govinda Menon vs. Union of India & Anr. [AIR 1967 SC1274] relied on by the 1st respondent is of no avail. In that case the acts and omissions were imputed to the officer, doubting his integrity, good faith and devotion to duty expected of a civil servant, though integral to the discharge of statutory functions under the Madr",
+            "source_start": 27200,
+            "source_end": 29200,
+            "source_text_sha256": "b9db3bba169319fdde3cd9240663ac585b1865a501f1a60e9dda215085304627",
+            "score": 13.957284090825995,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-d6fd1552c4194125",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-d6fd1552c4194125:metadata:0016",
+            "text": " of the election law which have got to be construed strictly, must work with indifference to consequences, immediate or mediate. [emphasis supplied] The Court in Nripendra Bahadurs case also noticed the provisions of sub-section (3) of Section 23 of the 1950 Act which is applicable to electoral rolls in relation to teachers constituencies and provides that no amendment, transposition or deletion of any entry shall be made under Section 22 and no direction for the inclusion of a name in the electoral roll of a constituency shall be given under Section 23 after the last date for making nominations for an election in that constituency or in the Parliamentary constituency within which that constituency is comprised and before the completion of that election. During the course of its judgment this Court has also observed that mere remissness of the officers in performing their duty in preparation of the electoral rolls is not relevant for the purpose of determining the legality of an election in the entire scheme of the Act and the object and purpose of preparation of electoral rolls under the 1950 Act. A plea for avoiding an election on a ground akin to the one raised in the case before us came up for the consideration of a Constitution Bench of this Court in Laxmi Charan Sen and Ors. Vs. A.K.M. Hassan Uzzaman and Ors. -(1985) 4 SCC 689. It was held:- Notwithstanding the fact that the roll contains these errors and they have remained to be corrected, or that the appeals in respect thereof are still pending, the Registration Officer is under an obligation to publish the roll by virtue of Rule 22. ..that the fact that certain claims and objections are not finally disposed of, even assuming that they are filed in accordance with law, cannot arrest the process of election to the Legislature. The election has to be held on the basis of the electoral roll which is in force on the last date for making nominations. During the course of its judgment the Constitution Bench has ob",
+            "source_start": 27200,
+            "source_end": 29200,
+            "source_text_sha256": "c8738e9e31de7fa820c783277e57ec88171b02d7c7a1b995cec443c66fc017cc",
+            "score": 13.919092299449508,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-dc50696b7d88392f",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-dc50696b7d88392f:metadata:0007",
+            "text": "precedents sub silentio and without arguments are of no moment. Following the said decision, this Court in the case of Municipal Corporation of Delhi vs. Gurnam Kaur, 1989 (1) SCC 101 observed thus:- In Gerard v. Worth of Paris Ltd.(k), (1936) 2 All ER 905 (CA), the only point argued was on the question of priority of the claimants debt, and, on this argument being heard, the court granted the order. No consideration was given to the question whether a garnishee order could properly be made on an account standing in the name of the liquidator. When, therefore, this very point was argued in a subsequent case before the Court of Appeal in Lancaster Motor Co. (London) Ltd. v. Bremith Ltd., (1941) 1 KB 675, the court held itself not bound by its previous decision.\n\nSir Wilfrid Greene, M.R., said that he could not help thinking that the point now raised had been deliberately passed sub silentio by counsel in order that the point of substance might be decided. He went on to say that the point had to be decided by the earlier court before it could make the order which it did; nevertheless, since it was decided without argument, without reference to the crucial words of the rule, and without any citation of authority, it was not binding and would not be followed. Precedents sub silentio and without argument are of no moment. This rule has ever since been followed.\n\nIn State of U.P. & Anr. vs. Synthetics and Chemicals Ltd. & Anr., (1991) 4 SCC 139, reiterating the same view, this Court laid down that such a decision cannot be deemed to be a law declared to have binding effect as is contemplated by Article 141 of the Constitution of India and observed thus: A decision which is not express and is not founded on reasons nor it proceeds on consideration of issue cannot be deemed to be a law declared to have a binding effect as is contemplated by Article 141. In the case of Arnit Das vs. State of Bihar, 2000 (5) SCC 488, while examining the binding effect of such a decision, this",
+            "source_start": 11900,
+            "source_end": 13900,
+            "source_text_sha256": "efe874533745faad6b121de1e0b8ca4d7bac54c6b4941f6b3e69a84ea22482e9",
+            "score": 13.638905692339591,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 974.1998999961652
+    },
+    {
+      "task_id": "check_authorities_and_citations",
+      "capability": "validate_citations",
+      "input": {
+        "profile": "metadata",
+        "query": "Validate the citations and source text for each supplied judgment; flag any citation or text that cannot be verified."
+      },
+      "dependencies": [
+        "identify_judgments"
+      ],
+      "status": "completed",
+      "result": {
+        "validated": 3
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1.186200010124594
+    },
+    {
+      "task_id": "find_relevant_passages",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "For each supplied judgment, retrieve passages addressing the full-and-final settlement, financial difficulty or economic pressure, voluntariness or consent, the settlement’s validity, and the court’s holding and reasoning."
+      },
+      "dependencies": [
+        "identify_judgments"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "For each supplied judgment, retrieve passages addressing the full-and-final settlement, financial difficulty or economic pressure, voluntariness or consent, the settlement’s validity, and the court’s holding and reasoning.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037",
+            "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an",
+            "source_start": 62900,
+            "source_end": 64900,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 38.10149835306922,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+            "text": "of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writing settling all the pending claims and disputes. On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. After the contract is discharged by 43 such accord and satisfaction, neither the contract nor any dispute survives for consideration. There cannot be any reference of any dispute to arbitration thereafter. (iii) A contractor executes the work and claims payment of say Rupees Ten Lakhs as due in terms of the contract. The employer admits the claim only for Rupees six lakhs and informs the contractor either in writing or orally that unless the contractor gives a discharge voucher in the prescribed format acknowledging receipt of Rupees Six Lakhs in full and final satisfaction of the contract, payment of the admitted amount will not be released. The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement. In such a case, the discharge is under economic duress on account of coercion employed by the employer. Obviously, the discharge voucher cannot be considered to be voluntary or as having resulted in discharge of the contract by accord and satisfaction. It will not be a bar to arbitration. (iv) An insured makes a claim for loss suffered. The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the cla",
+            "source_start": 61200,
+            "source_end": 63200,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 28.45742769416827,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0024",
+            "text": "he parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the Arbitration clause. If this is permitted the sanctity of contract, the settlement also being a contract, would be wholly lost and it would be open to one party to take the benefit under the settlement and then to question the same on the ground of mistake without having the settlement set aside. In the circumstances, we think that in the instant case since the dispute or difference was finally settled and payments were made as per the settlement, it was not open to the respondent unilaterally to treat the settlement as non est and proceed to invoke the Arbitration clause.\"\n\n[emphasis supplied] 22.4) What requires to be noticed is that in Nav Bharat Builders and Nathani Steels, this court on examination of facts, was satisfied that there were negotiations and voluntary settlement of all pending disputes, and the contract was discharged by accord and satisfaction. In P. K. Ramaiah, the Court was satisfied that there was a voluntary acceptance of the measurements and full and final payment of the amount found due, resulting in discharge of the contract, leaving no outstanding claim or pending dispute. In those circumstances, this Court held that after such voluntary accord and satisfaction or discharge of the contract, there could be no arbitrable disputes. 23. We may next refer to the decisions relied on by the respondent: 23.1) In Damodar Valley Corporation, the question that arose for consideration of this Court was as follows: \"where one of the parties refers a dispute or disputes to arbitration and the other party takes a plea that there was a final settlement of all claims, is the Court, on an application under Sections 9(b) and 33 of the Act, entitled to enquire into the truth and validity of the averment as to whether there was or was not a final settlement on the ground that if that was proved it would bar a reference to the arbitration inasmuch as the arbitr",
+            "source_start": 40800,
+            "source_end": 42800,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 27.78169591176444,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 720.6307999731507
+    },
+    {
+      "task_id": "compare_judgment_evidence",
+      "capability": "compare_evidence",
+      "input": {
+        "profile": "plain",
+        "query": "Compare the judgments’ material facts, settlement circumstances, evidence of financial difficulty or pressure, legal tests, and holdings. Assess whether the reasoning supports a universal rule or only a fact-specific conclusion; distinguish holdings from nonessential observations."
+      },
+      "dependencies": [
+        "find_relevant_passages",
+        "check_authorities_and_citations"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Compare the judgments’ material facts, settlement circumstances, evidence of financial difficulty or pressure, legal tests, and holdings. Assess whether the reasoning supports a universal rule or only a fact-specific conclusion; distinguish holdings from nonessential observations.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-d3ea0c802db5c7b7",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d3ea0c802db5c7b7:plain:0018",
+            "text": "lainant and his/her witnesses when examined under Section 200 of the Code to elicit answers to find out the truth about the allegations. Only upon being satisfied that there is sufficient ground for summoning the accused to stand the trial, summons should be issued.17 Summoning order is to be passed when the complainant discloses the offence, and when there is material that supports and constitutes essential ingredients of the 17 Birla Corporation Limited v. Adventz Investments and Holdings Limited and Others, (2019) 16 SCC 610; Pepsi Foods Ltd. (Supra); and Mehmood Ul Rehman v. Khazir Mohammad Tunda, (2015) 12 SCC 420.\n\nCriminal Appeal No.2328 of 2022 Page 20 of 23 offence. It should not be passed lightly or as a matter of course.\n\nWhen the violation of law alleged is clearly debatable and doubtful, either on account of paucity and lack of clarity of facts, or on application of law to the facts, the Magistrate must ensure clarification of the ambiguities. Summoning without appreciation of the legal provisions and their application to the facts may result in an innocent being summoned to stand the prosecution/trial. Initiation of prosecution and summoning of the accused to stand trial, apart from monetary loss, sacrifice of time, and effort to prepare a defence, also causes humiliation and disrepute in the society. It results in anxiety of uncertain times.\n\n22. While summoning an accused who resides outside the jurisdiction of court, in terms of the insertion made to Section 202 of the Code by Act No. 25 of 2005, it is obligatory upon the Magistrate to inquire into the case himself or direct investigation be made by a police officer or such other officer for finding out whether or not there is sufficient ground for proceeding against the accused.18 In the present case, the said exercise has not been undertaken. 18 Vijay Dhanuka v. Najima Mamtaj, (2014) 14 SCC 638; Abhijit Pawar v. Hemant Madhukar Nimalkar, (2017) 3 SCC 528; and Birla Corporation Limited (Supra). Cri",
+            "source_start": 30600,
+            "source_end": 32600,
+            "source_text_sha256": "d194b22d9fd18b5e525450b7843101118a69828df819e84603e22292a5cb5437",
+            "score": 27.953211121114443,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-eca0bff456758075",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-eca0bff456758075:plain:0014",
+            "text": "ese persons, thus cultivating the soil were given the status of occupants and direct relationship was thus established between the government and them. These Acts so far as our present purpose is concerned are only mentioned to show the different types of land tenures which existed in the State of Bombay prior to their abolition as aforesaid.\n\nThese were the various land tenures known in the State of Bombay and we may at this stage appropriately refer to the statistics (1886-87) of these tenures given by Baden-Powell in Vol.III of his said Book at p. 251 Tenure -- Number of -- Number of -- Area in -- Remarks.\n\nRevenue-free 2165 3/4 2165 3/4 4483,343 These refer to i.e.inam & whole villages Jagir or estates not to revenue privileges on individual fields,etc., which are includeded in village land holding. It is to be noted that the holdings of the landholders in Ryatwari villages apart from others were also styled therein as estates or holdings.\n\nIt was vehemently urged before us by learned counsel for the petitioners that the expression \" estate \" aptly applied only to lands held by the various tenure holders of alienated lands above referred to, and that it could not apply to the holdings of occupants who had merely a right of occupancy in specific pieces of unalienated lands. The word \" estate \" had been defined in the Bombay Land Revenue Code, 1879, in s. 2(5) to mean : \" any interest in lands and the aggregate of such interests vested in a person or aggregate of persons capable of holding the same,\" and would prima facie cover not only an interest in alienated lands but also in unalienated lands. It was however urged that the expression \" estate \" should be construed in a narrower sense having regard to the legislative history and particularly to the fact that the lands held by the tenure holders of alienated lands only had prior to 1879 been recognized as estates and the holding of an occupant was not treated as such. The distinction thus sought to be made betwe",
+            "source_start": 23800,
+            "source_end": 25800,
+            "source_text_sha256": "0d757fcf4d5118c17cabccbc7c67922dda5dc7ec210b3e68b5b275d8f361f449",
+            "score": 24.003377026027866,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-eca0bff456758075",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-eca0bff456758075:plain:0008",
+            "text": "ggested to the Mughals their plan of allotting spcial farms and villages to furnish the privy Purse, and has had other survivals. But, speaking generally, the universal plan of taking revenue was by taking a share of the actual grain heap on the the threshing-floor from each payment levied on each estate or each field as the case might be.. To collect this revenue, the ruler appointed or recognized not only a headman and accountant in each village, but also a hierarchy of graded officials in districts and minor divisions of territory formed for administrative purposes. These officers were often remunerated by holdings of land, and a class of land\n\n-tenures will be found in some parts of India owning its origin to these hereditary official holding s. Not only so, but during the decline which Oriental governments have usually undergone, the Revenue official have been commonly found to merge in, or be superseded, by revenue-farmerspersons who contracted for a certain sum of revenue to be paid int, the Treasury from a given area, I as representing the State dues exigible from the land-holdings within that area. Such revenue-farmers, or officials, whatever their origin, have always tended to absorb the interest of the land-holders and to become in time the virtual landlords over them. Nor is it only that landlord tenures arise in this way. No sooner does the superior right take shape than we find many curious new tenures created by the landlord or arising out of his attempts to conciliate or provide for certain eminent claims in the grade below him.\n\nS. 5. Effects of Assignment or Remission of LandRevenue. Yet another class of tenures arises in connection with the State Revenue-administration; and that is when the ruler either excuses an existing land-holder from paying his revenue, either wholly or in part; or \" alienates \" or assigns the revenue of a certain estate or tract of country in favour of some chief, or other person of importance, or to provide funds for some ",
+            "source_start": 13600,
+            "source_end": 15600,
+            "source_text_sha256": "0d757fcf4d5118c17cabccbc7c67922dda5dc7ec210b3e68b5b275d8f361f449",
+            "score": 23.148823072040074,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 608.2052999990992
+    }
+  ]
+}

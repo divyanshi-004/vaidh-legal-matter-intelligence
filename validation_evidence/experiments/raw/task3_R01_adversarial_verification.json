@@ -1,0 +1,36 @@
+{
+  "experiment": "task3_investigation",
+  "case_id": "R01",
+  "strategy": "adversarial_verification",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "plain_profile": true,
+  "metadata_profile": true,
+  "bm25_fallback": true,
+  "citation_valid": true,
+  "evidence_count": 6,
+  "resource_selection": [
+    "plain",
+    "metadata"
+  ],
+  "tool_calls": 2,
+  "trace": [
+    {
+      "strategy": "adversarial_verification",
+      "profile": "plain",
+      "method": "offline_bm25_fallback",
+      "result_count": 3,
+      "latency_ms": 572.8874999913387
+    },
+    {
+      "strategy": "adversarial_verification",
+      "profile": "metadata",
+      "method": "offline_bm25_fallback",
+      "result_count": 3,
+      "latency_ms": 609.5906999835279
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "experiment": "task2_model_configurations",
+  "case_id": "R01",
+  "strategy": "minimal",
+  "execution": "live_llm",
+  "model": "gpt-6-luna",
+  "input_tokens": 5628,
+  "output_tokens": 2352,
+  "total_tokens": 7980,
+  "cost_usd": 0.0017388,
+  "latency_ms": 23407.28,
+  "planning_request_id": "resp_0ffe7d78b6775e12006b2c2117207c87d08c699b87c8d09f97",
+  "synthesis_request_id": "resp_04a0f652a3fc6f4d006b2c2120b93887d0978f502046bd4611",
+  "memory_strategy": "selective_provenance_fixed",
+  "memory_context_included": false,
+  "retrieval_profile": "plain",
+  "retrieval_method": "offline_bm25_fallback",
+  "actor": "kavya",
+  "matter": "A",
+  "citation_valid": true,
+  "memory_recall": 1,
+  "context_size_proxy": 0,
+  "model_synthesis": "## Evidence-grounded brief: Does a no-dues certificate always end a further payment claim?\n\n### Findings\n\n**No. The supplied evidence does not support an “always” rule.** The Kalathia lead excerpt states that a court cannot reject an otherwise acceptable contractor claim *solely* because the contractor issued a “No Due Certificate.” It also says that a contractual requirement to provide a discharge certificate before payment is not an absolute bar to a later genuine claim. (sc-efbf193a24e75f12:plain:0008)\n\nThat does **not** mean a certificate is irrelevant. The supplied Boghara Polyfab excerpt distinguishes a **validly and voluntarily executed** full-and-final discharge from one allegedly procured by fraud, coercion or undue influence. If the latter is established, the discharge is void and the dispute may proceed to arbitration. (sc-ab2a746e4d3deaf9:plain:0018; sc-efbf193a24e75f12:plain:0008)\n\nThe evidence also describes a limit: where the parties confirm in writing that performance is complete and there are no outstanding claims, or a party voluntarily confirms receipt in full and final satisfaction with no outstanding claim, a later claim generally cannot revive the settled dispute. The excerpt treats disputed discharge as a mixed question of fact and law; it also distinguishes whether a claim can be referred to arbitration from whether it will ultimately succeed. (sc-ab2a746e4d3deaf9:plain:0018)\n\n### Apparent contradiction—and its resolution\n\nThe excerpts contain both a strong discharge rule and a rule against treating a certificate as an automatic bar. Read together, they turn on **what the certificate says and how it was obtained**, not merely whether one exists:\n\n- **Against Aster’s further claim:** evidence of voluntary, full-and-final settlement, with no outstanding claims, supports discharge.\n- **For allowing the claim to be considered:** evidence that the certificate was required to obtain delayed payment, was signed under coercion or other improper pressure, or was accompanied by a genuine reserved claim may undermine the discharge.\n\nA separate NTPC excerpt records the opposing party’s lawyer asserting that taking the final bill and issuing a no-dues certificate ended the contract. That is presented as a party’s position in correspondence, not as a judicial holding. (sc-d49d61fc4803b680:plain:0004)\n\n### What matters in Aster’s dispute\n\nThe supplied evidence contains **no facts about Aster**, so no conclusion about its entitlement is possible. The most consequential evidence would be:\n\n1. **The certificate and final-bill wording:** Was it merely a no-dues acknowledgement, or an express full-and-final settlement covering the disputed payment?\n2. **The circumstances of signature:** Was payment delayed or made conditional on signing? Are there contemporaneous records of pressure, threats, or other coercion?\n3. **Reservations and timing:** Did Aster protest or reserve claims in writing before or when signing, or raise them only later?\n4. **Settlement evidence:** Was there a written agreement by both parties that all obligations were discharged and no claims remained?\n5. **Support for the additional payment claim:** Contract terms, measurements, invoices, variations, correspondence and payment records that make the claim sufficiently identifiable and supportable.\n\n### Uncertainty\n\nThe excerpts do not supply the full judgments, the complete factual records, or the complete wording of the Kalathia passage. They establish a conditional framework, not a categorical outcome. For Aster, both the certificate’s scope and the evidence of voluntariness—and the independent merits of the claimed payment—remain unresolved.",
+  "tool_trace": [
+    {
+      "task_id": "locate_kalathia",
+      "capability": "retrieve_metadata",
+      "input": {
+        "profile": "metadata",
+        "query": "Find the saved Kalathia lead and return its source, jurisdiction, date, cited authorities, and available library identifiers."
+      },
+      "dependencies": [],
+      "status": "completed",
+      "result": {
+        "query": "Find the saved Kalathia lead and return its source, jurisdiction, date, cited authorities, and available library identifiers.",
+        "profile": "metadata",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "metadata",
+            "document_id": "sc-2a265e44ec2ea1e3",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-2a265e44ec2ea1e3:metadata:0008",
+            "text": "ections were used by the High Court after taking note, in the same order, of the following facts:- \"After the permanent Bench was established, regular Benches, both Division and Single, are sitting at Aizawl. But the great difficulties are faced by the Judges in discharging their function of not having the Judge's library equipped with essential law books and journals. Indeed, we are handicapped while sitting in the Court when reference books and Law journals are not available in deciding important and complicated question of law ..A casual look at the library which mostly filled up with books of law and Judicial Department purchased earlier, do not at all disclose that a sum of Rs. 6,45,000- and odd was spent for purchase of law books and journals. Important law journals like- All India Reporters, Supreme Court Reports, Supreme Court Cases etc. do not appear to have been purchased for the library ..The aforesaid facts and circumstances and the unusual silence of the Secretary, Law & Judicial Department as regards furnishing of particulars of the Books and journals purchased for the Judge's Library for more than 4 months, inspite of repeated reminders, gives rise to strong suspicion that all is not well in the matter of purchase of law books and journals for the Judge's Library by the Law & Judicial Department. The Secretary Law is in duty bound to furnish full particulars of the law books and journals so purchased for the Judge's Library and is primarily accountable for anomalies, misuse, or misappropriation, if any, of the fund sanctioned by the Govt. for purchase of books for Judge's Library and the consequent non availability of the essential law books and journals, is very much detrimental to the function of the High Court and in turn to the interest of the public at large.\"\n\nWe fail to appreciate the action of the two learned Judges of the High Court in assuming jurisdiction on the judicial side to probe into a matter which was purely of administrative nature ",
+            "source_start": 13600,
+            "source_end": 15600,
+            "source_text_sha256": "de65bb19aa6901665c69302fecf64f4e7b816c68654758491a6af0e972df939f",
+            "score": 17.67181851372581,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-c3a5bc2ef42ce65e",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-c3a5bc2ef42ce65e:metadata:0016",
+            "text": "he High Court are manifestly perverse and based on no evidence.\n\nIt is very difficult to lay down a rule of universal application, but the principles mentioned above and those adumbrated in the authorities of this Court cited supra provide sufficient guidelines for this Court to decide criminal appeals by special leave. Thus in a criminal appeal by special leave, this Court at the hearing examines the evidence and the judgment of the High Court with the limited purpose of determining whether or not the High Court has followed the principles enunciated above. Where the Court finds that the High Court has committed no violation of the various principles laid down by this Court and has made a correct approach and has not ignored or overlooked striking features in the evidence which demolish the prosecution case, the findings of fact arrived at by the High Court on an appreciation of the evidence in the circumstances of the case would not be disturbed.\n\n9. Much time, energy and expense could be saved if the principles enunciated above are strictly adhered to by counsel for the parties and they confine their arguments within the four corners of those principles and they cooperate in this sound and subtle judicial method without transgressing the limits imposed by the decisions of this Court on its power to interfere with the concurrent findings of fact.\"\n\nIn Shivnarayan Laxminarayan Joshi (supra), it was held as under: \"..On a perusal of the record and judgment of the High Court we are clearly of the opinion that these appeals are concluded by findings of facts. It is well settled that this Court in special leave will not interfere with concurrent findings of facts unless the findings are vitiated by a grave error of law or by an error which leads to serious and substantial miscarriage of justice. After a perusal of the judgment of the courts below we find ourselves in complete agreement with the view taken by the High Court and are unable to find any special circumstanc",
+            "source_start": 27200,
+            "source_end": 29200,
+            "source_text_sha256": "13df1dceb3214149630a4e4bb01059cabfbf9e5de71c17680322120142693194",
+            "score": 17.424174311476254,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-72640f65edb3c317",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-72640f65edb3c317:metadata:0011",
+            "text": "the decision of this Court in the Kalyani Stores case(1). The appellant in that case challenged the imposition of a duty of excise on 'foreign liquor' imported' into the Orissa State which had been levied at Rs. 40 per L.P. Gallon until March 31, 1961 by virtue of a notification issued in 1937 under s. 27 of the Bihar and Orissa Excise Act, 1915 and which had been enhanced with effect from April 1, 1961 by a fresh notification. It was contended on behalf of the appellant that since no 'foreign liquor' was .manufactured within the State and consequently no excise duty was being levied on any locally manufactured 'foreign liquor' countervailing duty could not be charged on such liquor brought from outside the State and that the impost was in violation of Arts. 301,303 and 304 of the Constitution. It was held by the majority of Judges that the notification dated March 31,1961 enhancing the levy by Rs. 30 per L.P. Gallon infringed the guarantee of freedom under Art. 301 and may be saved only if it falls within the exception contained in Art. 304. As no liquor was produced or manufactured within the State, the protection of Art. 304 was not available. The decision was based on the (1) [1966] 1 S.C.R. 865. assumption that the notification dated 31-3-1961 enhancing duty, on foreign liquor infringed the guarantee under Art. 301 and may be saved if it fell within the exceptions contained in Art. 304 of the Constitution. The Court did not intend to lay down the proposition that the imposition of a duty or tax in every case would be tantamount per se to an infringement of Art. 301. As we have already pointed out it is well established by numerous authorities of this Court that only such restrictions or impediments which directly and immediately impede the free flow of trade, commerce and intercourse fall within the prohibition imposed by Art.\n\n301. A tax may in certain cases directly and immediately restrict or hamper the flow of trade, but every impoSition of tax does not do ",
+            "source_start": 18700,
+            "source_end": 20700,
+            "source_text_sha256": "adb6f36da647df422411d3da8b4d94977a61e2509ab5abdbb69f608b282616cb",
+            "score": 12.948440017744964,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 850.4902000131551
+    },
+    {
+      "task_id": "read_kalathia",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "Retrieve the relevant passages from the Kalathia lead on no-dues certificates and later payment claims, including cited authorities and any qualifications or factual distinctions."
+      },
+      "dependencies": [
+        "locate_kalathia"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Retrieve the relevant passages from the Kalathia lead on no-dues certificates and later payment claims, including cited authorities and any qualifications or factual distinctions.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-f9bbfd4e011b6326",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-f9bbfd4e011b6326:plain:0010",
+            "text": "wn in Swapan Kumar Guha (supra) is directly applicable to the facts of this case as against the law laid down in the two cited decisions.\n\n38) In the light of foregoing discussion, it is now necessary that the matter, which is subject matter of FIR in question, needs to be investigated in detail by the investigating authorities in accordance with procedure prescribed in the Code. 39) We have purposefully refrained from making any observation on the merits and also refrained from giving our reasoning on factual issues arising out of the case, else it may cause prejudice to the parties and also hamper the on-going investigating process undertaken by the police authorities.\n\n40) Though learned senior counsel appearing for the parties argued the issues touching the merits of the case by referring to hundreds of documents but, in our view, it is wholly unnecessary to enter into the factual arena once we record a finding that a prima facie case is made out on reading the FIR including the documents enclosed therein. We, therefore, do not consider it necessary to go in detail of their submissions. Needless to say, all these submissions and unproved and disputed documents on which reliance was placed by the parties would be dealt with at a later stage as and when the occasion arises.\n\n41) In view of foregoing discussion, the appeals filed by the complainants, i.e., criminal appeals @ S.L.P. (Crl.) Nos. 5476 & 5475 of 2017 are allowed. The impugned judgment is set aside. As a sequel to our order, the appeals filed by the accused persons, i.e., criminal appeals @ S.L.P.(Crl.) Nos. 5155, 5322, 5500 & 5867/2017 are dismissed.\n\n42) As a consequence, the criminal applications filed by the accused persons under Section 482 of the Code out of which these appeals arise are dismissed.\n\n43) Since the FIR is pending for quite some time, we direct the investigating authorities to complete the investigation of the case without any bias and prejudices strictly in accordance with law and p",
+            "source_start": 17000,
+            "source_end": 19000,
+            "source_text_sha256": "50a6483d6225231437b58175180e2a0585f87e441c97f46fb1cfa058f7dc76e5",
+            "score": 21.53031435142514,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-cfcdca7344c4dff1",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-cfcdca7344c4dff1:plain:0004",
+            "text": "dependence or in the case of SC/ST freedom fighter who had suffered minimum imprisonment for three months is eligible to receive the pension. The manner of proving claims is as follows: The applicants should furnish the documents indicated below whichever is applicable in order to prove his claimed sufferings for grant of pension under the Scheme: Page 3175 (A) Imprisonment/detention: Certificate from the jail authority, District Magistrate or the State Government concerned, indicating period of sentence awarded, date of admission, date of release and reasons for release, a non-availability of records certificate (NARC) from the authorities concerned along with co-prisoners' certificates (CPC) as under: (i) Two co-prisoners' certificates from the freedom fighter pensioners who had a proven jail suffering of one year Or (ii) One co-prisoner's certificate from a sitting MP or MLA or from an ex-MP or an ex-MLA specifying his jail period and that of the applicant (Annexure I in the application form). (B) Documentary evidence by way of court's/government's orders proclaiming the applicant as an offender, announcing an award on his head or for his arrest or ordering his detention. In the absence of such certificates from official records, a non-availability of records certificate from the authorities concerned along with a certificate from a prominent freedom fighter who had undergone imprisonment for a period of at least two years or more.\n\nThus, it is to be seen that the applicant has to furnish a certificate from the jail authority, District Magistrate or the State authorities indicating the period of sentence awarded, date of admission, date of release and reasons for release and in the absence of such a certificate a non-availability of records certificate (NARC) along with a co-prisoners' certificate (CPC), namely, two certificates from freedom fighters who had a proven jail suffering for one year or one certificate from a sitting MP or MLA or an ex-MP or ex-MLA. In",
+            "source_start": 6800,
+            "source_end": 8800,
+            "source_text_sha256": "beb12eec862fdfb0dc450818b4dcda21ec7ee913e93acac0cf15ee6ebde5a433",
+            "score": 18.09750073053136,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0002",
+            "text": " Rupees is pending for payment vide the alleged final bill. We have incurred huge losses in the execution of the work purely due to the latches and lapses of the corporation. More over lakhs and lakhs of rupees has to be paid to our Bankers, creditors suppliers, workers, truck owners etc. etc. Under such a situation we have no other way other than budging to the coercion of the authorities of N.T.P.C. ltd. to get whatever they give merely for the necessity of our survival. We have to comply with the instructions of authorities of N.T.P.C. Ltd. out of our helplessness in order to receive payment. Hence this letter. The certificates, undertakings, etc. as aforesaid have been executed without prejudice to our rights and claims whatsoever on account of the alleged final bill. The money invested in the work comprises loans from the Federal Bank Ltd., private financiers, etc. as well the Firm's own funds. Those additional sums raised by loans have to be paid to the Bank, financiers, etc. hence under duress, coerction and under undue influence we are signing the bill and execute such documents as aforesaid to receive payment. Under such coercive circumstances the alleged final bill cannot be constructed as final bill. We are signing the alleged final bill under coerction, under undue influence and under protest only without prejudice to our rights and claims whatsoever. There is no accord and satisfaction between the contracting parties. You are therefore requested to kindly pass the final bill incorporating all the measurements of the items such as sinkage, in and under water execution of works, compensation for suspension of works, reimbursement of cost escalation due to price hike of petroleum products, cost of idling, enhanced rates for quantities executed beyond the contractual period, market rate for excess quantities, extra additional items etc. besides the losses and damages by way of idling of tools and plants, workmen, staff, establishment costs, capital outlay, ",
+            "source_start": 3400,
+            "source_end": 5400,
+            "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+            "score": 17.982320844032223,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 717.6851999829523
+    },
+    {
+      "task_id": "trace_authorities",
+      "capability": "search_judgments",
+      "input": {
+        "profile": "plain",
+        "query": "Search the library for judgments cited in or relevant to the Kalathia lead concerning whether a no-dues certificate bars later payment claims; identify both supporting and limiting or contrary reasoning."
+      },
+      "dependencies": [
+        "read_kalathia"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Search the library for judgments cited in or relevant to the Kalathia lead concerning whether a no-dues certificate bars later payment claims; identify both supporting and limiting or contrary reasoning.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+            "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+            "source_start": 13600,
+            "source_end": 15600,
+            "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+            "score": 19.42667426908617,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0004",
+            "text": " appointment of an arbitrator in terms of the contract conditions. 6.0 Submitted to appoint arbitrator/s for the four contract packages at para 1.0 above, please.\"\n\nThe appellant thereafter by its letter dated 13th February, 1992 replied thereto stating: \"My client acting upon the notice, though defective, takes it that all your claims are disputed ones and hence are to be resolved by Arbitration. Please note that the reference to arbitration does not mean that there is admission that the disputes are arbitrable. Many of the claims raised are beyond the terms of the contract and the Arbitrator will have not jurisidiction to deal with them. This is a matter which has to be taken up later and not at the stage of appointment of an Arbitrator. As appointing authority, my client refrains from commenting upon in any manner, on the merits or otherwise of the disputes which your notice has set out. It may be noticed that your client has already taken the final bill and has issued 'no dues' certificate. This is not merely accord and satisfaction, but bringing the contract to an end. Your client will hear from my client as regards the appointment of the Arbitrator in terms of the contract conditions shortly.\"\n\n[Emphasis supplied] A purported correction in the said notice was issued by the advocate of the appellant stating: \"Sub: Correction in the notice is issued by way of Reply notice is signed on behalf of M/s. Rashmi Constructions, Trivandrum \u0016 reg. Ref: My Regd. Notice No. P3-G1/92/582 dt. 13.2.92. Under instructions from my clients, the Chairman & Managing Director, National Thermal Power Corporation Ltd. NTPC Bhavan, New Delhi \u0016 110 003, I issue the following notice: In the reply notice issued by me under reference number cited above, it was stated that the notice issued by you on behalf of your clients M/s. Rashmi Constructions, Trivandrum was returned since it was not signed by you and that the notice is sent back as the same was signed on your behalf by your client. ",
+            "source_start": 6800,
+            "source_end": 8800,
+            "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+            "score": 18.925173802193875,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0018",
+            "text": "y right to seek performance nor any obligation to perform. In short, there cannot be any dispute. Consequently, there cannot obviously be reference to arbitration of any dispute arising from a discharged contract. Whether the contract has been discharged by performance or not is a mixed question of fact and law, and if there is a dispute in regard to that question, that is arbitrable. But there is an exception. Where both parties to a contract confirm in writing that the contract has been fully and finally discharged by performance of all obligations and there are no outstanding claims or disputes, courts will not refer any subsequent claim or dispute to arbitration. Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim. Nor can he seek reference to arbitration in respect of any claim. When we refer to a discharge of contract by an agreement signed by both parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party who has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practiced by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\n\n20. While discharge of contract by performance refers to fulfillment of the contract by performance of all the ",
+            "source_start": 30600,
+            "source_end": 32600,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 15.311924723893892,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 626.7723999917507
+    },
+    {
+      "task_id": "develop_competing_interpretation",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "Retrieve passages addressing circumstances in which a no-dues certificate may not conclude a later claim, including wording, scope, reservations or protests, execution circumstances, and the underlying contract."
+      },
+      "dependencies": [
+        "trace_authorities"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Retrieve passages addressing circumstances in which a no-dues certificate may not conclude a later claim, including wording, scope, reservations or protests, execution circumstances, and the underlying contract.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+            "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+            "source_start": 13600,
+            "source_end": 15600,
+            "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+            "score": 21.29441724046917,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-f779aac6b4d00d4a",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-f779aac6b4d00d4a:plain:0017",
+            "text": "sociation and if either of them is placed in the disapproved list of Association then the contract shall be deemed to have been broken by that party. That shows, it is said, that the contract was entered into on the faith of the status of the parties as members of the Jute Mills Association. But it is clear from the wording of the clause that the parties to the contract need not necessarily be members of the Association and that being so, the element of status does not enter into it. Clause 14, Which is the arbitration clause, is also relied on as an indication that the contract is personal in its character and incapable of assignment on that ground. But it is settled law that an arbitration clause does not take away the right of a party to a contract to assign it if it is otherwise assignable. Vide Shayler v. Woolf (1) and Russel on Arbitation, 16th Edition, p. 65.\n\nIt is also argued that the rights conferred on the 'sellers under el. 8 are incapable of assignment in law, and that is an indication that the rights under the agreement are not transferable. Clause 8 confers on the sellers certain rights against buyers, such as the rights to resell and so forth, when the latter refuse to accept the documents. What is said is that these rights cannot be assigned in law as they are really claims founded on breach of contract by the buyers. That undoubtedly is so, but that does not conclude the question. There is in law a clear distinction between assignment of rights under a contract by a party who has performed his obligations thereunder, and assignment of a claim for compensation which one party has against the other for breach of contract. The letter is a mere claim for damages which cannot be assigned in law, the former is a benefit under an agreement, which is capable of assignment. The fact therefore that the rights under el. 8 are incapable of assignment does not stand in the way of the respondents assigning their rights to receive the ice after they had performed",
+            "source_start": 28900,
+            "source_end": 30900,
+            "source_text_sha256": "3699314821d425e3a20ffc313abf082719630e3e6d516c93e17ef1fc1a106777",
+            "score": 18.964402143269393,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0018",
+            "text": "y right to seek performance nor any obligation to perform. In short, there cannot be any dispute. Consequently, there cannot obviously be reference to arbitration of any dispute arising from a discharged contract. Whether the contract has been discharged by performance or not is a mixed question of fact and law, and if there is a dispute in regard to that question, that is arbitrable. But there is an exception. Where both parties to a contract confirm in writing that the contract has been fully and finally discharged by performance of all obligations and there are no outstanding claims or disputes, courts will not refer any subsequent claim or dispute to arbitration. Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim. Nor can he seek reference to arbitration in respect of any claim. When we refer to a discharge of contract by an agreement signed by both parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party who has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practiced by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\n\n20. While discharge of contract by performance refers to fulfillment of the contract by performance of all the ",
+            "source_start": 30600,
+            "source_end": 32600,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 18.814403187581334,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 678.2428000005893
+    }
+  ]
+}

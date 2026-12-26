@@ -1,0 +1,256 @@
+{
+  "experiment": "task2_model_configurations",
+  "case_id": "R01",
+  "strategy": "instructions_field",
+  "execution": "live_llm",
+  "model": "gpt-6-luna",
+  "input_tokens": 5952,
+  "output_tokens": 2851,
+  "total_tokens": 8803,
+  "cost_usd": 0.0020207,
+  "latency_ms": 26744.73,
+  "planning_request_id": "resp_0e33ee9fe2df01f6006b2c29c46d7887d0b538a19993e7cf1e",
+  "synthesis_request_id": "resp_0b6dabdeef0b63c8006b2c29d4832887d0ba6b3a8cdcf9779f",
+  "memory_strategy": "selective_provenance_fixed",
+  "memory_context_included": true,
+  "retrieval_profile": "plain",
+  "retrieval_method": "offline_bm25_fallback",
+  "actor": "kavya",
+  "matter": "A",
+  "citation_valid": true,
+  "memory_recall": 1,
+  "context_size_proxy": 79,
+  "model_synthesis": "## Evidence-grounded brief: Does a no-dues certificate always end a further payment claim?\n\n### Bottom line\n**No.** The supplied appellate passage rejects the categorical view that a full-and-final receipt or discharge voucher, by itself, bars arbitration where its validity is challenged for fraud, coercion or undue influence. But a genuine, voluntary full-and-final settlement may bar further claims. The certificate’s effect depends on the evidence and the nature of the dispute; this evidence does **not** establish that Aster can recover.\n\n### Findings and competing interpretation\n- The supplied appellate passage distinguishes cases where the evidence showed a genuine settlement and no substantiated coercion allegation from cases where a certificate was allegedly required to release admitted dues, or where discharge was not documented. It says the former may prevent a further reference; it rejects a rule that mere execution of a discharge voucher always bars arbitration despite a validity challenge. **This concerns access to arbitration, not a final decision that additional money is owed.** [1]\n- The passage also notes tension in earlier decisions, including decisions under the 1940 Arbitration Act, but says they may be read harmoniously and that their statutory context matters. This is a qualification, not proof that every certificate is ineffective. [1]\n- A separate passage recounts a contractor’s certificate stating that all payments were received in full and final settlement, alongside a same-day letter alleging that the certificate was demanded before an unpaid bill would be released. That letter records an allegation; the excerpt alone does not establish that the allegation was proved or state the ultimate result. [2]\n\n**Competing interpretation:** If the parties actually negotiated and completed a voluntary, documented settlement, with payment made and no credible evidence of pressure or other invalidity, the certificate may evidence accord and satisfaction. The supplied passage expressly recognizes that outcome. [1]\n\n### Aster: what the evidence shows—and does not\nThe only matter-shared context says Aster used a corrected response and had a meeting, while bank evidence is still missing. That context is marked **unverified** and supplies no contents, dates or underlying records. It does not establish what Aster’s certificate said, whether payment was conditional on signing, or what the meeting addressed.\n\nEvidence that would matter includes:\n- the certificate’s exact wording, date, author and scope, and whether it covers the particular disputed items;\n- the contract, payment and release provisions, bills, measurements, invoices and a claim-by-claim account reconciliation;\n- proof of what was actually paid—including the missing bank evidence—and whether any admitted amount remained unpaid;\n- correspondence, drafts and contemporaneous objections showing whether the certificate was negotiated or required before release of payment;\n- records or witnesses concerning pressure, threats, fraud or undue influence, and the corrected response and meeting records in full;\n- any arbitration clause and the procedural posture of Aster’s claim.\n\n### Missing evidence and uncertainty\nNo Kalathia lead or Kalathia passage is present in the supplied evidence, so it cannot be verified or followed here. The supplied excerpts also lack full case captions and surrounding context; the Reshmi passage gives an allegation but not its resolution. Accordingly, the materials support rejecting **“always”**, but do not permit a conclusion on Aster’s entitlement, the validity of any certificate, or the proper forum.\n\n### Source verification\nCitations below use the supplied validated excerpts; ranges are the supplied offsets.\n\n1. **sc-ab2a746e4d3deaf9**, `rag_plain`, offsets **49,300–53,000**; SHA-256 `52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08`.\n2. **sc-d49d61fc4803b680**, `rag_plain`, offsets **1,700–3,700**; SHA-256 `1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419`.",
+  "tool_trace": [
+    {
+      "task_id": "locate_kalathia",
+      "capability": "retrieve_metadata",
+      "input": {
+        "profile": "metadata",
+        "query": "Locate the saved Kalathia lead in the matter-shared library. Return exact source identity, court, date, citation if present, source version, and available integrity metadata. Do not infer identity from the name alone."
+      },
+      "dependencies": [],
+      "status": "completed",
+      "result": {
+        "query": "Locate the saved Kalathia lead in the matter-shared library. Return exact source identity, court, date, citation if present, source version, and available integrity metadata. Do not infer identity from the name alone.",
+        "profile": "metadata",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "metadata",
+            "document_id": "sc-cb3188b9b1d47cf4",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-cb3188b9b1d47cf4:metadata:0003",
+            "text": "s Act.\n\n5.4 As per the Prosecution, as the deceased did not return after he left home at around 7.45 PM of 10.07.2006, the father of the deceased telephoned the house of the appellant but was informed that he was not at home. He then went to the house of the appellant early morning next day on 11.07.2006 and enquired from him about the whereabouts of his son, to which the appellant gave false information that he had parted ways with the deceased at about 8.00 PM the previous evening. The father of the deceased also received a call from one Chandrakant Shinde informing him that the deceased had gone to Pune and would return within two days. Thereafter, the father of the deceased started searching for his missing son and filed a missing report.\n\n5.5 It is the case of the Prosecution that on 13.07.2006 the dead body of the deceased was found in the sugarcane field belonging to Arun Kumar Minache (PW -1), who informed the police about the Page 5 of 76 discovery of the body. However, since the dead body was decomposed, his identity could not be ascertained. Upon recovery of the dead body, a police case was registered at Kagawad Police Station, and necessary messages were flashed to other police stations to seek information about the identity of the deceased. Thereafter, an investigation was launched and an inquest was held. The postmortem examination of the dead body was also conducted on 13.07.2006. Since the identity of the dead body could not be ascertained, the discovery of the dead body was published in the newspaper which was noticed by the father on 14.07.2006 and then he went to Kagawad Police Station and identified the dead body through photographs, handkerchief, motorcycle key found in the pant pocket, and sweater on the dead body.\n\n5.6 In the course of the investigation, it was revealed that the appellant and the deceased were last seen together near Mahishyal bus stand and thereafter seen on a motorcycle going towards Shahapur, as noticed by one Ashok Shinde,",
+            "source_start": 5100,
+            "source_end": 7100,
+            "source_text_sha256": "ca41d2f044d507d70904aa384d57347316cce4cc03456a430d64b5f4f9ddef91",
+            "score": 23.403897254828586,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-cb3188b9b1d47cf4",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-cb3188b9b1d47cf4:metadata:0019",
+            "text": "ommitted by the appellant.\n\n9. SUBMISSION OF THE STATE BEFORE US: 9.1 On the other hand, Ms. Eesha Bakshi, learned counsel appearing for the State/Prosecution has contended that all the circumstances leading to the guilt of the appellant have been proved which would only lead to the inference that the appellant and appellant alone was responsible for murdering the deceased. 9.2 Learned State Counsel submits that the defence did not seriously dispute the identity of the dead body and since PW-2, who was the father of the deceased and PW-12, the brother of the deceased had identified the body based on the photograph, and the dress worn by the deceased, there cannot be any doubt about the identity of the Page 26 of 76 dead body. The aforesaid evidence has been strengthened by the fact that the motorcycle key was found in the pocket of the deceased. 9.3 It was also submitted that the motive for the commission of the offence had been duly proved as it has been established that the deceased had borrowed a sum of Rs.4000/- (Rupees Four Thousand only) from the appellant regarding which a quarrel occurred between them which was witnessed by PW-4, Ashok R Shinde.\n\n9.4 It was also submitted that there were as many as five eyewitnesses who had seen the appellant with the deceased the evening before his dead body was found three days later. The deceased was seen along with the appellant around 9 pm of 10.07.2006 and he was found missing as evidenced by the evidence of his father (PW-2), who filed a missing report on 12.07.2006. The dead body was recovered on 13.07.2006 and there is no evidence to show the presence of the deceased anywhere else during this intervening period, and as such, there cannot be any doubt that as the appellant was last seen with the deceased, the onus was on the appellant to explain the whereabouts of the deceased after they were seen last together which he failed to explain before the Court. Therefore, the irresistible inference that can be drawn is tha",
+            "source_start": 32300,
+            "source_end": 34300,
+            "source_text_sha256": "ca41d2f044d507d70904aa384d57347316cce4cc03456a430d64b5f4f9ddef91",
+            "score": 23.1084248620531,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-2a265e44ec2ea1e3",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-2a265e44ec2ea1e3:metadata:0019",
+            "text": "stitution of India. The High Court Judges are appointed from two source, members of the Bar and from amongst the persons who have held \"judicial office\" for not less than ten years. Even a subordinate judicial officer manning a court inferior to the District Judge can be appointed as a Judge of a High Court. The expression \"judicial office\" in generic sense may include wide variety of offices which are connected with the administration of justice in one way or the other. Under the Criminal Procedure Code 1973 powers of judicial Magistrate can be conferred on any person who holds or has held any office under the Government. Officers holding various posts under the executive are often vested with the Magisterial-powers to meet a particular situation. Did the framers of the constitution had this type of 'offices' in mind when they provided a source of appointment to the high office of a Judge of High Court from amongst the holders of a \"judicial office\". The answer has to be in the negative. We are of the view that holder of \"judicial office\" under Article 217(2)(a) means the person who exercises only judicial functions, determines causes inter-parties and renders decisions in a judicial capacity. He must belong to the judicial service which as a class is free from executivecontrol and is disciplined to uphold the dignity, integrity and independence of judiciary.\n\nThis Court in Chandra Mohan's case (supra) has held that \"Service..of the State\" in Article 233(2) means the judicial service as defined under Article 236(b) of the Constitution. Therefore, a person - who is holding a judicial office in th generic sense and is not a member of the judicial service of the State - is not eligible to be appointed as District Judge. Can such person be qualified for appointment as a Judge of a High Court? An affirmative answer will not be in conformity with the scheme of Chapter V and VI of Part VI of the Constitution and will also go contrary to the ratio in Chandra Mohan's case. ",
+            "source_start": 32300,
+            "source_end": 34300,
+            "source_text_sha256": "de65bb19aa6901665c69302fecf64f4e7b816c68654758491a6af0e972df939f",
+            "score": 19.256960087596482,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 2722.096799989231
+    },
+    {
+      "task_id": "retrieve_kalathia",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "From the version-verified saved Kalathia lead, retrieve the passages discussing no-dues certificates, final settlement or discharge, later payment claims, consent or pressure, and the court’s reasoning and disposition. Preserve surrounding context and offsets; report SHA-256 for the source and retrieved text."
+      },
+      "dependencies": [
+        "locate_kalathia"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "From the version-verified saved Kalathia lead, retrieve the passages discussing no-dues certificates, final settlement or discharge, later payment claims, consent or pressure, and the court’s reasoning and disposition. Preserve surrounding context and offsets; report SHA-256 for the source and retrieved text.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0005",
+            "text": " within 15 days, the notice should be treated as notice invoking arbitration. The appellant by its reply dated 2.8.2006, rejected the said demand. The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any protest while accepting the claim cheque; that the amount payable was arrived at amicably after discussing all aspects of the claim with the insured and at no juncture any protest was expressed; and that therefore the question of invoking the provision for arbitration did not arise.\n\n7. In view of appellant's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (`Act' for short) in the Bombay High Court. The said petition was resisted by the appellant by reiterating that the respondent had accepted the payment of Rs.233,94,964/- in full and final settlement and therefore, the respondent could not invoke the arbitration clause. 8. The learned Chief Justice of the Bombay High Court exercising power under section 11 of the Act, allowed the petition by order dated 19.4.2007. After considering the facts, he was of the view that there was a serious dispute between the parties as to whether `discharge voucher' was given voluntarily or under pressure or coercion, and that required to be settled by the Arbitral Tribunal. He therefore appointed Sri Justice S.N.Variava as the sole arbitrator. The learned Chief Justice left open the question whether there was any coercion/undue influence in regard to issue of full and final settlement discharge voucher by the respondent, and permitted the parties to lead evidence before the arbitrator on that question. The said order is challenged by the insurer in this appeal by special leave. The rival contentions : 9. Learned counsel for the appellant contended that once the insurance claim was settled and the insured received payment and issued a full and final di",
+            "source_start": 8500,
+            "source_end": 10500,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 32.658848802674854,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+            "source_start": 49300,
+            "source_end": 51300,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 30.716491163187467,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+            "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+            "source_start": 51000,
+            "source_end": 53000,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 30.565014074920487,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 2266.201499995077
+    },
+    {
+      "task_id": "trace_authorities",
+      "capability": "search_judgments",
+      "input": {
+        "profile": "plain",
+        "query": "Using only authorities cited in the verified Kalathia lead and relevant authorities available in the library, find decisions addressing whether a no-dues certificate or final-settlement document bars later payment claims, including authorities recognizing limits, exceptions, or fact-dependent effects. Return source versions and passage locations; do not rely on uncited or unavailable law."
+      },
+      "dependencies": [
+        "retrieve_kalathia"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Using only authorities cited in the verified Kalathia lead and relevant authorities available in the library, find decisions addressing whether a no-dues certificate or final-settlement document bars later payment claims, including authorities recognizing limits, exceptions, or fact-dependent effects. Return source versions and passage locations; do not rely on uncited or unavailable law.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0001",
+            "text": "ERTIFICATE Name of package : Earth filling in Temporary Township Part \u0016 II Letter of award : LOA No. KYM/CS/89/022/NIT- 005/LOA-065 dated 19.3.90 Name of the Contractor : Reshmi Construction, T.C. 4/1298, Keston Road, Kowdiar, P.O. Trivandrum \u0016 3 1. This is to certify that we have received all payment in full and final settlement of the supplied and services rendered and/ or all work performed by us in respect of the above referred LOA/ Contract and we have no other claims whatsoever final or otherwise outstanding against NTPC. We further confirm that we shall have no claim/ demands in future in respect of this contract of whatsoever nature, final or otherwise.\" 2. We would now request you to please release our security deposit/ contract performance Guarantee.\"\n\nHowever, on the same day a letter dated 20-12-1990 was written by the respondent to the appellant stating: \"We have completed the aforementioned work in the Kayamkulam Super Thermal Power Project's temporary township area at Nangiarkulangara by the end of November 1990 itself. We had submitted a pre-final bill in November itself but the authorities denied the bill and insisted final bill. But when the alleged final bill was prepared the authorities insisted that a \"No Demand Certificate\" should be executed by us in favour of the Corporation. They served us with a printed specimen of the document and insisted that it should be typed in our own letterhead and submitted to the N.T.P.C. We refused to submit such a document. But the authorities of N.T.P.C. threatened that unless and until we execute the said document in favour of the Corporation, the N.T.P.C. would not effect payment of our bill. More than six lakhs of Rupees is pending for payment vide the alleged final bill. We have incurred huge losses in the execution of the work purely due to the latches and lapses of the corporation. More over lakhs and lakhs of rupees has to be paid to our Bankers, creditors suppliers, workers, truck owners etc. etc. Under",
+            "source_start": 1700,
+            "source_end": 3700,
+            "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+            "score": 36.754195829388095,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-c3a5bc2ef42ce65e",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-c3a5bc2ef42ce65e:plain:0016",
+            "text": "he High Court are manifestly perverse and based on no evidence.\n\nIt is very difficult to lay down a rule of universal application, but the principles mentioned above and those adumbrated in the authorities of this Court cited supra provide sufficient guidelines for this Court to decide criminal appeals by special leave. Thus in a criminal appeal by special leave, this Court at the hearing examines the evidence and the judgment of the High Court with the limited purpose of determining whether or not the High Court has followed the principles enunciated above. Where the Court finds that the High Court has committed no violation of the various principles laid down by this Court and has made a correct approach and has not ignored or overlooked striking features in the evidence which demolish the prosecution case, the findings of fact arrived at by the High Court on an appreciation of the evidence in the circumstances of the case would not be disturbed.\n\n9. Much time, energy and expense could be saved if the principles enunciated above are strictly adhered to by counsel for the parties and they confine their arguments within the four corners of those principles and they cooperate in this sound and subtle judicial method without transgressing the limits imposed by the decisions of this Court on its power to interfere with the concurrent findings of fact.\"\n\nIn Shivnarayan Laxminarayan Joshi (supra), it was held as under: \"..On a perusal of the record and judgment of the High Court we are clearly of the opinion that these appeals are concluded by findings of facts. It is well settled that this Court in special leave will not interfere with concurrent findings of facts unless the findings are vitiated by a grave error of law or by an error which leads to serious and substantial miscarriage of justice. After a perusal of the judgment of the courts below we find ourselves in complete agreement with the view taken by the High Court and are unable to find any special circumstanc",
+            "source_start": 27200,
+            "source_end": 29200,
+            "source_text_sha256": "13df1dceb3214149630a4e4bb01059cabfbf9e5de71c17680322120142693194",
+            "score": 28.85176652079272,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+            "source_start": 49300,
+            "source_end": 51300,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 28.781068097501556,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 2167.7697999984957
+    },
+    {
+      "task_id": "retrieve_authority_passages",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "Retrieve exact passages from the identified authorities supporting both (a) the bar/finality interpretation and (b) any competing or qualified interpretation. Include material facts, reasoning, disposition, surrounding context, offsets, source version, and SHA-256."
+      },
+      "dependencies": [
+        "trace_authorities"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Retrieve exact passages from the identified authorities supporting both (a) the bar/finality interpretation and (b) any competing or qualified interpretation. Include material facts, reasoning, disposition, surrounding context, offsets, source version, and SHA-256.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-b0fe09ec105e2af7",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-b0fe09ec105e2af7:plain:0020",
+            "text": "s notice, it is difficult to hold that the said decision lays down the correct interpretation of Tariff Item 22 or that it helps the respondent before us in interpreting Tariff Item 19.\n\n11. A look at Tariff Item 19 before its amendment in 1969 confirms the correctness of our interpretation. Prior to 1969, the only goods included within the expression \"cotton fabrics\" were, what we called category (a) goods. Goods in categories (b), (c) and (d) were not there. Yet the percentages were there. Tariff Item 19 as it then stood and insofar as is relevant read thus \" 19. COTTON FABRICS 'Cotton fabrics' means all varieties of fabrics manufactured either wholly or partly from cotton and include dhoties, sarees, chaddars, bed-sheets, bedspreads, counter-panes and table-cloths, but do not include any such fabric-\n\n(a) if it contains 40 per cent, or more by weight of wool;\n\n(b) if it contains 40 per cent, or more by weight of silk; or\n\n(c) if it contains 60 per cent, or more by weight of rayon or artificial silk.\"\n\nIt may also be mentioned that the proviso and Explanation 1 came in along with the inclusion of the new goods, in particular, coated or laminated fabrics within the ambit of \"cotton fabrics\", by virtue of the Finance Act, 1969, which amended the Tariff Item. 12. Shri Sorabjee lastly contended that the coating material employed by the respondent in his product is not one of the impregnating, coating and laminating materials referred to in Tariff Item 19. In other words, his submission is that the coating material does not represent either \"preparations of cellulose derivatives\" or \"other artificial plastic materials\". He submitted that this submission wasq raised by the respondent both before the Collector (Appeals) as well as before the CEGAT but was not pronounced upon specifically in view of the fact that they held in favour of the respondent on other grounds.\n\n13. We have seen the grounds of appeal preferred by the respondent before the Collector (Appeals). It do",
+            "source_start": 34000,
+            "source_end": 36000,
+            "source_text_sha256": "cf35a555205f7b9c7717e018fc2f7753ef9f40f4f67f41c63e916d3938d72520",
+            "score": 19.443364689371137,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-2a265e44ec2ea1e3",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-2a265e44ec2ea1e3:plain:0019",
+            "text": "stitution of India. The High Court Judges are appointed from two source, members of the Bar and from amongst the persons who have held \"judicial office\" for not less than ten years. Even a subordinate judicial officer manning a court inferior to the District Judge can be appointed as a Judge of a High Court. The expression \"judicial office\" in generic sense may include wide variety of offices which are connected with the administration of justice in one way or the other. Under the Criminal Procedure Code 1973 powers of judicial Magistrate can be conferred on any person who holds or has held any office under the Government. Officers holding various posts under the executive are often vested with the Magisterial-powers to meet a particular situation. Did the framers of the constitution had this type of 'offices' in mind when they provided a source of appointment to the high office of a Judge of High Court from amongst the holders of a \"judicial office\". The answer has to be in the negative. We are of the view that holder of \"judicial office\" under Article 217(2)(a) means the person who exercises only judicial functions, determines causes inter-parties and renders decisions in a judicial capacity. He must belong to the judicial service which as a class is free from executivecontrol and is disciplined to uphold the dignity, integrity and independence of judiciary.\n\nThis Court in Chandra Mohan's case (supra) has held that \"Service..of the State\" in Article 233(2) means the judicial service as defined under Article 236(b) of the Constitution. Therefore, a person - who is holding a judicial office in th generic sense and is not a member of the judicial service of the State - is not eligible to be appointed as District Judge. Can such person be qualified for appointment as a Judge of a High Court? An affirmative answer will not be in conformity with the scheme of Chapter V and VI of Part VI of the Constitution and will also go contrary to the ratio in Chandra Mohan's case. ",
+            "source_start": 32300,
+            "source_end": 34300,
+            "source_text_sha256": "de65bb19aa6901665c69302fecf64f4e7b816c68654758491a6af0e972df939f",
+            "score": 18.78993348482955,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-2a265e44ec2ea1e3",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-2a265e44ec2ea1e3:plain:0026",
+            "text": "vastava is not qualified for appointment as a Judge of a High Court then his appointment be quashed on the grounds that there has been violation of Article 217(2) of the constitution and there was total lack of application of mind on the part of the authorities responsible for making the appointment. We can adopt this course but after hearing Mr Venugopal, learned senior advocate appearing for Srivastava we refrain from doing so and intend going into further material placed on record by Srivastava to show that notwithstanding his bio-data before the authority he is qualified to be appointed as a Judge of the High Court. We are fully aware of the delicacy and sensitivity of the matter and the stage at which the matter has been brought before us for judicial scrutiny. We make it clear that ordinarily the domain in such matters lies wholly with the constitutional authorities mentioned in Article 217 of the Constitution, but in exceptional circumstances like the present, where the incumbent considered for appointment as a Judge of High Court does not fulfill the qualification as laid down expressly under the provisions of the Constitution itself, it becomes our bounded duty to see that no person ineligible or unqualified is appointed to a high constitutional and august office of a Judge of a High Court. Thus taking in view the entire facts and circumstances of the case and in order to do full justice to Srivastava we gave him full opportunity to place any fresh material before us to justify that he was qualified for appointment as a Judge of a High Court even though such material had not been brought to the notice of the constitutional authorities.\n\nDuring the course of arguments Srivastava has filed additional affidavit and placed documents before us, which were not before the authorities, under Article 217(1) of the Constitution of India. Under Rules 8 and 15 of the Rules for the regulation of the procedure of officers appointed to administer justice in the Lushai Hil",
+            "source_start": 44200,
+            "source_end": 46200,
+            "source_text_sha256": "de65bb19aa6901665c69302fecf64f4e7b816c68654758491a6af0e972df939f",
+            "score": 18.125350774939207,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1486.4555000094697
+    }
+  ]
+}

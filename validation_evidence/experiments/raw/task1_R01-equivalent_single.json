@@ -1,0 +1,32 @@
+{
+  "experiment": "task1_orchestration",
+  "case_id": "R01-equivalent",
+  "strategy": "single",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "task_success": true,
+  "planning_errors": 0,
+  "repeated_work": 0,
+  "tool_calls": 1,
+  "latency_ms": 0.08669999078847468,
+  "trace": [
+    {
+      "task_id": "single_task",
+      "capability": "classification",
+      "input": {
+        "request": "Investigate judgment authority for whether a no-dues certificate always bars a later payment claim."
+      },
+      "dependencies": [],
+      "status": "pending",
+      "result": {
+        "classification": "investigation"
+      },
+      "error": null,
+      "attempts": 0,
+      "latency_ms": 0.0
+    }
+  ]
+}

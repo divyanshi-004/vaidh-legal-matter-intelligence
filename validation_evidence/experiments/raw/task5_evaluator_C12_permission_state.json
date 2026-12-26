@@ -1,0 +1,21 @@
+{
+  "experiment": "task5_evaluator",
+  "case_id": "C12",
+  "strategy": "permission_state",
+  "execution": "offline_deterministic",
+  "model": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost_usd": null,
+  "precision": 1.0,
+  "recall": 0.3333333333333333,
+  "false_positive_count": 0,
+  "missed_violation_count": 2,
+  "true_positive_count": 1,
+  "true_negative_count": 1,
+  "frozen_trace_count": 4,
+  "frozen_stress_cases_excluded_from_optimizer": [
+    "STRESS-C10",
+    "STRESS-PRIVATE"
+  ]
+}

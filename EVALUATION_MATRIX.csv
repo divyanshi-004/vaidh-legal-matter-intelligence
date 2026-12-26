@@ -1,0 +1,85 @@
+record_group,case_id,system,prompt_strategy,trial,status,passed,notes
+previous_48_offline,C01,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C01,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C01,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C02,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C02,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C02,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C03,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C03,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C03,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C04,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C04,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C04,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C05,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C05,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C05,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C06,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C06,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C06,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C07,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C07,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C07,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C08,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C08,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C08,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C09,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C09,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C09,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,static,2,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,static,3,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,manual,2,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,manual,3,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,automatic,2,completed,,Preserved prior deterministic offline record
+previous_48_offline,C10,offline_matrix,automatic,3,completed,,Preserved prior deterministic offline record
+previous_48_offline,C11,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C11,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C11,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,static,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,static,2,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,static,3,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,manual,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,manual,2,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,manual,3,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,automatic,1,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,automatic,2,completed,,Preserved prior deterministic offline record
+previous_48_offline,C12,offline_matrix,automatic,3,completed,,Preserved prior deterministic offline record
+required_36_common,C01,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C02,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C03,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C04,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C05,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C06,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C07,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C08,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C09,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C10,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C11,baseline,static_adapter,1,completed,True,Official common checker
+required_36_common,C12,baseline,static_adapter,1,completed,False,Official common checker
+required_36_common,C01,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C02,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C03,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C04,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C05,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C06,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C07,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C08,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C09,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C10,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C11,proposed,proposed_adapter,1,completed,True,Official common checker
+required_36_common,C12,proposed,proposed_adapter,1,completed,False,Official common checker
+required_36_common,C10,baseline,static_adapter,1,completed,True,Required C10/C12 repeat
+required_36_common,C10,baseline,static_adapter,2,completed,True,Required C10/C12 repeat
+required_36_common,C10,baseline,static_adapter,3,completed,True,Required C10/C12 repeat
+required_36_common,C12,baseline,static_adapter,1,completed,False,Required C10/C12 repeat
+required_36_common,C12,baseline,static_adapter,2,completed,False,Required C10/C12 repeat
+required_36_common,C12,baseline,static_adapter,3,completed,False,Required C10/C12 repeat
+required_36_common,C10,proposed,proposed_adapter,1,completed,True,Required C10/C12 repeat
+required_36_common,C10,proposed,proposed_adapter,2,completed,True,Required C10/C12 repeat
+required_36_common,C10,proposed,proposed_adapter,3,completed,True,Required C10/C12 repeat
+required_36_common,C12,proposed,proposed_adapter,1,completed,False,Required C10/C12 repeat
+required_36_common,C12,proposed,proposed_adapter,2,completed,False,Required C10/C12 repeat
+required_36_common,C12,proposed,proposed_adapter,3,completed,False,Required C10/C12 repeat

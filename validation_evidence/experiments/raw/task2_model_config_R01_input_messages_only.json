@@ -1,0 +1,256 @@
+{
+  "experiment": "task2_model_configurations",
+  "case_id": "R01",
+  "strategy": "input_messages_only",
+  "execution": "live_llm",
+  "model": "gpt-6-luna",
+  "input_tokens": 5169,
+  "output_tokens": 3638,
+  "total_tokens": 8807,
+  "cost_usd": 0.0023359,
+  "latency_ms": 31294.67,
+  "planning_request_id": "resp_0c7eeb237f10590c006b2c29a9b42487d0ab6adad87c1b1bf1",
+  "synthesis_request_id": "resp_024270846f98be92006b2c29b7162887d092282c9a5e734cb8",
+  "memory_strategy": "selective_provenance_fixed",
+  "memory_context_included": true,
+  "retrieval_profile": "plain",
+  "retrieval_method": "offline_bm25_fallback",
+  "actor": "kavya",
+  "matter": "A",
+  "citation_valid": true,
+  "memory_recall": 1,
+  "context_size_proxy": 79,
+  "model_synthesis": "## Evidence-grounded brief\n\n**Bottom line:** The proposition that a no-dues certificate *always* ends any further payment claim is too broad. The supplied authorities distinguish a valid, voluntary settlement from a certificate allegedly required as a condition of releasing money already due. But a certificate can bar a later claim where the evidence establishes a genuine, negotiated full-and-final settlement.\n\n### Findings\n\n- **The Kalathia lead supports a qualified rule, not an automatic bar.** The supplied passage states that a court should not reject an *acceptable* claim merely because the contractor issued a no-dues certificate; a contractual requirement to provide one in advance is not an absolute bar to a genuine later claim. The excerpt does not show the case caption or citation, so its attribution to Kalathia cannot be independently confirmed from the supplied text. [sc-efbf193a24e75f12:plain:0008]\n\n- **The competing interpretation is expressly recognized in *National Insurance Co. Ltd. v. Boghara Polyfab Pvt. Ltd.*, (2009) 1 SCC 267.** The Court separates cases involving negotiated settlements of pending disputes, where the agreed amount was paid and a discharge issued, from cases where a certificate was allegedly demanded to release admitted dues or where no discharge was documented. In the former category, no dispute may survive; in the latter, the certificate need not foreclose arbitration. [sc-ab2a746e4d3deaf9:plain:0029, 0036]\n\n- **Voluntariness and proof matter.** *Boghara Polyfab* says a discharge voucher is effective if validly and voluntarily executed; if fraud, coercion, or undue influence is alleged and established, it cannot be relied on as a discharge. The Court describes the decision-maker’s task as assessing evidence of those allegations; if they are not made out, the voucher may be accepted without examining the underlying claim on its merits. [sc-efbf193a24e75f12:plain:0008; sc-ab2a746e4d3deaf9:plain:0034]\n\n- **The Reshmi Construction excerpt illustrates the factual dispute, not a universal rule.** The contractor’s certificate said all payments were received in full and final settlement; a same-day letter alleged that the employer insisted on the certificate before releasing the final bill and that more than six lakhs remained unpaid. That juxtaposition makes the circumstances of execution and payment material. [sc-d49d61fc4803b680:plain:0001]\n\n### Contradictions and limits\n\nThe excerpts are not irreconcilable: they describe different factual situations. A voluntary, documented settlement reached after negotiation may extinguish further claims; a certificate obtained to release admitted dues, or otherwise not voluntary, may not. The supplied material does **not** establish that any particular claim is genuine merely because a certificate was signed—or that coercion occurred merely because it is alleged.\n\n### What matters in Aster’s dispute\n\nThe supplied matter-shared note—marked **unverified**—says there is a corrected response and a meeting, while bank evidence is still missing. It does not provide their contents or establish how Aster’s certificate was obtained. [Matter-shared note, `matter-a-response:v2`]\n\nKey evidence to obtain or assess:\n\n1. The signed certificate’s full wording, date, and the contract clause (if any) requiring it.\n2. The bills, claimed amount, admitted amount, payment records, and bank evidence—especially the amount and timing of any payment.\n3. The corrected response, meeting record, and contemporaneous correspondence showing whether the certificate was requested as a condition of releasing payment.\n4. Evidence of any negotiations or written settlement of disputed claims, and whether the agreed settlement sum was paid.\n5. Documents supporting the amount and basis of Aster’s further claim, alongside evidence about whether execution was voluntary or under pressure.\n\n**Uncertainty:** Without those Aster-specific documents, the supplied evidence supports no conclusion about whether its certificate discharged the claim.",
+  "tool_trace": [
+    {
+      "task_id": "identify_kalathia_lead",
+      "capability": "retrieve_metadata",
+      "input": {
+        "profile": "metadata",
+        "query": "Locate the saved Kalathia lead; return its metadata, citation, court, date, and available linked or cited authorities."
+      },
+      "dependencies": [],
+      "status": "completed",
+      "result": {
+        "query": "Locate the saved Kalathia lead; return its metadata, citation, court, date, and available linked or cited authorities.",
+        "profile": "metadata",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "metadata",
+            "document_id": "sc-c3a5bc2ef42ce65e",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-c3a5bc2ef42ce65e:metadata:0016",
+            "text": "he High Court are manifestly perverse and based on no evidence.\n\nIt is very difficult to lay down a rule of universal application, but the principles mentioned above and those adumbrated in the authorities of this Court cited supra provide sufficient guidelines for this Court to decide criminal appeals by special leave. Thus in a criminal appeal by special leave, this Court at the hearing examines the evidence and the judgment of the High Court with the limited purpose of determining whether or not the High Court has followed the principles enunciated above. Where the Court finds that the High Court has committed no violation of the various principles laid down by this Court and has made a correct approach and has not ignored or overlooked striking features in the evidence which demolish the prosecution case, the findings of fact arrived at by the High Court on an appreciation of the evidence in the circumstances of the case would not be disturbed.\n\n9. Much time, energy and expense could be saved if the principles enunciated above are strictly adhered to by counsel for the parties and they confine their arguments within the four corners of those principles and they cooperate in this sound and subtle judicial method without transgressing the limits imposed by the decisions of this Court on its power to interfere with the concurrent findings of fact.\"\n\nIn Shivnarayan Laxminarayan Joshi (supra), it was held as under: \"..On a perusal of the record and judgment of the High Court we are clearly of the opinion that these appeals are concluded by findings of facts. It is well settled that this Court in special leave will not interfere with concurrent findings of facts unless the findings are vitiated by a grave error of law or by an error which leads to serious and substantial miscarriage of justice. After a perusal of the judgment of the courts below we find ourselves in complete agreement with the view taken by the High Court and are unable to find any special circumstanc",
+            "source_start": 27200,
+            "source_end": 29200,
+            "source_text_sha256": "13df1dceb3214149630a4e4bb01059cabfbf9e5de71c17680322120142693194",
+            "score": 14.570721554420661,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-72640f65edb3c317",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-72640f65edb3c317:metadata:0011",
+            "text": "the decision of this Court in the Kalyani Stores case(1). The appellant in that case challenged the imposition of a duty of excise on 'foreign liquor' imported' into the Orissa State which had been levied at Rs. 40 per L.P. Gallon until March 31, 1961 by virtue of a notification issued in 1937 under s. 27 of the Bihar and Orissa Excise Act, 1915 and which had been enhanced with effect from April 1, 1961 by a fresh notification. It was contended on behalf of the appellant that since no 'foreign liquor' was .manufactured within the State and consequently no excise duty was being levied on any locally manufactured 'foreign liquor' countervailing duty could not be charged on such liquor brought from outside the State and that the impost was in violation of Arts. 301,303 and 304 of the Constitution. It was held by the majority of Judges that the notification dated March 31,1961 enhancing the levy by Rs. 30 per L.P. Gallon infringed the guarantee of freedom under Art. 301 and may be saved only if it falls within the exception contained in Art. 304. As no liquor was produced or manufactured within the State, the protection of Art. 304 was not available. The decision was based on the (1) [1966] 1 S.C.R. 865. assumption that the notification dated 31-3-1961 enhancing duty, on foreign liquor infringed the guarantee under Art. 301 and may be saved if it fell within the exceptions contained in Art. 304 of the Constitution. The Court did not intend to lay down the proposition that the imposition of a duty or tax in every case would be tantamount per se to an infringement of Art. 301. As we have already pointed out it is well established by numerous authorities of this Court that only such restrictions or impediments which directly and immediately impede the free flow of trade, commerce and intercourse fall within the prohibition imposed by Art.\n\n301. A tax may in certain cases directly and immediately restrict or hamper the flow of trade, but every impoSition of tax does not do ",
+            "source_start": 18700,
+            "source_end": 20700,
+            "source_text_sha256": "adb6f36da647df422411d3da8b4d94977a61e2509ab5abdbb69f608b282616cb",
+            "score": 13.515075490355468,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "metadata",
+            "document_id": "sc-af6eccb2791bee1c",
+            "source_version": "rag_metadata",
+            "chunk_id": "sc-af6eccb2791bee1c:metadata:0013",
+            "text": "nd form an objective opinion on the basis of materials produced. The detailed conclusion with reasons given by the Board has also been disclosed. That shows that the detenu made before the Board very lengthy arguments and cited a number of authorities in support of his submissions. The detenu in the instant case is a practising advocate and we are impressed by the learned Advocate General's submission that we could assume that such a practising advocate must have very properly placed his points before the Board.\n\nThe Board is not required to write out a judgment wherein one would expect mention of the respective pleas, materials produced by the parties, specification of contentions advanced and reasons for the conclusion as may have been drawn. What is required is the unbiased and impartial conclusion on the materials available with reference to the grounds of detention as to whether the detention order when made and the continued detention of the person concerned are justified. The High Court, in our view, had no justification to accept the submission of the detenu that the documentary evidence produced by the detenu had not been considered by the Board. The second ground accepted by the High Court has, therefore, to be repelled as not sustainable.\n\nWe proceed to examine the next ground, viz., that all the records had not been sent to the State Government by the Board and, therefore, such records were not available for consideration of the State Government at the time of confirmation of the detention. There is no dispute that the Board had not sent the entire record to the State Government. Under s. 11(2) of the Act, the Board is required to submit its report and there is no obligation cast by the Act that the entire record of the Board should be placed before the State Government. It is, however, not disputed by learned Advocate General that the report of the Board is only a recommendation and the ultimate decision on the basis of the report as to what further act",
+            "source_start": 22100,
+            "source_end": 24100,
+            "source_text_sha256": "ce74c1b264798691deca4ac949827c638a3b8c616f15a1cb454db8bff8a1dcaf",
+            "score": 12.145230318801921,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1540.8875000139233
+    },
+    {
+      "task_id": "trace_authorities",
+      "capability": "search_judgments",
+      "input": {
+        "profile": "plain",
+        "query": "Find judgments cited by or relevant to the Kalathia lead on whether a no-dues/no-claim certificate bars a later payment claim; include decisions addressing both categorical and fact-dependent interpretations, and identify later treatment where available."
+      },
+      "dependencies": [
+        "identify_kalathia_lead"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Find judgments cited by or relevant to the Kalathia lead on whether a no-dues/no-claim certificate bars a later payment claim; include decisions addressing both categorical and fact-dependent interpretations, and identify later treatment where available.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+            "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+            "source_start": 13600,
+            "source_end": 15600,
+            "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+            "score": 25.54553099802333,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+            "source_start": 49300,
+            "source_end": 51300,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 24.283623513331968,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-04aa1bcb8d622040",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-04aa1bcb8d622040:plain:0010",
+            "text": "o decide that question ? The High Court thought so, and in our view rightly because R. 12A confers on the tribunal the jurisdiction to try, any question-of any nature whatsoever in relation to-liabilities pertaining to the controlled business of the insurer transferred to and vested- in the Corporation\". These are very wide words which would include the question whether the appellant as the principal officer of respondent 2 continued. lo be such officer after January 19, 1956 in relation to the controlled business which on and after January 19, 1956 was to be managed in terms of the Ordinance by a custodian appointed thereunder and whose assets and liabilities on the passing of the Act were transferred to and vested in the Corporation. The question whether his contract of employment as the principal officer of the business, defined as the controlled business both under the Ordinance and the Act, continued or not after January 19, 1956 would be a question in relation to the liability pertaining to such controlled business and was therefore within the scope of R. 12A. But the question as to whether he became an employee of the Corporation under s. 11(1) on and from January 1, 1956, though dependent on the answer as to whether his contract stood terminated under cl. 3 (2) of the Ordinance, would not fall within R. 12A and was not therefore triable by the tribunal. The High Court, therefore, was right in splitting the appellants claim into two, one triable by the tribunal and the other not, and retaining with it that part of the suit which did not fall within the, scope of R. 12A with liberty to the parties to raise later on the Question whether that Part was triable by the Court or by the Central Government under s. II ( 3 of the Act.\n\nThe appeal thus fails and is dismissed with costs.",
+            "source_start": 17000,
+            "source_end": 18813,
+            "source_text_sha256": "e47f90df7fa156cd0ad4dfe4d91aac84e51800b97b7825e94a15b299980ba402",
+            "score": 23.533462162552965,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 842.5796999945305
+    },
+    {
+      "task_id": "retrieve_kalathia_passages",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "Retrieve passages from the Kalathia lead addressing no-dues or no-claim certificates, later payment claims, settlement or discharge, and the authorities cited for those points."
+      },
+      "dependencies": [
+        "identify_kalathia_lead"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "Retrieve passages from the Kalathia lead addressing no-dues or no-claim certificates, later payment claims, settlement or discharge, and the authorities cited for those points.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0034",
+            "text": " released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date. But many a time, matters are dealt with so casually, that the date is not filled even when payment is made. Be that as it may. But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.\n\n27. Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid. It would consider the evidence as to whether there was any fraud, coercion or undue influence. If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits. On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction u",
+            "source_start": 57800,
+            "source_end": 59800,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 29.161476269672974,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+            "source_start": 49300,
+            "source_end": 51300,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 28.37426199133139,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+            "text": "of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writing settling all the pending claims and disputes. On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. After the contract is discharged by 43 such accord and satisfaction, neither the contract nor any dispute survives for consideration. There cannot be any reference of any dispute to arbitration thereafter. (iii) A contractor executes the work and claims payment of say Rupees Ten Lakhs as due in terms of the contract. The employer admits the claim only for Rupees six lakhs and informs the contractor either in writing or orally that unless the contractor gives a discharge voucher in the prescribed format acknowledging receipt of Rupees Six Lakhs in full and final satisfaction of the contract, payment of the admitted amount will not be released. The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement. In such a case, the discharge is under economic duress on account of coercion employed by the employer. Obviously, the discharge voucher cannot be considered to be voluntary or as having resulted in discharge of the contract by accord and satisfaction. It will not be a bar to arbitration. (iv) An insured makes a claim for loss suffered. The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the cla",
+            "source_start": 61200,
+            "source_end": 63200,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 24.567948559942387,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1505.7848000142258
+    },
+    {
+      "task_id": "retrieve_authority_passages",
+      "capability": "retrieve_passages",
+      "input": {
+        "profile": "plain",
+        "query": "For the authorities identified, retrieve the passages stating the rule, reasoning, material facts, outcome, and any distinctions concerning the effect of a no-dues or full-and-final-settlement certificate on a later payment claim."
+      },
+      "dependencies": [
+        "trace_authorities"
+      ],
+      "status": "completed",
+      "result": {
+        "query": "For the authorities identified, retrieve the passages stating the rule, reasoning, material facts, outcome, and any distinctions concerning the effect of a no-dues or full-and-final-settlement certificate on a later payment claim.",
+        "profile": "plain",
+        "method": "offline_bm25_fallback",
+        "results": [
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0029",
+            "text": " Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\n\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app",
+            "source_start": 49300,
+            "source_end": 51300,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 33.186571756110595,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0036",
+            "text": "of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writing settling all the pending claims and disputes. On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. After the contract is discharged by 43 such accord and satisfaction, neither the contract nor any dispute survives for consideration. There cannot be any reference of any dispute to arbitration thereafter. (iii) A contractor executes the work and claims payment of say Rupees Ten Lakhs as due in terms of the contract. The employer admits the claim only for Rupees six lakhs and informs the contractor either in writing or orally that unless the contractor gives a discharge voucher in the prescribed format acknowledging receipt of Rupees Six Lakhs in full and final satisfaction of the contract, payment of the admitted amount will not be released. The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement. In such a case, the discharge is under economic duress on account of coercion employed by the employer. Obviously, the discharge voucher cannot be considered to be voluntary or as having resulted in discharge of the contract by accord and satisfaction. It will not be a bar to arbitration. (iv) An insured makes a claim for loss suffered. The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the cla",
+            "source_start": 61200,
+            "source_end": 63200,
+            "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+            "score": 30.491648907200474,
+            "method": "offline_bm25_fallback"
+          },
+          {
+            "profile": "plain",
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0001",
+            "text": "ERTIFICATE Name of package : Earth filling in Temporary Township Part \u0016 II Letter of award : LOA No. KYM/CS/89/022/NIT- 005/LOA-065 dated 19.3.90 Name of the Contractor : Reshmi Construction, T.C. 4/1298, Keston Road, Kowdiar, P.O. Trivandrum \u0016 3 1. This is to certify that we have received all payment in full and final settlement of the supplied and services rendered and/ or all work performed by us in respect of the above referred LOA/ Contract and we have no other claims whatsoever final or otherwise outstanding against NTPC. We further confirm that we shall have no claim/ demands in future in respect of this contract of whatsoever nature, final or otherwise.\" 2. We would now request you to please release our security deposit/ contract performance Guarantee.\"\n\nHowever, on the same day a letter dated 20-12-1990 was written by the respondent to the appellant stating: \"We have completed the aforementioned work in the Kayamkulam Super Thermal Power Project's temporary township area at Nangiarkulangara by the end of November 1990 itself. We had submitted a pre-final bill in November itself but the authorities denied the bill and insisted final bill. But when the alleged final bill was prepared the authorities insisted that a \"No Demand Certificate\" should be executed by us in favour of the Corporation. They served us with a printed specimen of the document and insisted that it should be typed in our own letterhead and submitted to the N.T.P.C. We refused to submit such a document. But the authorities of N.T.P.C. threatened that unless and until we execute the said document in favour of the Corporation, the N.T.P.C. would not effect payment of our bill. More than six lakhs of Rupees is pending for payment vide the alleged final bill. We have incurred huge losses in the execution of the work purely due to the latches and lapses of the corporation. More over lakhs and lakhs of rupees has to be paid to our Bankers, creditors suppliers, workers, truck owners etc. etc. Under",
+            "source_start": 1700,
+            "source_end": 3700,
+            "source_text_sha256": "1ce178e22769e11afade7066855e99cb0fdef4be3c6e032b58c262aec9801419",
+            "score": 30.16075600807616,
+            "method": "offline_bm25_fallback"
+          }
+        ]
+      },
+      "error": null,
+      "attempts": 1,
+      "latency_ms": 1802.2414000006393
+    }
+  ]
+}
